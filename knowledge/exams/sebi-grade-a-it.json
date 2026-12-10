@@ -1,0 +1,97 @@
+{
+  "id": "sebi-grade-a-it",
+  "title": "SEBI Grade A Assistant Manager (Information Technology)",
+  "shortName": "SEBI Grade A IT",
+  "organization": "Securities and Exchange Board of India (SEBI)",
+  "sector": "banking-finance",
+  "level": "Financial Regulator (Central)",
+  "govPrepEligible": true,
+  "eligibility": {
+    "degrees": [
+      "btech",
+      "be",
+      "mca",
+      "mtech"
+    ],
+    "branches": [
+      "cs",
+      "it",
+      "ece",
+      "ee",
+      "all"
+    ],
+    "minAge": 21,
+    "maxAge": 30,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 0,
+    "note": "Bachelor Degree in Engineering (any branch) OR Bachelor in any discipline + PG Diploma in CS/IT (min 2 yrs) / MCA."
+  },
+  "timeline": {
+    "notificationDate": "Annual / Cycle Notice",
+    "applyStart": "Seasonal",
+    "applyEnd": null,
+    "examDate": "Phase I & Phase II Cycle",
+    "frequency": "Annual / Alternate Year",
+    "status": "upcoming"
+  },
+  "vacancies": "20–40 IT Stream posts",
+  "salary": {
+    "payLevel": "SEBI Grade A Officer",
+    "basicPayInr": 44500,
+    "inHandEstimate": "₹1,40,000 – ₹1,55,000 / month (CTC incl. Mumbai allowances)"
+  },
+  "applicationFee": "₹1,000 Gen/OBC/EWS | ₹100 SC/ST/PwBD",
+  "simpleBullets": [
+    "Among India highest-paying government regulatory tech roles (posting primarily in Mumbai HQ / regional hubs).",
+    "Phase I Paper 2 covers coding concepts (C/C++/Java/Python), SQL, DSA, and Data Warehousing.",
+    "Phase II Paper 2 features live coding / hands-on technical evaluation depending on cycle.",
+    "Any B.Tech/B.E. engineering branch is eligible to apply for the IT stream!"
+  ],
+  "selectionStages": [
+    "Phase I Online",
+    "Phase II Online + Coding Paper",
+    "Interview"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "SEBI IT Technical",
+        "topics": [
+          "SQL & RDBMS",
+          "Programming in C++/Java/Python",
+          "Data Structures & Algorithms",
+          "Software Testing & Agile",
+          "Computer Networks & Security",
+          "Shell Scripting"
+        ]
+      },
+      {
+        "name": "Phase I Paper 1",
+        "topics": [
+          "Quantitative Aptitude",
+          "Reasoning",
+          "English",
+          "General Financial Awareness"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes",
+    "notificationUrl": "https://www.sebi.gov.in/",
+    "applyUrl": "https://www.sebi.gov.in/"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "7e355414e5a5f24d",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.331Z",
+  "updateHistory": []
+}

@@ -1,0 +1,95 @@
+{
+  "id": "ibps-so-it",
+  "title": "IBPS Specialist Officer (IT Officer Scale-I)",
+  "shortName": "IBPS SO IT",
+  "organization": "Institute of Banking Personnel Selection (IBPS)",
+  "sector": "banking-finance",
+  "level": "Public Sector Banks (Central)",
+  "govPrepEligible": true,
+  "eligibility": {
+    "degrees": [
+      "btech",
+      "be",
+      "mca",
+      "mtech",
+      "msc_cs"
+    ],
+    "branches": [
+      "cs",
+      "it",
+      "ece"
+    ],
+    "minAge": 20,
+    "maxAge": 30,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 0,
+    "note": "4-year B.E./B.Tech in CS/CA/IT/ECE/E&I OR Post-Grad degree in CS/IT/MCA OR Graduate + NIELIT B Level."
+  },
+  "timeline": {
+    "notificationDate": "July / August (Annual)",
+    "applyStart": "August",
+    "applyEnd": null,
+    "examDate": "Prelims Nov • Mains Dec/Jan",
+    "frequency": "Annual (Fixed Calendar)",
+    "status": "upcoming"
+  },
+  "vacancies": "150–400 IT Officer Scale-I posts",
+  "salary": {
+    "payLevel": "Officer Scale-I (Junior Management)",
+    "basicPayInr": 48480,
+    "inHandEstimate": "₹72,000 – ₹80,000 / month + Leased Accom & Bank Perks"
+  },
+  "applicationFee": "₹850 Gen/OBC/EWS | ₹175 SC/ST/PwBD",
+  "simpleBullets": [
+    "Annual fixed banking calendar exam specifically reserved for Tech/CS/IT/ECE graduates.",
+    "Prelims tests English, Reasoning & Quantitative Aptitude (qualifying only — marks do not count in final merit).",
+    "Mains is 100% Professional IT Knowledge (60 MCQs in 45 mins) — DBMS, Networking, OS, DSA, Cyber Security.",
+    "Final selection combines Mains (80%) + Interview (20%)."
+  ],
+  "selectionStages": [
+    "Prelims (Qualifying)",
+    "Mains (Professional IT)",
+    "Interview"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "Professional IT Knowledge (Mains)",
+        "topics": [
+          "DBMS & Normalization",
+          "Data Communication & Networking",
+          "Operating Systems",
+          "Software Engineering & SDLC",
+          "Data Structures",
+          "Web Technologies & Security"
+        ]
+      },
+      {
+        "name": "Prelims Foundation",
+        "topics": [
+          "Reasoning Ability",
+          "Quantitative Aptitude",
+          "English Language"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://www.ibps.in/",
+    "notificationUrl": "https://www.ibps.in/index.php/specialist-officers/",
+    "applyUrl": "https://www.ibps.in/"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "c8d6f0056366ff45",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.331Z",
+  "updateHistory": []
+}

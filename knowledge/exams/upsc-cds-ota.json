@@ -1,0 +1,86 @@
+{
+  "id": "upsc-cds-ota",
+  "title": "UPSC CDS / AFCAT Defence Commissioned Officer (Tech & Non-Tech)",
+  "shortName": "UPSC CDS / AFCAT",
+  "organization": "UPSC (Army/Navy/Air Force) & IAF AFCAT",
+  "sector": "defence",
+  "level": "Armed Forces Commissioned Officer (Group A)",
+  "govPrepEligible": false,
+  "eligibility": {
+    "degrees": [
+      "btech",
+      "be",
+      "bca",
+      "bsc_cs",
+      "bsc_general",
+      "bcom",
+      "ba",
+      "any_graduate"
+    ],
+    "branches": [
+      "all"
+    ],
+    "minAge": 19,
+    "maxAge": 25,
+    "ageRelaxation": {
+      "obc": 0,
+      "sc": 0,
+      "st": 0,
+      "pwbd": 0
+    },
+    "minPercentage": 0,
+    "note": "IMA/OTA open to Any Graduate (age 19–25). Air Force Academy & IAF EKT Technical specifically take B.E./B.Tech graduates (60% for AFCAT; NO written age relaxation in defence academies)."
+  },
+  "timeline": {
+    "notificationDate": "Twice Yearly (May & Dec)",
+    "applyStart": "Dec–Jan & May–Jun",
+    "applyEnd": null,
+    "examDate": "April & September",
+    "frequency": "Bi-Annual (Every 6 Months)",
+    "status": "upcoming"
+  },
+  "vacancies": "450+ CDS & 300+ AFCAT seats every 6 months",
+  "salary": {
+    "payLevel": "Level 10 Lieutenant / Flying Officer + Military Service Pay (₹15,500)",
+    "basicPayInr": 56100,
+    "inHandEstimate": "₹95,000 – ₹1,10,000 / month + Full Defence Allowances"
+  },
+  "applicationFee": "CDS ₹200 (Free Female/SC/ST) | AFCAT ₹550",
+  "simpleBullets": [
+    "Held TWICE every year — one of the fastest paths to Group-A Gazetted Officer rank right after college.",
+    "Strict age window (19–25 yrs) with NO caste age relaxation for Armed Forces induction.",
+    "BTech grads can apply for BOTH UPSC CDS AND IAF Technical Branch (EKT / direct SSC Tech entries in Army TGC/SSC Tech without written exam!).",
+    "5-day SSB Psychological + Group + Personal Interview determines final recommendation."
+  ],
+  "selectionStages": [
+    "Written Exam (CDS/AFCAT — exempt in Army SSC-Tech/TGC)",
+    "5-Day SSB Interview",
+    "Medical Board"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "Written + SSB",
+        "topics": [
+          "English",
+          "General Knowledge",
+          "Elementary Mathematics (exempt for OTA)",
+          "Air Force EKT (CS/Mech/ECE for Technical)"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://upsc.gov.in/",
+    "notificationUrl": "https://joinindianarmy.nic.in/",
+    "applyUrl": "https://upsconline.gov.in/"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "e4b2adc44ed8b35a",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.331Z",
+  "updateHistory": []
+}

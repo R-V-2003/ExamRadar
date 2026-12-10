@@ -1,0 +1,96 @@
+{
+  "id": "nic-scientist-b",
+  "title": "NIC Scientist-B & Scientific/Technical Assistant-A",
+  "shortName": "NIC Scientist-B",
+  "organization": "National Informatics Centre (MeitY / NIELIT)",
+  "sector": "tech-psu",
+  "level": "Central Govt (MeitY)",
+  "govPrepEligible": true,
+  "eligibility": {
+    "degrees": [
+      "btech",
+      "be",
+      "mtech",
+      "mca",
+      "msc_cs"
+    ],
+    "branches": [
+      "cs",
+      "it",
+      "ece"
+    ],
+    "minAge": 18,
+    "maxAge": 30,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 0,
+    "note": "B.E./B.Tech in CS/IT/Electronics or MCA / M.Sc (CS/IT). STA-A also accepts B.Sc IT/CS or BCA with post-grad/diploma norms."
+  },
+  "timeline": {
+    "notificationDate": "Periodic Central Cycle",
+    "applyStart": "Periodic Notice",
+    "applyEnd": null,
+    "examDate": "Expected Upcoming Cycle",
+    "frequency": "Periodic (1–2 Years)",
+    "status": "upcoming"
+  },
+  "vacancies": "400–600 posts when notified",
+  "salary": {
+    "payLevel": "Level 10 (Scientist-B) / Level 6 (STA-A)",
+    "basicPayInr": 56100,
+    "inHandEstimate": "₹85,000+ (Scientist-B) | ₹54,000+ (STA-A)"
+  },
+  "applicationFee": "₹800 Gen/OBC (SC/ST/PwBD/Women typically exempted)",
+  "simpleBullets": [
+    "Recruits core tech officers building Digital India portals (DigiLocker, eHospital, Parivahan).",
+    "Written exam: 65% Technical CS/IT + 35% Generic Reasoning, Quantitative & English.",
+    "No percentage cutoff barrier in standard NIC Scientist-B notices — only pass degree required.",
+    "Scientist-B requires Written + Interview; STA-A selection is purely based on Written score."
+  ],
+  "selectionStages": [
+    "Computer Based Exam (120 MCQs, Negative Marking -0.25)",
+    "Interview (Scientist-B only)"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "Technical Section (65%)",
+        "topics": [
+          "Cloud & Web Tech",
+          "Cyber Security Basics",
+          "OS & Networks",
+          "DBMS & SQL",
+          "DSA & OOP (C++/Java)",
+          "Software Engineering",
+          "AI/ML Basics"
+        ]
+      },
+      {
+        "name": "Generic Section (35%)",
+        "topics": [
+          "Logical Reasoning",
+          "Analytical Ability",
+          "Quantitative & Qualitative",
+          "General Aptitude"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://www.calicut.nielit.in/nic/",
+    "notificationUrl": "https://www.nic.in/recruitment/",
+    "applyUrl": "https://www.nic.in/recruitment/"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "7e046130382b45f0",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.331Z",
+  "updateHistory": []
+}

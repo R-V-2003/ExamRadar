@@ -1,0 +1,95 @@
+{
+  "id": "ssc-cgl",
+  "title": "SSC Combined Graduate Level (CGL — Group B & C Ministries)",
+  "shortName": "SSC CGL",
+  "organization": "Staff Selection Commission (SSC)",
+  "sector": "central-ssc",
+  "level": "Central Ministries (Income Tax, CBI, MEA, CAG)",
+  "govPrepEligible": true,
+  "eligibility": {
+    "degrees": [
+      "btech",
+      "be",
+      "bca",
+      "bsc_cs",
+      "bsc_general",
+      "bcom",
+      "ba",
+      "mca",
+      "mtech",
+      "msc_cs",
+      "any_graduate"
+    ],
+    "branches": [
+      "all"
+    ],
+    "minAge": 18,
+    "maxAge": 30,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 0,
+    "note": "Any Bachelor degree from a recognized university (18–27 yrs or 20–30 yrs depending on ministry post)."
+  },
+  "timeline": {
+    "notificationDate": "May / June (Annual Calendar)",
+    "applyStart": "June – July",
+    "applyEnd": null,
+    "examDate": "Tier-I Aug/Sept • Tier-II Dec",
+    "frequency": "Annual (SSC Fixed Calendar)",
+    "status": "upcoming"
+  },
+  "vacancies": "14,000–17,700+ posts annually across 30+ central ministries",
+  "salary": {
+    "payLevel": "Pay Level 4 to Level 8 (Inspector / ASO posts at Level 7)",
+    "basicPayInr": 44900,
+    "inHandEstimate": "₹72,000 – ₹84,000 / month (Level 7 ASO MEA / Income Tax Inspector)"
+  },
+  "applicationFee": "₹100 Gen/OBC/EWS Male | Free Female/SC/ST/PwBD",
+  "simpleBullets": [
+    "Open to EVERY graduate (B.Tech, BCA, B.Com, BA, B.Sc) with India highest Central Govt vacancy volume.",
+    "Tier-I is qualifying objective CBT; Final merit depends ONLY on Tier-II (Maths, Reasoning, English, GK + Qualifying Computer Knowledge & Typing).",
+    "BTech graduates consistently score high thanks to quantitative speed and Tier-II qualifying Computer Knowledge module.",
+    "One-Time Registration (OTR) is now required on ssc.gov.in before applying."
+  ],
+  "selectionStages": [
+    "Tier-I (Qualifying CBT)",
+    "Tier-II (Merit + Computer + DEST Typing Test)"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "Quantitative & Reasoning",
+        "topics": [
+          "Arithmetic (Percentage, Ratio, Profit/Loss, SI/CI, Time/Work)",
+          "Advanced Math (Geometry, Algebra, Trig, Mensuration)",
+          "Verbal & Non-Verbal Reasoning"
+        ]
+      },
+      {
+        "name": "English, GA & Computer Module",
+        "topics": [
+          "Grammar, Vocab, Comprehension",
+          "History, Polity, Economy, Science, Current Affairs",
+          "Computer Basics, MS Office, Networking & Cyber Security"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://ssc.gov.in/",
+    "notificationUrl": "https://ssc.gov.in/",
+    "applyUrl": "https://ssc.gov.in/"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "7ae8d559d7d70d20",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.331Z",
+  "updateHistory": []
+}

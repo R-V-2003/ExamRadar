@@ -1,0 +1,831 @@
+{
+  "generatedAt": "2026-12-10T05:25:51.806Z",
+  "totalExams": 37,
+  "exams": [
+    {
+      "id": "aai-atc-junior-executive",
+      "title": "AAI Junior Executive (Air Traffic Control)",
+      "shortName": "AAI ATC",
+      "organization": "Airports Authority of India (AAI)",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "bsc_general"
+      ],
+      "branches": [
+        "cs",
+        "it",
+        "ece",
+        "ee",
+        "me",
+        "ce",
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 40000,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "fa4581eccf94576c"
+    },
+    {
+      "id": "barc-oces-dgfs",
+      "title": "BARC OCES / DGFS Scientific Officer (Engineering & Science)",
+      "shortName": "BARC Scientific Officer",
+      "organization": "Bhabha Atomic Research Centre (DAE)",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "mtech",
+        "msc_cs"
+      ],
+      "branches": [
+        "cs",
+        "it",
+        "me",
+        "ee",
+        "ece",
+        "ce"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 56100,
+      "updatedAt": "2026-12-10T05:25:51.743Z",
+      "contentHash": "047fac9860719f8f"
+    },
+    {
+      "id": "bprd-recruitment-2026-apply-offline-for-98-various-posts",
+      "title": "BPRD Recruitment 2026: Apply Offline for 98 Various Posts",
+      "shortName": "BPRD Recruitment 2026: Apply O",
+      "organization": "BPRD",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.759Z",
+      "contentHash": "9bffed04a0b6b3e7"
+    },
+    {
+      "id": "cgssb-forest-guard-recruitment-2026-notification-out-for",
+      "title": "CGSSB Forest Guard Recruitment 2026 Notification Out For 260 Posts, Apply Online from 8 Dec",
+      "shortName": "CGSSB Forest Guard Recruitment",
+      "organization": "CGSSB Forest Guard",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.757Z",
+      "contentHash": "d0bf814ff6fd62fc"
+    },
+    {
+      "id": "cochin-port-authority-recruitment-2026-notification-out",
+      "title": "Cochin Port Authority Recruitment 2026 Notification Out, Apply Online For 12 Posts",
+      "shortName": "Cochin Port Authority Recruitm",
+      "organization": "Cochin Port Authority",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.779Z",
+      "contentHash": "d4ffa675975ddc79"
+    },
+    {
+      "id": "dpcc-recruitment-2026-out-apply-online-for-54-engineers",
+      "title": "DPCC Recruitment 2026 Out, Apply Online for 54 Engineers and Scientists Posts",
+      "shortName": "DPCC Recruitment 2026 Out, App",
+      "organization": "DPCC",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.795Z",
+      "contentHash": "8da5bfd5455bde44"
+    },
+    {
+      "id": "drdo-rac-scientist-b",
+      "title": "DRDO RAC Scientist-B (CSE / ECE / Mechanical / Electrical)",
+      "shortName": "DRDO Scientist-B",
+      "organization": "Defence Research & Development Organisation (RAC)",
+      "sector": "defence",
+      "degrees": [
+        "btech",
+        "be",
+        "mtech"
+      ],
+      "branches": [
+        "cs",
+        "it",
+        "ece",
+        "me",
+        "ee",
+        "ce"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 56100,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "ef107bce3ace5f13"
+    },
+    {
+      "id": "dsssb-recruitment-2026-1979-vacancies-apply-from-june-16",
+      "title": "DSSSB Recruitment 2026: 1979 Vacancies, Apply from June 16",
+      "shortName": "DSSSB Recruitment 2026: 1979 V",
+      "organization": "DSSSB",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.790Z",
+      "contentHash": "d7a41183f5823a26"
+    },
+    {
+      "id": "gate-psu-cs",
+      "title": "GATE CS/IT PSU Recruitment Track (IOCL, ONGC, NTPC, PGCIL, GAIL)",
+      "shortName": "GATE CS PSU",
+      "organization": "IIT/IISc GATE + Maharatna PSUs",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "mtech",
+        "mca",
+        "msc_cs"
+      ],
+      "branches": [
+        "cs",
+        "it"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 60000,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "34846ee53570f41c"
+    },
+    {
+      "id": "hartron-junior-programmer-recruitment-2026-notification",
+      "title": "Hartron Junior Programmer Recruitment 2026 Notification Out For 530 Posts",
+      "shortName": "Hartron Junior Programmer Recr",
+      "organization": "Hartron Junior Programmer",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "cs",
+        "it"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.766Z",
+      "contentHash": "621506b6a98443a1"
+    },
+    {
+      "id": "hsedcl-recruitment-2026-notification-vacancies-eligibili",
+      "title": "HSEDCL Recruitment 2026: Notification, Vacancies & Eligibility",
+      "shortName": "HSEDCL Recruitment 2026: Notif",
+      "organization": "HSEDCL",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.763Z",
+      "contentHash": "92e3be0e234328b9"
+    },
+    {
+      "id": "ibps-po",
+      "title": "IBPS PO (Probationary Officer / Management Trainee)",
+      "shortName": "IBPS PO",
+      "organization": "Institute of Banking Personnel Selection (IBPS)",
+      "sector": "banking-finance",
+      "degrees": [
+        "btech",
+        "be",
+        "bca",
+        "bsc_cs",
+        "bsc_general",
+        "bcom",
+        "ba",
+        "mca",
+        "mtech",
+        "msc_cs",
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 48480,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "b92f13f9c27830d5"
+    },
+    {
+      "id": "ibps-so-it",
+      "title": "IBPS Specialist Officer (IT Officer Scale-I)",
+      "shortName": "IBPS SO IT",
+      "organization": "Institute of Banking Personnel Selection (IBPS)",
+      "sector": "banking-finance",
+      "degrees": [
+        "btech",
+        "be",
+        "mca",
+        "mtech",
+        "msc_cs"
+      ],
+      "branches": [
+        "cs",
+        "it",
+        "ece"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 48480,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "c8d6f0056366ff45"
+    },
+    {
+      "id": "isro-icrb-scientist-cs",
+      "title": "ISRO Scientist / Engineer SC (Computer Science & IT)",
+      "shortName": "ISRO ICRB CS",
+      "organization": "Indian Space Research Organisation (ISRO)",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "mtech",
+        "mca"
+      ],
+      "branches": [
+        "cs",
+        "it"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 56100,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "c276c035387484f6"
+    },
+    {
+      "id": "isro-sdsc-shar-apprentice-recruitment-2026-400-vacancies",
+      "title": "ISRO SDSC SHAR Apprentice Recruitment 2026: 400 Vacancies, Apply Till November 26",
+      "shortName": "ISRO SDSC SHAR Apprentice Recr",
+      "organization": "ISRO SDSC SHAR Apprentice",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.748Z",
+      "contentHash": "1b47bea77f8a6852"
+    },
+    {
+      "id": "mp-apex-bank-exam-date-2026-out-check-full-exam-schedule",
+      "title": "MP Apex Bank Exam Date 2026 Out, Check Full Exam Schedule",
+      "shortName": "MP Apex Bank Exam Date 2026 Ou",
+      "organization": "MP Apex Bank",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.792Z",
+      "contentHash": "36d1841ebd9c4173"
+    },
+    {
+      "id": "mp-iti-to-recruitment-2027-release-soon-for-884-iti-trai",
+      "title": "MP ITI TO Recruitment 2027 Release Soon for 884 ITI Training Officer Vacancies",
+      "shortName": "MP ITI TO Recruitment 2027 Rel",
+      "organization": "MP ITI TO",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.754Z",
+      "contentHash": "6ad2bf0f42f30955"
+    },
+    {
+      "id": "mphc-senior-computer-programmer-assistant-recruitment-20",
+      "title": "MPHC Senior Computer Programmer Assistant Recruitment 2026 Notification Out For 130 Posts",
+      "shortName": "MPHC Senior Computer Programme",
+      "organization": "MPHC Senior Computer Programmer Assistant",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "cs",
+        "it"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.781Z",
+      "contentHash": "76c3e89067065886"
+    },
+    {
+      "id": "nbems-recruitment-2026-exam-on-september-5-and-6-for-53",
+      "title": "NBEMS Recruitment 2026 exam on September 5 and 6 for 53 Group A, B and C posts - The Times of India",
+      "shortName": "NBEMS Recruitment 2026 exam on",
+      "organization": "NBEMS",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.775Z",
+      "contentHash": "9789b62d068fef84"
+    },
+    {
+      "id": "nic-scientist-b",
+      "title": "NIC Scientist-B & Scientific/Technical Assistant-A",
+      "shortName": "NIC Scientist-B",
+      "organization": "National Informatics Centre (MeitY / NIELIT)",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "mtech",
+        "mca",
+        "msc_cs"
+      ],
+      "branches": [
+        "cs",
+        "it",
+        "ece"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 56100,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "7e046130382b45f0"
+    },
+    {
+      "id": "nielit-scientist-c-stqc",
+      "title": "NIELIT / STQC Scientific & Technical Officer (Scientist-B/C)",
+      "shortName": "NIELIT / STQC Tech",
+      "organization": "NIELIT / MeitY (STQC / CERT-In)",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "mca",
+        "mtech",
+        "msc_cs"
+      ],
+      "branches": [
+        "cs",
+        "it",
+        "ece"
+      ],
+      "status": "rolling",
+      "applyEnd": null,
+      "basicPayInr": 56100,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "aa0accd424e9a3e2"
+    },
+    {
+      "id": "ossc-cgl-exam-date-2026-out-at-ossc-gov-in-check-new-exa",
+      "title": "OSSC CGL Exam Date 2026 Out at ossc.gov.in, Check New Exam Schedule Details",
+      "shortName": "OSSC CGL Exam Date 2026 Out at",
+      "organization": "OSSC CGL Exam",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.786Z",
+      "contentHash": "867f0c1eb51fec71"
+    },
+    {
+      "id": "rbi-grade-b-general",
+      "title": "RBI Grade B Officer (General)",
+      "shortName": "RBI Grade B",
+      "organization": "Reserve Bank of India (RBI)",
+      "sector": "banking-finance",
+      "degrees": [
+        "btech",
+        "be",
+        "bca",
+        "bsc_cs",
+        "bsc_general",
+        "bcom",
+        "ba",
+        "mca",
+        "mtech",
+        "msc_cs",
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 55200,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "84e1f3cbb2075573"
+    },
+    {
+      "id": "riico-exam-date-2026-out-for-98-various-posts-check-exam",
+      "title": "RIICO Exam Date 2026 Out for 98 Various Posts, Check Exam Schedule",
+      "shortName": "RIICO Exam Date 2026 Out for 9",
+      "organization": "RIICO Exam Date",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.784Z",
+      "contentHash": "5c07d00296bc9af5"
+    },
+    {
+      "id": "rpsc-programmer",
+      "title": "RPSC Programmer (Department of IT & Communication)",
+      "shortName": "RPSC Programmer",
+      "organization": "Rajasthan Public Service Commission (RPSC)",
+      "sector": "state-it",
+      "degrees": [
+        "btech",
+        "be",
+        "mca",
+        "mtech",
+        "msc_cs"
+      ],
+      "branches": [
+        "cs",
+        "it",
+        "ece"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 44300,
+      "updatedAt": "2026-12-10T05:25:51.773Z",
+      "contentHash": "d7ef9c43f932bae6"
+    },
+    {
+      "id": "rrb-je-it-technical",
+      "title": "RRB Junior Engineer (JE) & Depot Material / Chemical / IT",
+      "shortName": "RRB JE / IT",
+      "organization": "Railway Recruitment Boards (RRB)",
+      "sector": "railways",
+      "degrees": [
+        "diploma",
+        "btech",
+        "be",
+        "bca",
+        "bsc_cs",
+        "mca"
+      ],
+      "branches": [
+        "cs",
+        "it",
+        "ece",
+        "ee",
+        "me",
+        "ce"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 35400,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "237dfd7b9863dee5"
+    },
+    {
+      "id": "rrb-ntpc-graduate",
+      "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+      "shortName": "RRB NTPC Grad",
+      "organization": "Railway Recruitment Boards (RRB)",
+      "sector": "railways",
+      "degrees": [
+        "btech",
+        "be",
+        "bca",
+        "bsc_cs",
+        "bsc_general",
+        "bcom",
+        "ba",
+        "mca",
+        "mtech",
+        "msc_cs",
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 35400,
+      "updatedAt": "2026-12-10T05:25:51.746Z",
+      "contentHash": "311d10c5fb39b8a9"
+    },
+    {
+      "id": "rssb-computer-instructor",
+      "title": "RSSB Basic & Senior Computer Instructor (Anudeshak)",
+      "shortName": "Computer Instructor",
+      "organization": "Rajasthan Staff Selection Board (RSSB)",
+      "sector": "state-it",
+      "degrees": [
+        "btech",
+        "be",
+        "bca",
+        "bsc_cs",
+        "mca",
+        "mtech",
+        "msc_cs"
+      ],
+      "branches": [
+        "cs",
+        "it",
+        "ece",
+        "ee"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 26300,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "9187113061910234"
+    },
+    {
+      "id": "sebi-grade-a-it",
+      "title": "SEBI Grade A Assistant Manager (Information Technology)",
+      "shortName": "SEBI Grade A IT",
+      "organization": "Securities and Exchange Board of India (SEBI)",
+      "sector": "banking-finance",
+      "degrees": [
+        "btech",
+        "be",
+        "mca",
+        "mtech"
+      ],
+      "branches": [
+        "cs",
+        "it",
+        "ece",
+        "ee",
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 44500,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "7e355414e5a5f24d"
+    },
+    {
+      "id": "ssc-cgl",
+      "title": "SSC Combined Graduate Level (CGL — Group B & C Ministries)",
+      "shortName": "SSC CGL",
+      "organization": "Staff Selection Commission (SSC)",
+      "sector": "central-ssc",
+      "degrees": [
+        "btech",
+        "be",
+        "bca",
+        "bsc_cs",
+        "bsc_general",
+        "bcom",
+        "ba",
+        "mca",
+        "mtech",
+        "msc_cs",
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 44900,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "7ae8d559d7d70d20"
+    },
+    {
+      "id": "ssc-chsl",
+      "title": "SSC Combined Higher Secondary Level (CHSL 10+2)",
+      "shortName": "SSC CHSL",
+      "organization": "Staff Selection Commission (SSC)",
+      "sector": "central-ssc",
+      "degrees": [
+        "12th",
+        "diploma",
+        "btech",
+        "be",
+        "bca",
+        "bsc_cs",
+        "bsc_general",
+        "bcom",
+        "ba",
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 19900,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "997cf8a0fcabc9cd"
+    },
+    {
+      "id": "ssc-je",
+      "title": "SSC Junior Engineer (Civil / Mechanical / Electrical)",
+      "shortName": "SSC JE",
+      "organization": "Staff Selection Commission (SSC)",
+      "sector": "tech-psu",
+      "degrees": [
+        "diploma",
+        "btech",
+        "be"
+      ],
+      "branches": [
+        "ce",
+        "me",
+        "ee"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 35400,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "1062c7b713addbca"
+    },
+    {
+      "id": "supreme-court-of-india-technical-court-assistant-recruit",
+      "title": "Supreme Court of India Technical Court Assistant Recruitment 2026 Out, Apply Online Starts for 15 Vacancies",
+      "shortName": "Supreme Court of India Technic",
+      "organization": "Supreme Court of India Technical Court Assistant",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.769Z",
+      "contentHash": "6eea26013aeb5190"
+    },
+    {
+      "id": "uksssc-draftsman-recruitment-2026-notification-out-for-1",
+      "title": "UKSSSC Draftsman Recruitment 2026 Notification OUT for 186 Posts; Check Group C Eligibility & Vacancy Details Here",
+      "shortName": "UKSSSC Draftsman Recruitment 2",
+      "organization": "UKSSSC Draftsman",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.751Z",
+      "contentHash": "cf39fed08e716887"
+    },
+    {
+      "id": "upsc-cds-ota",
+      "title": "UPSC CDS / AFCAT Defence Commissioned Officer (Tech & Non-Tech)",
+      "shortName": "UPSC CDS / AFCAT",
+      "organization": "UPSC (Army/Navy/Air Force) & IAF AFCAT",
+      "sector": "defence",
+      "degrees": [
+        "btech",
+        "be",
+        "bca",
+        "bsc_cs",
+        "bsc_general",
+        "bcom",
+        "ba",
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 56100,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "e4b2adc44ed8b35a"
+    },
+    {
+      "id": "upsc-cse",
+      "title": "UPSC Civil Services Examination (IAS / IPS / IFS)",
+      "shortName": "UPSC CSE",
+      "organization": "Union Public Service Commission (UPSC)",
+      "sector": "civil-services",
+      "degrees": [
+        "btech",
+        "be",
+        "bca",
+        "bsc_cs",
+        "bsc_general",
+        "bcom",
+        "ba",
+        "mca",
+        "mtech",
+        "msc_cs",
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 56100,
+      "updatedAt": "2026-12-10T05:25:51.331Z",
+      "contentHash": "b6c14d2589e0e36b"
+    },
+    {
+      "id": "upsc-epfo-apfc-exam-date-2026-out-check-exam-schedule",
+      "title": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule",
+      "shortName": "UPSC EPFO APFC Exam Date 2026 ",
+      "organization": "UPSC EPFO APFC",
+      "sector": "civil-services",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-10T05:25:51.740Z",
+      "contentHash": "46520c601b6588e6"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "rpsc-programmer",
+  "title": "RPSC Programmer (Department of IT & Communication)",
+  "shortName": "RPSC Programmer",
+  "organization": "Rajasthan Public Service Commission (RPSC)",
+  "sector": "state-it",
+  "level": "State Govt Gazetted (Rajasthan)",
+  "govPrepEligible": true,
+  "eligibility": {
+    "degrees": [
+      "btech",
+      "be",
+      "mca",
+      "mtech",
+      "msc_cs"
+    ],
+    "branches": [
+      "cs",
+      "it",
+      "ece"
+    ],
+    "minAge": 21,
+    "maxAge": 40,
+    "ageRelaxation": {
+      "obc": 5,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 0,
+    "note": "B.E./B.Tech/M.Sc in IT/CS/Electronics & Comm OR MCA. Candidates from outside Rajasthan apply under General category."
+  },
+  "timeline": {
+    "notificationDate": "2024-07-08",
+    "applyStart": "SSO Rajasthan Portal",
+    "applyEnd": null,
+    "examDate": "Paper I & Paper II (Same Day)",
+    "frequency": "Periodic State Drive",
+    "status": "upcoming"
+  },
+  "vacancies": "200–350 Gazetted State IT Officer posts",
+  "salary": {
+    "payLevel": "Pay Matrix Level 12 (Grade Pay ₹4,800)",
+    "basicPayInr": 44300,
+    "inHandEstimate": "₹65,000 – ₹78,000 / month after 2-year probation"
+  },
+  "applicationFee": "₹600 Gen/Other State | ₹400 Reserved",
+  "simpleBullets": [
+    "Direct State Gazetted Officer IT job — NO Interview in standard RPSC Programmer selection!",
+    "Purely 2 written objective papers (100 marks each): Paper I (Reasoning + DBMS + CN) & Paper II (SAD + Java/OOP).",
+    "Open up to Age 40 (General) — much wider age window than Central PSUs.",
+    "Requires clean mastery of DBMS normalization, SQL, Computer Networks, and Java programming."
+  ],
+  "selectionStages": [
+    "Written Objective Paper I & Paper II",
+    "Document Verification (No Interview)"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "Paper I",
+        "topics": [
+          "Reasoning, Numerical & GK (Rajasthan/India)",
+          "DBMS & SQL",
+          "Data Communication & Computer Networks"
+        ]
+      },
+      {
+        "name": "Paper II",
+        "topics": [
+          "System Analysis & Design (SAD)",
+          "Programming Concepts & Java (OOP, Servlets, JSP, Threads)"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://rpsc.rajasthan.gov.in/",
+    "notificationUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS05wOWlYTFFtRnJsZVJIbk01Uk1NZGRFcHNnb2dxbklTLV8zd1k2bW9YV3pUakZlY2tlaXM0anh3ZnVJck1JZnBqaHZwelVlTU4wUkdScFB3ekVEV3lUVEtHd1dIQVU3Qkx5c0RVQ0JoZWFtUHZoM3p6UV9XTzRSaDVVMW9aemdVOEJ2NlpmWmNvSzZwSjcwVWlXNDVWU1NJYlFHQW16VTFBUkhSTm5aNXhQdUJKbHlHcFYwdlhNU2JNTkZ4cnVIMlE5a3ZuSGo5X1d5b3FLal8?oc=5",
+    "applyUrl": "https://sso.rajasthan.gov.in/"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "d7ef9c43f932bae6",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.773Z",
+  "updateHistory": [
+    {
+      "at": "2026-12-10T05:25:51.773Z",
+      "changedFields": [
+        "timeline",
+        "links"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS05wOWlYTFFtRnJsZVJIbk01Uk1NZGRFcHNnb2dxbklTLV8zd1k2bW9YV3pUakZlY2tlaXM0anh3ZnVJck1JZnBqaHZwelVlTU4wUkdScFB3ekVEV3lUVEtHd1dIQVU3Qkx5c0RVQ0JoZWFtUHZoM3p6UV9XTzRSaDVVMW9aemdVOEJ2NlpmWmNvSzZwSjcwVWlXNDVWU1NJYlFHQW16VTFBUkhSTm5aNXhQdUJKbHlHcFYwdlhNU2JNTkZ4cnVIMlE5a3ZuSGo5X1d5b3FLal8?oc=5"
+    }
+  ]
+}

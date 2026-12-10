@@ -1,0 +1,88 @@
+{
+  "id": "rrb-je-it-technical",
+  "title": "RRB Junior Engineer (JE) & Depot Material / Chemical / IT",
+  "shortName": "RRB JE / IT",
+  "organization": "Railway Recruitment Boards (RRB)",
+  "sector": "railways",
+  "level": "Central Railways Technical (Level 6)",
+  "govPrepEligible": true,
+  "eligibility": {
+    "degrees": [
+      "diploma",
+      "btech",
+      "be",
+      "bca",
+      "bsc_cs",
+      "mca"
+    ],
+    "branches": [
+      "cs",
+      "it",
+      "ece",
+      "ee",
+      "me",
+      "ce"
+    ],
+    "minAge": 18,
+    "maxAge": 33,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 0,
+    "note": "3-year Engineering Diploma OR B.E./B.Tech in Mechanical/Electrical/Civil/ECE; IT post additionally accepts PGDCA / B.Sc(CS) / BCA / B.Tech IT/CS!"
+  },
+  "timeline": {
+    "notificationDate": "Annual RRB Tech Cycle",
+    "applyStart": "Seasonal Notice",
+    "applyEnd": null,
+    "examDate": "CBT-1 + CBT-2",
+    "frequency": "Annual",
+    "status": "upcoming"
+  },
+  "vacancies": "7,000+ Technical Engineer vacancies across Railway Zones",
+  "salary": {
+    "payLevel": "Pay Level 6 (7th CPC)",
+    "basicPayInr": 35400,
+    "inHandEstimate": "₹54,000 – ₹64,000 / month + Railway Allowances"
+  },
+  "applicationFee": "₹500 (₹400 refund after CBT-1) | ₹250 Reserved (Full refund)",
+  "simpleBullets": [
+    "Open to BOTH Engineering Diploma holders AND B.Tech/BCA/B.Sc(CS) (specifically JE-IT accepts CS/BCA!).",
+    "CBT-1 is Maths, Reasoning, General Awareness & General Science; CBT-2 tests 100 marks of Technical branch subject + Basics of Computer/Environment.",
+    "No Interview — selection is directly based on CBT-2 score."
+  ],
+  "selectionStages": [
+    "CBT-1",
+    "CBT-2 (Technical + Env + Computer Basics)",
+    "Document Verification & Medical"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "CBT-2 CS/IT & Engineering",
+        "topics": [
+          "C/C++/Java, DBMS, OS, Networking (JE-IT)",
+          "Branch Core for ME/EE/CE/ECE",
+          "Environment & Pollution Control",
+          "General Awareness & Physics/Chemistry"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://www.rrbapply.gov.in/",
+    "notificationUrl": "https://www.rrbapply.gov.in/",
+    "applyUrl": "https://www.rrbapply.gov.in/"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "237dfd7b9863dee5",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.331Z",
+  "updateHistory": []
+}

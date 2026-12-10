@@ -1,0 +1,132 @@
+[
+  {
+    "runId": "run-1796880385637",
+    "ranAt": "2026-12-10T05:26:25.637Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 20,
+    "addedCount": 0,
+    "updatedCount": 0,
+    "skippedCount": 20,
+    "durationMs": 396,
+    "changes": [],
+    "notes": "Synced via RSS + deterministic extractor (20 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
+    "runId": "run-1796880352836",
+    "ranAt": "2026-12-10T05:25:52.836Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 20,
+    "addedCount": 0,
+    "updatedCount": 0,
+    "skippedCount": 20,
+    "durationMs": 420,
+    "changes": [],
+    "notes": "Synced via RSS + deterministic extractor (20 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
+    "runId": "run-1796880351807",
+    "ranAt": "2026-12-10T05:25:51.807Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 20,
+    "addedCount": 17,
+    "updatedCount": 3,
+    "skippedCount": 0,
+    "durationMs": 478,
+    "changes": [
+      {
+        "action": "added",
+        "id": "upsc-epfo-apfc-exam-date-2026-out-check-exam-schedule",
+        "title": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule"
+      },
+      {
+        "action": "updated",
+        "id": "barc-oces-dgfs",
+        "title": "BARC OCES / DGFS Scientific Officer (Engineering & Science)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      },
+      {
+        "action": "updated",
+        "id": "rrb-ntpc-graduate",
+        "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "isro-sdsc-shar-apprentice-recruitment-2026-400-vacancies",
+        "title": "ISRO SDSC SHAR Apprentice Recruitment 2026: 400 Vacancies, Apply Till November 26"
+      },
+      {
+        "action": "added",
+        "id": "uksssc-draftsman-recruitment-2026-notification-out-for-1",
+        "title": "UKSSSC Draftsman Recruitment 2026 Notification OUT for 186 Posts; Check Group C Eligibility & Vacancy Details Here"
+      },
+      {
+        "action": "added",
+        "id": "mp-iti-to-recruitment-2027-release-soon-for-884-iti-trai",
+        "title": "MP ITI TO Recruitment 2027 Release Soon for 884 ITI Training Officer Vacancies"
+      },
+      {
+        "action": "added",
+        "id": "cgssb-forest-guard-recruitment-2026-notification-out-for",
+        "title": "CGSSB Forest Guard Recruitment 2026 Notification Out For 260 Posts, Apply Online from 8 Dec"
+      },
+      {
+        "action": "added",
+        "id": "bprd-recruitment-2026-apply-offline-for-98-various-posts",
+        "title": "BPRD Recruitment 2026: Apply Offline for 98 Various Posts"
+      },
+      {
+        "action": "added",
+        "id": "hsedcl-recruitment-2026-notification-vacancies-eligibili",
+        "title": "HSEDCL Recruitment 2026: Notification, Vacancies & Eligibility"
+      },
+      {
+        "action": "added",
+        "id": "hartron-junior-programmer-recruitment-2026-notification",
+        "title": "Hartron Junior Programmer Recruitment 2026 Notification Out For 530 Posts"
+      },
+      {
+        "action": "added",
+        "id": "supreme-court-of-india-technical-court-assistant-recruit",
+        "title": "Supreme Court of India Technical Court Assistant Recruitment 2026 Out, Apply Online Starts for 15 Vacancies"
+      },
+      {
+        "action": "updated",
+        "id": "rpsc-programmer",
+        "title": "RPSC Programmer (Department of IT & Communication)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "nbems-recruitment-2026-exam-on-september-5-and-6-for-53",
+        "title": "NBEMS Recruitment 2026 exam on September 5 and 6 for 53 Group A, B and C posts - The Times of India"
+      },
+      {
+        "action": "added",
+        "id": "cochin-port-authority-recruitment-2026-notification-out",
+        "title": "Cochin Port Authority Recruitment 2026 Notification Out, Apply Online For 12 Posts"
+      },
+      {
+        "action": "added",
+        "id": "mphc-senior-computer-programmer-assistant-recruitment-20",
+        "title": "MPHC Senior Computer Programmer Assistant Recruitment 2026 Notification Out For 130 Posts"
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (20 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "id": "upsc-cse",
+  "title": "UPSC Civil Services Examination (IAS / IPS / IFS)",
+  "shortName": "UPSC CSE",
+  "organization": "Union Public Service Commission (UPSC)",
+  "sector": "civil-services",
+  "level": "Central All India Services (Group A)",
+  "govPrepEligible": false,
+  "eligibility": {
+    "degrees": [
+      "btech",
+      "be",
+      "bca",
+      "bsc_cs",
+      "bsc_general",
+      "bcom",
+      "ba",
+      "mca",
+      "mtech",
+      "msc_cs",
+      "any_graduate"
+    ],
+    "branches": [
+      "all"
+    ],
+    "minAge": 21,
+    "maxAge": 32,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 0,
+    "note": "Any graduate degree; minimum age 21 on Aug 1. Max 6 attempts (General), 9 (OBC), unlimited up to age limit (SC/ST)."
+  },
+  "timeline": {
+    "notificationDate": "January / February (Annual)",
+    "applyStart": "February",
+    "applyEnd": null,
+    "examDate": "Prelims May • Mains Aug/Sept",
+    "frequency": "Annual (Fixed UPSC Calendar)",
+    "status": "upcoming"
+  },
+  "vacancies": "900–1,100 Group-A Services seats",
+  "salary": {
+    "payLevel": "Level 10 Starting → Level 18 Apex",
+    "basicPayInr": 56100,
+    "inHandEstimate": "₹95,000+ starting incl. Govt Residence, Security & Transport"
+  },
+  "applicationFee": "₹100 Gen/OBC/EWS Male | Free Female/SC/ST/PwBD",
+  "simpleBullets": [
+    "Premier Group-A administrative exam open to ANY graduate from any stream (60%+ engineers clear it annually).",
+    "3-stage cycle: Prelims (GS + qualifying CSAT), Descriptive Mains (9 Papers incl. 1 Optional Subject), Personality Test.",
+    "Engineering/Science graduates can choose Maths, Physics, Sociology, PSIR, or Geography as Optional.",
+    "Requires OTR profile on upsconline.gov.in."
+  ],
+  "selectionStages": [
+    "Prelims (Objective)",
+    "Mains (Descriptive + Essay + Optional)",
+    "Interview (Personality Test)"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "Prelims GS & CSAT",
+        "topics": [
+          "Indian Polity & Governance",
+          "Modern History & Culture",
+          "Geography & Environment",
+          "Indian Economy",
+          "Science & Tech",
+          "CSAT Comprehension & Reasoning"
+        ]
+      },
+      {
+        "name": "Mains (GS I–IV + Optional)",
+        "topics": [
+          "GS-1 Heritage/Society/Geo",
+          "GS-2 Polity/IR",
+          "GS-3 Economy/SciTech/Security",
+          "GS-4 Ethics & Case Studies",
+          "Chosen Optional (500 Marks)"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://upsc.gov.in/",
+    "notificationUrl": "https://upsc.gov.in/examinations/active-exams",
+    "applyUrl": "https://upsconline.gov.in/"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "b6c14d2589e0e36b",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.331Z",
+  "updateHistory": []
+}

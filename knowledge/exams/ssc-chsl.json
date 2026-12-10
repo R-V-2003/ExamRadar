@@ -1,0 +1,87 @@
+{
+  "id": "ssc-chsl",
+  "title": "SSC Combined Higher Secondary Level (CHSL 10+2)",
+  "shortName": "SSC CHSL",
+  "organization": "Staff Selection Commission (SSC)",
+  "sector": "central-ssc",
+  "level": "Central Ministries (10+2 Level LDC/JSA/DEO)",
+  "govPrepEligible": false,
+  "eligibility": {
+    "degrees": [
+      "12th",
+      "diploma",
+      "btech",
+      "be",
+      "bca",
+      "bsc_cs",
+      "bsc_general",
+      "bcom",
+      "ba",
+      "any_graduate"
+    ],
+    "branches": [
+      "all"
+    ],
+    "minAge": 18,
+    "maxAge": 27,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 0,
+    "note": "12th Class (10+2) pass from recognized board; graduates are also eligible if within 18–27 age limit."
+  },
+  "timeline": {
+    "notificationDate": "March / April (Annual)",
+    "applyStart": "April – May",
+    "applyEnd": null,
+    "examDate": "Tier-I Jun/Jul • Tier-II Oct",
+    "frequency": "Annual",
+    "status": "upcoming"
+  },
+  "vacancies": "3,500–4,500 LDC/JSA/DEO posts",
+  "salary": {
+    "payLevel": "Level 2 (LDC/JSA) to Level 4/5 (DEO)",
+    "basicPayInr": 19900,
+    "inHandEstimate": "₹34,000 – ₹48,000 / month depending on post & city class"
+  },
+  "applicationFee": "₹100 Gen/OBC/EWS Male | Free Female/SC/ST/PwBD",
+  "simpleBullets": [
+    "Best entry-level Central Govt desk exam starting directly after 12th pass (graduates can apply too).",
+    "Overlap is almost 85% identical to SSC CGL Tier-I & Tier-II, making it easy dual preparation.",
+    "Requires 35 WPM English (or 30 WPM Hindi) qualifying typing speed on Tier-II day."
+  ],
+  "selectionStages": [
+    "Tier-I (Qualifying)",
+    "Tier-II (Merit + Computer + Typing Test)"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "Shared SSC Core",
+        "topics": [
+          "English Language",
+          "General Intelligence",
+          "Quantitative Aptitude",
+          "General Awareness",
+          "Basic Computer Knowledge"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://ssc.gov.in/",
+    "notificationUrl": "https://ssc.gov.in/",
+    "applyUrl": "https://ssc.gov.in/"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "997cf8a0fcabc9cd",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.331Z",
+  "updateHistory": []
+}

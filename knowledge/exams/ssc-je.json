@@ -1,0 +1,81 @@
+{
+  "id": "ssc-je",
+  "title": "SSC Junior Engineer (Civil / Mechanical / Electrical)",
+  "shortName": "SSC JE",
+  "organization": "Staff Selection Commission (SSC)",
+  "sector": "tech-psu",
+  "level": "CPWD, MES, BRO, CWC (Level 6)",
+  "govPrepEligible": false,
+  "eligibility": {
+    "degrees": [
+      "diploma",
+      "btech",
+      "be"
+    ],
+    "branches": [
+      "ce",
+      "me",
+      "ee"
+    ],
+    "minAge": 18,
+    "maxAge": 32,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 0,
+    "note": "Degree or 3-year Diploma in Civil, Mechanical, or Electrical Engineering (note: CS/IT students are NOT eligible for SSC JE; BRO requires 2 yrs exp for Diploma)."
+  },
+  "timeline": {
+    "notificationDate": "February / March (Annual)",
+    "applyStart": "March",
+    "applyEnd": null,
+    "examDate": "Paper-I May/Jun • Paper-II Aug",
+    "frequency": "Annual",
+    "status": "upcoming"
+  },
+  "vacancies": "1,200–1,800 Junior Engineer Group-B posts",
+  "salary": {
+    "payLevel": "Level 6 (Group B Non-Gazetted)",
+    "basicPayInr": 35400,
+    "inHandEstimate": "₹55,000 – ₹66,000 / month + Central Allowances"
+  },
+  "applicationFee": "₹100 Gen/OBC/EWS Male | Free Female/SC/ST/PwBD",
+  "simpleBullets": [
+    "Strictly reserved for Civil, Mechanical, and Electrical Engineering Diploma or B.Tech holders.",
+    "Paper-I covers Reasoning (50), General Awareness (50), Technical Engineering (100); Paper-II is 100% Technical Objective CBT (300 marks).",
+    "Direct merit without interview — top ranks secure CPWD (Central Public Works Dept) or Central Water Commission."
+  ],
+  "selectionStages": [
+    "Paper-I CBT",
+    "Paper-II Technical CBT",
+    "Document Verification"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "Branch Technical",
+        "topics": [
+          "Civil: Structural, Surveying, RCC, Soil, Hydraulics",
+          "Electrical: Circuits, Machines, Power Systems",
+          "Mechanical: Thermo, Fluid, Production, SOM"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://ssc.gov.in/",
+    "notificationUrl": "https://ssc.gov.in/",
+    "applyUrl": "https://ssc.gov.in/"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "1062c7b713addbca",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.331Z",
+  "updateHistory": []
+}

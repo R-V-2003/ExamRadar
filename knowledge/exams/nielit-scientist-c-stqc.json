@@ -1,0 +1,83 @@
+{
+  "id": "nielit-scientist-c-stqc",
+  "title": "NIELIT / STQC Scientific & Technical Officer (Scientist-B/C)",
+  "shortName": "NIELIT / STQC Tech",
+  "organization": "NIELIT / MeitY (STQC / CERT-In)",
+  "sector": "tech-psu",
+  "level": "Central Govt Tech & Quality",
+  "govPrepEligible": true,
+  "eligibility": {
+    "degrees": [
+      "btech",
+      "be",
+      "mca",
+      "mtech",
+      "msc_cs"
+    ],
+    "branches": [
+      "cs",
+      "it",
+      "ece"
+    ],
+    "minAge": 18,
+    "maxAge": 30,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 60,
+    "note": "B.E./B.Tech in CS/IT/ECE or MCA / M.Sc Electronics/CS for Scientist-B (Scientist-C requires 4 yrs post-BE experience)."
+  },
+  "timeline": {
+    "notificationDate": "Rolling Project Notifications",
+    "applyStart": "Periodic Notice",
+    "applyEnd": null,
+    "examDate": "Written CBT + Interview",
+    "frequency": "Multiple cycles/yr",
+    "status": "rolling"
+  },
+  "vacancies": "40–200 posts across STQC/CERT-In/NIELIT drives",
+  "salary": {
+    "payLevel": "Level 10 (Scientist-B) / Level 11 (Scientist-C)",
+    "basicPayInr": 56100,
+    "inHandEstimate": "₹86,000+ / month (Group A Technical)"
+  },
+  "applicationFee": "₹800 Gen/OBC | Free SC/ST/PwBD/Women",
+  "simpleBullets": [
+    "Recruits cybersecurity, software quality, and testing engineers for MeitY labs like STQC & CERT-In.",
+    "Direct freshers are eligible for Scientist-B; experienced engineers (4+ yrs) qualify for Level 11 Scientist-C.",
+    "Question paper aligns strongly with NIC Scientist-B CS/IT core syllabus."
+  ],
+  "selectionStages": [
+    "Online Written Examination",
+    "Personal Interview"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "CS & Security Core",
+        "topics": [
+          "Software Testing & QA",
+          "Information & Network Security",
+          "DBMS & Web Apps",
+          "OS & DSA"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://www.nielit.gov.in/recruitments",
+    "notificationUrl": "https://www.nielit.gov.in/recruitments",
+    "applyUrl": "https://www.nielit.gov.in/recruitments"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "aa0accd424e9a3e2",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.331Z",
+  "updateHistory": []
+}

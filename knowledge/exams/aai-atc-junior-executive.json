@@ -1,0 +1,93 @@
+{
+  "id": "aai-atc-junior-executive",
+  "title": "AAI Junior Executive (Air Traffic Control)",
+  "shortName": "AAI ATC",
+  "organization": "Airports Authority of India (AAI)",
+  "sector": "tech-psu",
+  "level": "Central Miniratna PSU",
+  "govPrepEligible": true,
+  "eligibility": {
+    "degrees": [
+      "btech",
+      "be",
+      "bsc_general"
+    ],
+    "branches": [
+      "cs",
+      "it",
+      "ece",
+      "ee",
+      "me",
+      "ce",
+      "all"
+    ],
+    "minAge": 18,
+    "maxAge": 27,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 0,
+    "note": "Any B.E./B.Tech (must have studied Physics & Mathematics in at least one semester) OR B.Sc with Physics & Maths."
+  },
+  "timeline": {
+    "notificationDate": "Annual / Biennial Cycle",
+    "applyStart": "Seasonal Notice",
+    "applyEnd": null,
+    "examDate": "CBT + Voice Test",
+    "frequency": "Annual / Periodic",
+    "status": "upcoming"
+  },
+  "vacancies": "300–500 posts per drive",
+  "salary": {
+    "payLevel": "IDA E1 (₹40,000 – ₹1,40,000)",
+    "basicPayInr": 40000,
+    "inHandEstimate": "₹85,000 – ₹98,000 / month (CTC ~₹13 LPA incl. ATC rating allowance)"
+  },
+  "applicationFee": "₹1,000 (Exempted SC/ST/PwBD/Female/Apprentices)",
+  "simpleBullets": [
+    "One of the highest-paying PSU opportunities open to ALL B.Tech branches (CS, IT, Mech, Civil, ECE)!",
+    "No GATE needed — pure single-stage objective CBT (50% Aptitude/English + 50% 10+2 Physics & Mathematics).",
+    "No negative marking in standard AAI ATC CBT pattern, followed by Voice & Psychoactive test.",
+    "Condition: Your B.Tech degree transcript must show Physics AND Mathematics in at least one semester."
+  ],
+  "selectionStages": [
+    "Computer-Based Test (120 MCQs)",
+    "Document & Voice Test"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "Part B (Technical 60 Qs)",
+        "topics": [
+          "11th & 12th NCERT Physics (Optics, Electrostatics, Mechanics, Modern Physics)",
+          "Mathematics (Calculus, Matrices, Probability, Vectors, Differential Eqns)"
+        ]
+      },
+      {
+        "name": "Part A (Non-Tech 60 Qs)",
+        "topics": [
+          "English",
+          "General Intelligence/Reasoning",
+          "General Aptitude/Numerical",
+          "General Knowledge"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://www.aai.aero/en/careers/recruitment",
+    "notificationUrl": "https://www.aai.aero/en/careers/recruitment",
+    "applyUrl": "https://www.aai.aero/en/careers/recruitment"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "fa4581eccf94576c",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.331Z",
+  "updateHistory": []
+}

@@ -1,0 +1,98 @@
+{
+  "id": "gate-psu-cs",
+  "title": "GATE CS/IT PSU Recruitment Track (IOCL, ONGC, NTPC, PGCIL, GAIL)",
+  "shortName": "GATE CS PSU",
+  "organization": "IIT/IISc GATE + Maharatna PSUs",
+  "sector": "tech-psu",
+  "level": "Central Maharatna / Navratna PSUs",
+  "govPrepEligible": true,
+  "eligibility": {
+    "degrees": [
+      "btech",
+      "be",
+      "mtech",
+      "mca",
+      "msc_cs"
+    ],
+    "branches": [
+      "cs",
+      "it"
+    ],
+    "minAge": 18,
+    "maxAge": 28,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 65,
+    "note": "Valid GATE CS/IT score + B.E./B.Tech (most PSUs ask 60%–65% aggregate; no age bar to take GATE itself)."
+  },
+  "timeline": {
+    "notificationDate": "August (GATE Form)",
+    "applyStart": "August – September",
+    "applyEnd": null,
+    "examDate": "February (Every Year)",
+    "frequency": "Annual (Fixed GATE Feb Cycle)",
+    "status": "upcoming"
+  },
+  "vacancies": "300+ Computer Science PSU seats across India annually",
+  "salary": {
+    "payLevel": "IDA E2 Grade (₹50,000–1,60,000 or ₹60,000–1,80,000)",
+    "basicPayInr": 60000,
+    "inHandEstimate": "₹95,000 – ₹1,20,000 / month + PSU Perks (CTC ₹16–22 LPA)"
+  },
+  "applicationFee": "GATE Form ₹1,800 (₹900 Female/SC/ST/PwBD) + separate PSU portals",
+  "simpleBullets": [
+    "One standardized GATE exam in February unlocks recruitment in IOCL, NTPC, PGCIL, BHEL, DRDO, and BARC.",
+    "Each PSU publishes its own form requiring your GATE Registration ID after GATE results in March.",
+    "GATE CS rank under 800–1500 gives realistic interview calls depending on PSU vacancies.",
+    "Scores remain valid for 3 years for M.Tech/PhD and 1–2 years for PSU drives depending on notice."
+  ],
+  "selectionStages": [
+    "GATE Exam Score",
+    "PSU Individual Shortlisting",
+    "GD / Personal Interview"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "GATE CS Core",
+        "topics": [
+          "Engineering Math & Discrete Math",
+          "Digital Logic",
+          "COA",
+          "C & Data Structures",
+          "Algorithms",
+          "TOC",
+          "Compiler Design",
+          "OS",
+          "DBMS",
+          "Computer Networks"
+        ]
+      },
+      {
+        "name": "General Aptitude (15 Marks)",
+        "topics": [
+          "Verbal Aptitude",
+          "Quantitative & Spatial Aptitude",
+          "Analytical Reasoning"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://gate2026.iitg.ac.in/",
+    "notificationUrl": "https://gate2026.iitg.ac.in/",
+    "applyUrl": "https://gate2026.iitg.ac.in/"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "34846ee53570f41c",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.331Z",
+  "updateHistory": []
+}

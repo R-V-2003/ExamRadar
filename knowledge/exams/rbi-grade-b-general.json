@@ -1,0 +1,96 @@
+{
+  "id": "rbi-grade-b-general",
+  "title": "RBI Grade B Officer (General)",
+  "shortName": "RBI Grade B",
+  "organization": "Reserve Bank of India (RBI)",
+  "sector": "banking-finance",
+  "level": "Central Bank (India Central Banking)",
+  "govPrepEligible": false,
+  "eligibility": {
+    "degrees": [
+      "btech",
+      "be",
+      "bca",
+      "bsc_cs",
+      "bsc_general",
+      "bcom",
+      "ba",
+      "mca",
+      "mtech",
+      "msc_cs",
+      "any_graduate"
+    ],
+    "branches": [
+      "all"
+    ],
+    "minAge": 21,
+    "maxAge": 30,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 60,
+    "note": "Any Graduate with ≥60% (50% SC/ST/PwBD) OR Master degree with ≥55%."
+  },
+  "timeline": {
+    "notificationDate": "Mid-Year Annual Cycle",
+    "applyStart": "May – July",
+    "applyEnd": null,
+    "examDate": "Phase I & Phase II",
+    "frequency": "Annual",
+    "status": "upcoming"
+  },
+  "vacancies": "60–250 Officer seats",
+  "salary": {
+    "payLevel": "RBI Grade B Manager",
+    "basicPayInr": 55200,
+    "inHandEstimate": "₹1,35,000 – ₹1,55,000 / month incl. Mumbai housing/allowances"
+  },
+  "applicationFee": "₹850 Gen/OBC/EWS | ₹100 SC/ST/PwBD",
+  "simpleBullets": [
+    "Central banking leadership role with unmatched work-life balance and compensation.",
+    "Strict 60% graduation marks criterion (check Master 55% alternate eligibility if <60% in UG).",
+    "Phase II mixes Objective + Descriptive typing answers in Economic & Social Issues (ESI), Finance & Management (FM), and English."
+  ],
+  "selectionStages": [
+    "Phase I Objective",
+    "Phase II (ESI + FM + English)",
+    "Interview (75 Marks)"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "Phase II Specialised",
+        "topics": [
+          "Economic & Social Issues (ESI)",
+          "Finance & Management (RBI Functions, Markets, OB)",
+          "English Precis & Essay Writing"
+        ]
+      },
+      {
+        "name": "Phase I Foundation",
+        "topics": [
+          "General Awareness (Weightage 80/200)",
+          "Reasoning",
+          "Quantitative Aptitude",
+          "English"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://opportunities.rbi.org.in/",
+    "notificationUrl": "https://opportunities.rbi.org.in/",
+    "applyUrl": "https://opportunities.rbi.org.in/"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "84e1f3cbb2075573",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.331Z",
+  "updateHistory": []
+}

@@ -1,0 +1,97 @@
+{
+  "id": "rrb-ntpc-graduate",
+  "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+  "shortName": "RRB NTPC Grad",
+  "organization": "Railway Recruitment Boards (RRB)",
+  "sector": "railways",
+  "level": "Central Railways (Level 4–6)",
+  "govPrepEligible": false,
+  "eligibility": {
+    "degrees": [
+      "btech",
+      "be",
+      "bca",
+      "bsc_cs",
+      "bsc_general",
+      "bcom",
+      "ba",
+      "mca",
+      "mtech",
+      "msc_cs",
+      "any_graduate"
+    ],
+    "branches": [
+      "all"
+    ],
+    "minAge": 18,
+    "maxAge": 33,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 0,
+    "note": "Any Bachelor degree; standard RRB NTPC Graduate age cap is 18–33 (36 with COVID/cycle relaxations in recent notices)."
+  },
+  "timeline": {
+    "notificationDate": "2026-11-25",
+    "applyStart": "Seasonal Notice",
+    "applyEnd": null,
+    "examDate": "CBT-1 & CBT-2",
+    "frequency": "Annual",
+    "status": "upcoming"
+  },
+  "vacancies": "5,000–8,000+ Graduate Level Railway posts",
+  "salary": {
+    "payLevel": "Pay Level 5 & Level 6 (7th CPC)",
+    "basicPayInr": 35400,
+    "inHandEstimate": "₹55,000 – ₹68,000 / month + Railway Travel Passes & Night Duty Allowance"
+  },
+  "applicationFee": "₹500 (₹400 refunded on appearing CBT-1) | ₹250 Reserved (Full refund)",
+  "simpleBullets": [
+    "Pure non-technical aptitude + general awareness exam open to ALL graduates up to age 33.",
+    "Fee refund policy refunds ₹400/₹250 to your bank account after sitting for CBT-1.",
+    "Station Master & Traffic Assistant additionally require CBAT (Psycho Aptitude Test); others do CBT-1 -> CBT-2 -> Typing/DV."
+  ],
+  "selectionStages": [
+    "CBT-1 (Screening)",
+    "CBT-2 (Merit)",
+    "CBAT / Typing Skill Test (Post-specific)",
+    "DV & Medical"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "CBT-1 & CBT-2 Shared Syllabus",
+        "topics": [
+          "Mathematics (Arithmetic + Mensuration + Algebra)",
+          "General Intelligence & Reasoning",
+          "General Awareness (History, Polity, Rail/Science, Current Affairs)"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://www.rrbapply.gov.in/",
+    "notificationUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZFQ5LWdqQlVpenBsWGVCeVBMZXZuZEZyN2Z5QlBXQ0xSaHVJNXVyZ1hFVmlMNGdnWlpWVjJ0WVoxZGkxQ3dvQ1BpT0lLQ29CeTJkb1ozVkpKOXZqdHVSVndkZHNGUnNTblpNbXZjRDVQM3VlNk9icGdkajRFb21UMEF6enZhaGNZNzlXM2l3WC1IMFNYVnlZWU1uNl9ITU1KMjgwZU54TENDVm9ZWjdib0JqajJUSG55aE5HbjdjWV9FYkl4MV9LOHZBcmZaSTBwX1dUVmFBeVJteGd3eUFSTmxUTGg?oc=5",
+    "applyUrl": "https://www.rrbapply.gov.in/"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "311d10c5fb39b8a9",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.746Z",
+  "updateHistory": [
+    {
+      "at": "2026-12-10T05:25:51.746Z",
+      "changedFields": [
+        "timeline",
+        "links"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZFQ5LWdqQlVpenBsWGVCeVBMZXZuZEZyN2Z5QlBXQ0xSaHVJNXVyZ1hFVmlMNGdnWlpWVjJ0WVoxZGkxQ3dvQ1BpT0lLQ29CeTJkb1ozVkpKOXZqdHVSVndkZHNGUnNTblpNbXZjRDVQM3VlNk9icGdkajRFb21UMEF6enZhaGNZNzlXM2l3WC1IMFNYVnlZWU1uNl9ITU1KMjgwZU54TENDVm9ZWjdib0JqajJUSG55aE5HbjdjWV9FYkl4MV9LOHZBcmZaSTBwX1dUVmFBeVJteGd3eUFSTmxUTGg?oc=5"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "ibps-po",
+  "title": "IBPS PO (Probationary Officer / Management Trainee)",
+  "shortName": "IBPS PO",
+  "organization": "Institute of Banking Personnel Selection (IBPS)",
+  "sector": "banking-finance",
+  "level": "11 Public Sector Banks",
+  "govPrepEligible": false,
+  "eligibility": {
+    "degrees": [
+      "btech",
+      "be",
+      "bca",
+      "bsc_cs",
+      "bsc_general",
+      "bcom",
+      "ba",
+      "mca",
+      "mtech",
+      "msc_cs",
+      "any_graduate"
+    ],
+    "branches": [
+      "all"
+    ],
+    "minAge": 20,
+    "maxAge": 30,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 0,
+    "note": "Any graduate degree from a recognized university; good credit/CIBIL history required at joining."
+  },
+  "timeline": {
+    "notificationDate": "July / August (Annual)",
+    "applyStart": "August",
+    "applyEnd": null,
+    "examDate": "Prelims Oct • Mains Nov",
+    "frequency": "Annual",
+    "status": "upcoming"
+  },
+  "vacancies": "3,500–5,500 Officer seats across 11 PSBs",
+  "salary": {
+    "payLevel": "Scale-I Officer (12th Bipartite Settlement)",
+    "basicPayInr": 48480,
+    "inHandEstimate": "₹72,000 – ₹80,000 / month + Leased Accom & Medical"
+  },
+  "applicationFee": "₹850 Gen/OBC/EWS | ₹175 SC/ST/PwBD",
+  "simpleBullets": [
+    "Open to all graduates — fast 6-month cycle from notification (Aug) to final allotment (Apr 1).",
+    "Prelims is speed-focused (100 Qs in 60 min); Mains includes Data Analysis, Reasoning, Economy/Banking Awareness & Descriptive Letter/Essay.",
+    "Final selection: 80% Mains score + 20% Interview."
+  ],
+  "selectionStages": [
+    "Prelims (1 hr)",
+    "Mains (Objective + Descriptive Essay/Letter)",
+    "Interview"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "Aptitude, DI & Reasoning",
+        "topics": [
+          "Puzzles & Seating",
+          "Data Interpretation & Sufficiency",
+          "Arithmetic Speed",
+          "Reading Comprehension"
+        ]
+      },
+      {
+        "name": "Banking & Descriptive",
+        "topics": [
+          "RBI Circulars & Monetary Policy",
+          "Financial & Current Affairs (Last 6 Months)",
+          "Formal Letter & Essay Writing"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://www.ibps.in/",
+    "notificationUrl": "https://www.ibps.in/",
+    "applyUrl": "https://www.ibps.in/"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "b92f13f9c27830d5",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.331Z",
+  "updateHistory": []
+}

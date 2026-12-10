@@ -1,0 +1,43 @@
+name: Daily Govt Exam Knowledge Discovery
+
+on:
+  schedule:
+    - cron: "0 1 * * *" # Runs daily at 06:30 AM IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  crawl-and-update-knowledge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci --ignore-scripts
+
+      - name: Run daily discovery & deduplicating Knowledge upsert
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-2.5-flash
+        run: npm run crawl
+
+      - name: Commit Knowledge Base diffs (only if changed)
+        run: |
+          git config user.name "examradar-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add knowledge/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(knowledge): daily govt exam discovery & diff sync"
+            git push
+          else
+            echo "No Knowledge diffs detected — identical entries skipped cleanly."
+          fi

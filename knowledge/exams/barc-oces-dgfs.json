@@ -1,0 +1,92 @@
+{
+  "id": "barc-oces-dgfs",
+  "title": "BARC OCES / DGFS Scientific Officer (Engineering & Science)",
+  "shortName": "BARC Scientific Officer",
+  "organization": "Bhabha Atomic Research Centre (DAE)",
+  "sector": "tech-psu",
+  "level": "Central Atomic Energy (Group A)",
+  "govPrepEligible": true,
+  "eligibility": {
+    "degrees": [
+      "btech",
+      "be",
+      "mtech",
+      "msc_cs"
+    ],
+    "branches": [
+      "cs",
+      "it",
+      "me",
+      "ee",
+      "ece",
+      "ce"
+    ],
+    "minAge": 18,
+    "maxAge": 26,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 60,
+    "note": "B.E./B.Tech with ≥60% aggregate. Either take BARC own CBT exam OR apply via GATE score!"
+  },
+  "timeline": {
+    "notificationDate": "2026-12-09",
+    "applyStart": "January – February",
+    "applyEnd": null,
+    "examDate": "March CBT • May/June Interviews",
+    "frequency": "Annual",
+    "status": "upcoming"
+  },
+  "vacancies": "Training School Intake (Group A Officer on completion)",
+  "salary": {
+    "payLevel": "Level 10 after 1-yr OCES Training (₹55,000 stipend during training)",
+    "basicPayInr": 56100,
+    "inHandEstimate": "₹95,000+ / month after training in DAE units"
+  },
+  "applicationFee": "₹500 Gen/OBC | Free SC/ST/PwBD/Women",
+  "simpleBullets": [
+    "Great backup to GATE: even if GATE goes average, BARC holds its own Computer-Based Test in March.",
+    "During 1-year training school at BARC Mumbai/NPCIL, you receive ₹55,000/month stipend + book allowance.",
+    "Strict 60% minimum percentage in B.E./B.Tech and age limit 26 years (General) on Aug 1 cutoff.",
+    "Interview is purely deep conceptual technical questioning (60–90 mins)."
+  ],
+  "selectionStages": [
+    "BARC Online Test OR GATE Score",
+    "Technical Selection Interview"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "Engineering Core (Branch-Specific)",
+        "topics": [
+          "100 Questions in 120 Mins — GATE-level conceptual problems with focus on accuracy & speed"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://www.barcocesexam.in/",
+    "notificationUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LZTIyZFBGcDhRbUZVNEpmQ2JBX3pUUFpFZ2V2bmRvbjdleUtnVkd0YWkxb3Z5UkJmNk94U2xNcjU5OW13WFJ6cE9LdC05VmZiNEtQUzhSR0NlS0pRWlE?oc=5",
+    "applyUrl": "https://www.barcocesexam.in/"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "047fac9860719f8f",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.743Z",
+  "updateHistory": [
+    {
+      "at": "2026-12-10T05:25:51.743Z",
+      "changedFields": [
+        "timeline",
+        "links"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LZTIyZFBGcDhRbUZVNEpmQ2JBX3pUUFpFZ2V2bmRvbjdleUtnVkd0YWkxb3Z5UkJmNk94U2xNcjU5OW13WFJ6cE9LdC05VmZiNEtQUzhSR0NlS0pRWlE?oc=5"
+    }
+  ]
+}

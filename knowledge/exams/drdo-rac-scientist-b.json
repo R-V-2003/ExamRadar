@@ -1,0 +1,83 @@
+{
+  "id": "drdo-rac-scientist-b",
+  "title": "DRDO RAC Scientist-B (CSE / ECE / Mechanical / Electrical)",
+  "shortName": "DRDO Scientist-B",
+  "organization": "Defence Research & Development Organisation (RAC)",
+  "sector": "defence",
+  "level": "Central Defence R&D (Group A)",
+  "govPrepEligible": true,
+  "eligibility": {
+    "degrees": [
+      "btech",
+      "be",
+      "mtech"
+    ],
+    "branches": [
+      "cs",
+      "it",
+      "ece",
+      "me",
+      "ee",
+      "ce"
+    ],
+    "minAge": 18,
+    "maxAge": 28,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 60,
+    "note": "First Class (≥60%) B.E./B.Tech in relevant Engineering stream + valid GATE score (often paired with descriptive screening in larger drives)."
+  },
+  "timeline": {
+    "notificationDate": "Post-GATE Cycle (May–July)",
+    "applyStart": "Seasonal",
+    "applyEnd": null,
+    "examDate": "GATE Merit / Descriptive + Interview",
+    "frequency": "Annual",
+    "status": "upcoming"
+  },
+  "vacancies": "150–300 Scientist-B vacancies across branches",
+  "salary": {
+    "payLevel": "Level 10 (7th CPC)",
+    "basicPayInr": 56100,
+    "inHandEstimate": "₹90,000 – ₹1,05,000 / month + Defence Research Allowances"
+  },
+  "applicationFee": "₹100 Gen/OBC/EWS | Free SC/ST/PwBD/Women",
+  "simpleBullets": [
+    "Recruits Gazetted Class-I Scientists across defence labs (AI, Radar, Cyber Defence, Aerospace).",
+    "Primary shortlisting uses GATE score (check DRDO Descriptive Exam notice in large recruitment years).",
+    "First Class Bachelor Engineering degree required — exact branch equivalence list is published in notification.",
+    "Interviews test fundamental core subjects + final-year engineering project depth."
+  ],
+  "selectionStages": [
+    "GATE Screening / Descriptive Exam (cycle dependent)",
+    "Personal Interview"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "Branch Core (GATE Aligned)",
+        "topics": [
+          "CS/IT: DSA, OS, Networks, DBMS, COA, Compilers",
+          "ECE: Signals, Networks, Analog/Digital, Comms"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://rac.gov.in/",
+    "notificationUrl": "https://rac.gov.in/",
+    "applyUrl": "https://rac.gov.in/"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "ef107bce3ace5f13",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.331Z",
+  "updateHistory": []
+}

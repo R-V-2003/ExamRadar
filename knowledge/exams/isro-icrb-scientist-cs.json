@@ -1,0 +1,95 @@
+{
+  "id": "isro-icrb-scientist-cs",
+  "title": "ISRO Scientist / Engineer SC (Computer Science & IT)",
+  "shortName": "ISRO ICRB CS",
+  "organization": "Indian Space Research Organisation (ISRO)",
+  "sector": "tech-psu",
+  "level": "Central Govt (Group A Gazetted)",
+  "govPrepEligible": true,
+  "eligibility": {
+    "degrees": [
+      "btech",
+      "be",
+      "mtech",
+      "mca"
+    ],
+    "branches": [
+      "cs",
+      "it"
+    ],
+    "minAge": 18,
+    "maxAge": 28,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 65,
+    "note": "B.E./B.Tech in Computer Science / IT with minimum 65% aggregate or 6.84 CGPA."
+  },
+  "timeline": {
+    "notificationDate": "Annual / Cycle-based",
+    "applyStart": "Rolling / Check Portal",
+    "applyEnd": null,
+    "examDate": "Expected Q2/Q3 Cycle",
+    "frequency": "Annual / Project-Need",
+    "status": "upcoming"
+  },
+  "vacancies": "50–150 posts per cycle",
+  "salary": {
+    "payLevel": "Level 10 (7th CPC)",
+    "basicPayInr": 56100,
+    "inHandEstimate": "₹88,000 – ₹1,02,000 / month + DA, HRA, Medical, Quarters"
+  },
+  "applicationFee": "₹250 (refundable/exempted norms as per category notice)",
+  "simpleBullets": [
+    "Direct Group-A Scientist recruitment in ISRO centres (Bengaluru, Ahmedabad SAC, Thiruvananthapuram).",
+    "Written exam covers core CS subjects (OS, DBMS, CN, Algorithms, COA, Compilers) + Aptitude.",
+    "Shortlisted candidates face a Technical Interview (weighted heavily for final merit).",
+    "Minimum 65% or 6.84 CGPA in B.E./B.Tech is strictly required — final-year students can check cut-off dates."
+  ],
+  "selectionStages": [
+    "Written Technical + Aptitude Test",
+    "Technical Interview",
+    "Document Verification"
+  ],
+  "syllabus": {
+    "subjects": [
+      {
+        "name": "Core Computer Science",
+        "topics": [
+          "Data Structures & Algorithms",
+          "Operating Systems",
+          "DBMS & SQL",
+          "Computer Networks",
+          "Computer Organization",
+          "Compiler Design",
+          "Theory of Computation"
+        ]
+      },
+      {
+        "name": "Engineering Math & Aptitude",
+        "topics": [
+          "Discrete Math",
+          "Probability & Linear Algebra",
+          "Quantitative Aptitude",
+          "Logical Reasoning"
+        ]
+      }
+    ]
+  },
+  "links": {
+    "officialSite": "https://www.isro.gov.in/Careers.html",
+    "notificationUrl": "https://www.isro.gov.in/Careers.html",
+    "applyUrl": "https://www.isro.gov.in/Careers.html"
+  },
+  "source": {
+    "type": "verified-seed",
+    "feed": "Core Govt Exam Catalog"
+  },
+  "contentHash": "c276c035387484f6",
+  "discoveredAt": "2026-12-10T05:25:51.331Z",
+  "updatedAt": "2026-12-10T05:25:51.331Z",
+  "updateHistory": []
+}

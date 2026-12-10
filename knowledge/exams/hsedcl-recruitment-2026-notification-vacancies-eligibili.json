@@ -1,0 +1,66 @@
+{
+  "id": "hsedcl-recruitment-2026-notification-vacancies-eligibili",
+  "title": "HSEDCL Recruitment 2026: Notification, Vacancies & Eligibility",
+  "shortName": "HSEDCL Recruitment 2026: Notif",
+  "organization": "HSEDCL",
+  "sector": "tech-psu",
+  "level": "Official Notification / Discovered Update",
+  "eligibility": {
+    "degrees": [
+      "any_graduate"
+    ],
+    "branches": [
+      "all"
+    ],
+    "minAge": 18,
+    "maxAge": 35,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 0,
+    "note": "HSEDCL Recruitment 2026: Notification, Vacancies & Eligibility PW"
+  },
+  "timeline": {
+    "notificationDate": "2026-08-04",
+    "applyStart": "As per notice",
+    "applyEnd": null,
+    "examDate": "Check Official Notice",
+    "frequency": "Notification-Based",
+    "status": "upcoming"
+  },
+  "vacancies": "See official notice",
+  "salary": {
+    "payLevel": "As per Govt Pay Matrix",
+    "basicPayInr": 0,
+    "inHandEstimate": "Check notification pay scale"
+  },
+  "applicationFee": "Refer official notification",
+  "simpleBullets": [
+    "HSEDCL Recruitment 2026: Notification, Vacancies & Eligibility PW",
+    "Verify official apply deadline and detailed category eligibility on portal link.",
+    "Discovered automatically via Google News — Engineering/BTech Sarkari Jobs."
+  ],
+  "selectionStages": [
+    "As notified (Written / Interview / DV)"
+  ],
+  "syllabus": {
+    "subjects": []
+  },
+  "links": {
+    "officialSite": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sSXQ0THE3VFRIaVFGNDRYSXA1RTFhTDBaMU1NeEJMbGJ1aU9lNkxNVkY1WnZrYVZMODNWOW5mY1pmMWNMQkxkMHZyUzRtQ0M0VkFkcFRabzI5RC1paldxQzRXTFNjdw?oc=5",
+    "notificationUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sSXQ0THE3VFRIaVFGNDRYSXA1RTFhTDBaMU1NeEJMbGJ1aU9lNkxNVkY1WnZrYVZMODNWOW5mY1pmMWNMQkxkMHZyUzRtQ0M0VkFkcFRabzI5RC1paldxQzRXTFNjdw?oc=5",
+    "applyUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sSXQ0THE3VFRIaVFGNDRYSXA1RTFhTDBaMU1NeEJMbGJ1aU9lNkxNVkY1WnZrYVZMODNWOW5mY1pmMWNMQkxkMHZyUzRtQ0M0VkFkcFRabzI5RC1paldxQzRXTFNjdw?oc=5"
+  },
+  "source": {
+    "type": "rss-crawler",
+    "feed": "Google News — Engineering/BTech Sarkari Jobs",
+    "pubDate": "Tue, 04 Aug 2026 07:00:00 GMT"
+  },
+  "contentHash": "92e3be0e234328b9",
+  "discoveredAt": "2026-12-10T05:25:51.763Z",
+  "updatedAt": "2026-12-10T05:25:51.763Z",
+  "updateHistory": []
+}
