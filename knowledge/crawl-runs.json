@@ -1,5 +1,19 @@
 [
   {
+    "runId": "run-1796880691708",
+    "ranAt": "2026-12-10T05:31:31.708Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 19,
+    "addedCount": 0,
+    "updatedCount": 0,
+    "skippedCount": 19,
+    "durationMs": 1960,
+    "changes": [],
+    "notes": "Synced via RSS + deterministic extractor (19 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1796880624091",
     "ranAt": "2026-12-10T05:30:24.091Z",
     "mode": "rss-deterministic",
