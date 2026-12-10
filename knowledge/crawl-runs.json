@@ -1,5 +1,28 @@
 [
   {
+    "runId": "run-1796880624091",
+    "ranAt": "2026-12-10T05:30:24.091Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 19,
+    "addedCount": 0,
+    "updatedCount": 1,
+    "skippedCount": 18,
+    "durationMs": 1650,
+    "changes": [
+      {
+        "action": "updated",
+        "id": "upsc-epfo-apfc-exam-date-2026-out-check-exam-schedule",
+        "title": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule",
+        "changedFields": [
+          "timeline"
+        ]
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (19 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1796880385637",
     "ranAt": "2026-12-10T05:26:25.637Z",
     "mode": "rss-deterministic",

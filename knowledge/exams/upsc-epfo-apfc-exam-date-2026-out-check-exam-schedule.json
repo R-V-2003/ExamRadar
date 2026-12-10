@@ -24,7 +24,7 @@
     "note": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule Adda247"
   },
   "timeline": {
-    "notificationDate": "2026-12-09",
+    "notificationDate": "2026-12-10",
     "applyStart": "As per notice",
     "applyEnd": null,
     "examDate": "Check Official Notice",
@@ -57,10 +57,18 @@
   "source": {
     "type": "rss-crawler",
     "feed": "Google News — Central/Tech Govt Exams",
-    "pubDate": "Wed, 09 Dec 2026 23:14:45 GMT"
+    "pubDate": "Thu, 10 Dec 2026 04:41:50 GMT"
   },
-  "contentHash": "46520c601b6588e6",
+  "contentHash": "b4f582855164758a",
   "discoveredAt": "2026-12-10T05:25:51.740Z",
-  "updatedAt": "2026-12-10T05:25:51.740Z",
-  "updateHistory": []
+  "updatedAt": "2026-12-10T05:30:24.060Z",
+  "updateHistory": [
+    {
+      "at": "2026-12-10T05:30:24.060Z",
+      "changedFields": [
+        "timeline"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRY2QwOWM5blg2VXpRUlItUk9TT3FyamhGUm5rU05FUFE0ajVFd3JLSWU3ZlE2OW91SVJiRmR4ZFlxa3loa1NSSGtmVUcwY2xnU2Nld0V6ZDRMQU90RXE0SFJWbU5hRlZIUU5hU3BfcGcxQ2JRenVZ?oc=5"
+    }
+  ]
 }
