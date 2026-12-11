@@ -1,5 +1,91 @@
 [
   {
+    "runId": "run-1797004715690",
+    "ranAt": "2026-12-11T15:58:35.690Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 22,
+    "addedCount": 5,
+    "updatedCount": 5,
+    "skippedCount": 12,
+    "durationMs": 2017,
+    "changes": [
+      {
+        "action": "updated",
+        "id": "upsc-epfo-apfc-exam-date-2026-out-check-exam-schedule",
+        "title": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule",
+        "changedFields": [
+          "timeline"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "dsssb-mts-recruitment-2026-last-date-11-december-apply-o",
+        "title": "DSSSB MTS Recruitment 2026 Last Date 11 December, Apply Online for 1,075 Vacancies"
+      },
+      {
+        "action": "added",
+        "id": "uksssc-police-constable-recruitment-2026-apply-online-fo",
+        "title": "UKSSSC Police Constable Recruitment 2026: Apply Online for 1694 Vacancies, Check Eligibility Here"
+      },
+      {
+        "action": "updated",
+        "id": "rrb-ntpc-graduate",
+        "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+        "changedFields": [
+          "links"
+        ]
+      },
+      {
+        "action": "updated",
+        "id": "isro-sdsc-shar-apprentice-recruitment-2026-400-vacancies",
+        "title": "ISRO SDSC SHAR apprentice recruitment 2026: 400 vacancies, apply till November 26",
+        "changedFields": [
+          "title",
+          "organization",
+          "eligibility",
+          "simpleBullets",
+          "links"
+        ]
+      },
+      {
+        "action": "updated",
+        "id": "isro-icrb-scientist-cs",
+        "title": "ISRO Scientist / Engineer SC (Computer Science & IT)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      },
+      {
+        "action": "updated",
+        "id": "barc-oces-dgfs",
+        "title": "BARC OCES / DGFS Scientific Officer (Engineering & Science)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "isro-recruitment-2026-97-vacancies-announced-at-sdsc-sha",
+        "title": "ISRO recruitment 2026: 97 vacancies announced at SDSC SHAR, apply by November 9"
+      },
+      {
+        "action": "added",
+        "id": "up-police-constable-apply-online-2026-starts-on-11-decem",
+        "title": "UP Police Constable Apply Online 2026 Starts on 11 December, Direct Link to Apply at uppbpb.gov.in"
+      },
+      {
+        "action": "added",
+        "id": "harsac-recruitment-2026-out-for-71-posts-apply-offline-f",
+        "title": "HARSAC Recruitment 2026 Out for 71 Posts, Apply Offline for Project Fellow, Junior Electrical Engineer and Other Posts"
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (22 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1796880691708",
     "ranAt": "2026-12-10T05:31:31.708Z",
     "mode": "rss-deterministic",

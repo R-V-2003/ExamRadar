@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T05:30:24.066Z",
-  "totalExams": 37,
+  "generatedAt": "2026-12-11T15:58:35.662Z",
+  "totalExams": 42,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -51,8 +51,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 56100,
-      "updatedAt": "2026-12-10T05:25:51.743Z",
-      "contentHash": "047fac9860719f8f"
+      "updatedAt": "2026-12-11T15:58:35.591Z",
+      "contentHash": "f8d82f9f76ffdd6d"
     },
     {
       "id": "bprd-recruitment-2026-apply-offline-for-98-various-posts",
@@ -154,6 +154,25 @@
       "contentHash": "ef107bce3ace5f13"
     },
     {
+      "id": "dsssb-mts-recruitment-2026-last-date-11-december-apply-o",
+      "title": "DSSSB MTS Recruitment 2026 Last Date 11 December, Apply Online for 1,075 Vacancies",
+      "shortName": "DSSSB MTS Recruitment 2026 Las",
+      "organization": "DSSSB MTS",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be"
+      ],
+      "branches": [
+        "ece"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-11T15:58:35.551Z",
+      "contentHash": "d8d14f35659f5b69"
+    },
+    {
       "id": "dsssb-recruitment-2026-1979-vacancies-apply-from-june-16",
       "title": "DSSSB Recruitment 2026: 1979 Vacancies, Apply from June 16",
       "shortName": "DSSSB Recruitment 2026: 1979 V",
@@ -193,6 +212,26 @@
       "basicPayInr": 60000,
       "updatedAt": "2026-12-10T05:25:51.331Z",
       "contentHash": "34846ee53570f41c"
+    },
+    {
+      "id": "harsac-recruitment-2026-out-for-71-posts-apply-offline-f",
+      "title": "HARSAC Recruitment 2026 Out for 71 Posts, Apply Offline for Project Fellow, Junior Electrical Engineer and Other Posts",
+      "shortName": "HARSAC Recruitment 2026 Out fo",
+      "organization": "HARSAC",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "any_graduate"
+      ],
+      "branches": [
+        "ee"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-11T15:58:35.643Z",
+      "contentHash": "26c1c2ec7842ec07"
     },
     {
       "id": "hartron-junior-programmer-recruitment-2026-notification",
@@ -302,14 +341,14 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 56100,
-      "updatedAt": "2026-12-10T05:25:51.331Z",
-      "contentHash": "c276c035387484f6"
+      "updatedAt": "2026-12-11T15:58:35.580Z",
+      "contentHash": "2b78c5a3cfe51fe1"
     },
     {
-      "id": "isro-sdsc-shar-apprentice-recruitment-2026-400-vacancies",
-      "title": "ISRO SDSC SHAR Apprentice Recruitment 2026: 400 Vacancies, Apply Till November 26",
-      "shortName": "ISRO SDSC SHAR Apprentice Recr",
-      "organization": "ISRO SDSC SHAR Apprentice",
+      "id": "isro-recruitment-2026-97-vacancies-announced-at-sdsc-sha",
+      "title": "ISRO recruitment 2026: 97 vacancies announced at SDSC SHAR, apply by November 9",
+      "shortName": "ISRO recruitment 2026: 97 vaca",
+      "organization": "ISRO recruitment 2026:",
       "sector": "tech-psu",
       "degrees": [
         "btech",
@@ -321,8 +360,27 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-10T05:25:51.748Z",
-      "contentHash": "1b47bea77f8a6852"
+      "updatedAt": "2026-12-11T15:58:35.611Z",
+      "contentHash": "b7adfb3c3a3956a7"
+    },
+    {
+      "id": "isro-sdsc-shar-apprentice-recruitment-2026-400-vacancies",
+      "title": "ISRO SDSC SHAR apprentice recruitment 2026: 400 vacancies, apply till November 26",
+      "shortName": "ISRO SDSC SHAR apprentice recr",
+      "organization": "ISRO SDSC SHAR",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-11T15:58:35.561Z",
+      "contentHash": "25072b67389f4ade"
     },
     {
       "id": "mp-apex-bank-exam-date-2026-out-check-full-exam-schedule",
@@ -588,8 +646,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 35400,
-      "updatedAt": "2026-12-10T05:25:51.746Z",
-      "contentHash": "311d10c5fb39b8a9"
+      "updatedAt": "2026-12-11T15:58:35.560Z",
+      "contentHash": "e08a0af83769a20c"
     },
     {
       "id": "rssb-computer-instructor",
@@ -757,6 +815,44 @@
       "contentHash": "cf39fed08e716887"
     },
     {
+      "id": "uksssc-police-constable-recruitment-2026-apply-online-fo",
+      "title": "UKSSSC Police Constable Recruitment 2026: Apply Online for 1694 Vacancies, Check Eligibility Here",
+      "shortName": "UKSSSC Police Constable Recrui",
+      "organization": "UKSSSC Police Constable",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-11T15:58:35.552Z",
+      "contentHash": "9436360a14b993fc"
+    },
+    {
+      "id": "up-police-constable-apply-online-2026-starts-on-11-decem",
+      "title": "UP Police Constable Apply Online 2026 Starts on 11 December, Direct Link to Apply at uppbpb.gov.in",
+      "shortName": "UP Police Constable Apply Onli",
+      "organization": "UP Police Constable",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "any_graduate"
+      ],
+      "branches": [
+        "ece"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-11T15:58:35.631Z",
+      "contentHash": "c2de66cf67a67e2d"
+    },
+    {
       "id": "upsc-cds-ota",
       "title": "UPSC CDS / AFCAT Defence Commissioned Officer (Tech & Non-Tech)",
       "shortName": "UPSC CDS / AFCAT",
@@ -824,8 +920,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-10T05:30:24.060Z",
-      "contentHash": "b4f582855164758a"
+      "updatedAt": "2026-12-11T15:58:35.548Z",
+      "contentHash": "7e69ae31f60daa27"
     }
   ]
 }

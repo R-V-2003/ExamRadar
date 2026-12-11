@@ -1,5 +1,111 @@
 [
   {
+    "at": "2026-12-11T15:58:35.643Z",
+    "action": "added",
+    "examId": "harsac-recruitment-2026-out-for-71-posts-apply-offline-f",
+    "title": "HARSAC Recruitment 2026 Out for 71 Posts, Apply Offline for Project Fellow, Junior Electrical Engineer and Other Posts",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: HARSAC Recruitment 2026 Out for 71 Posts, Apply Offline for Project Fellow, Junior Electrical Engineer and Other Posts"
+  },
+  {
+    "at": "2026-12-11T15:58:35.631Z",
+    "action": "added",
+    "examId": "up-police-constable-apply-online-2026-starts-on-11-decem",
+    "title": "UP Police Constable Apply Online 2026 Starts on 11 December, Direct Link to Apply at uppbpb.gov.in",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: UP Police Constable Apply Online 2026 Starts on 11 December, Direct Link to Apply at uppbpb.gov.in"
+  },
+  {
+    "at": "2026-12-11T15:58:35.611Z",
+    "action": "added",
+    "examId": "isro-recruitment-2026-97-vacancies-announced-at-sdsc-sha",
+    "title": "ISRO recruitment 2026: 97 vacancies announced at SDSC SHAR, apply by November 9",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: ISRO recruitment 2026: 97 vacancies announced at SDSC SHAR, apply by November 9"
+  },
+  {
+    "at": "2026-12-11T15:58:35.591Z",
+    "action": "updated",
+    "examId": "barc-oces-dgfs",
+    "title": "BARC OCES / DGFS Scientific Officer (Engineering & Science)",
+    "changedFields": [
+      "timeline",
+      "links"
+    ],
+    "summary": "Updated timeline, links for BARC Scientific Officer"
+  },
+  {
+    "at": "2026-12-11T15:58:35.580Z",
+    "action": "updated",
+    "examId": "isro-icrb-scientist-cs",
+    "title": "ISRO Scientist / Engineer SC (Computer Science & IT)",
+    "changedFields": [
+      "timeline",
+      "links"
+    ],
+    "summary": "Updated timeline, links for ISRO ICRB CS"
+  },
+  {
+    "at": "2026-12-11T15:58:35.561Z",
+    "action": "updated",
+    "examId": "isro-sdsc-shar-apprentice-recruitment-2026-400-vacancies",
+    "title": "ISRO SDSC SHAR apprentice recruitment 2026: 400 vacancies, apply till November 26",
+    "changedFields": [
+      "title",
+      "organization",
+      "eligibility",
+      "simpleBullets",
+      "links"
+    ],
+    "summary": "Updated title, organization, eligibility, simpleBullets, links for ISRO SDSC SHAR apprentice recr"
+  },
+  {
+    "at": "2026-12-11T15:58:35.560Z",
+    "action": "updated",
+    "examId": "rrb-ntpc-graduate",
+    "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+    "changedFields": [
+      "links"
+    ],
+    "summary": "Updated links for RRB NTPC Grad"
+  },
+  {
+    "at": "2026-12-11T15:58:35.552Z",
+    "action": "added",
+    "examId": "uksssc-police-constable-recruitment-2026-apply-online-fo",
+    "title": "UKSSSC Police Constable Recruitment 2026: Apply Online for 1694 Vacancies, Check Eligibility Here",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: UKSSSC Police Constable Recruitment 2026: Apply Online for 1694 Vacancies, Check Eligibility Here"
+  },
+  {
+    "at": "2026-12-11T15:58:35.551Z",
+    "action": "added",
+    "examId": "dsssb-mts-recruitment-2026-last-date-11-december-apply-o",
+    "title": "DSSSB MTS Recruitment 2026 Last Date 11 December, Apply Online for 1,075 Vacancies",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: DSSSB MTS Recruitment 2026 Last Date 11 December, Apply Online for 1,075 Vacancies"
+  },
+  {
+    "at": "2026-12-11T15:58:35.548Z",
+    "action": "updated",
+    "examId": "upsc-epfo-apfc-exam-date-2026-out-check-exam-schedule",
+    "title": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule",
+    "changedFields": [
+      "timeline"
+    ],
+    "summary": "Updated timeline for UPSC EPFO APFC Exam Date 2026 "
+  },
+  {
     "at": "2026-12-10T05:30:24.060Z",
     "action": "updated",
     "examId": "upsc-epfo-apfc-exam-date-2026-out-check-exam-schedule",

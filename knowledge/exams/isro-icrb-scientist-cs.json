@@ -29,7 +29,7 @@
     "note": "B.E./B.Tech in Computer Science / IT with minimum 65% aggregate or 6.84 CGPA."
   },
   "timeline": {
-    "notificationDate": "Annual / Cycle-based",
+    "notificationDate": "2026-08-31",
     "applyStart": "Rolling / Check Portal",
     "applyEnd": null,
     "examDate": "Expected Q2/Q3 Cycle",
@@ -81,15 +81,24 @@
   },
   "links": {
     "officialSite": "https://www.isro.gov.in/Careers.html",
-    "notificationUrl": "https://www.isro.gov.in/Careers.html",
+    "notificationUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DUHF4S3RONDY4d3IwZEp5dFNrLWVLbVRaLWc2V3VVRFJZUzg5Xzc5RTF0c2J5cnFyNFBNdzNDNTVxODNVSFVRem50OGpXTmRoUHZ0Wld0YzZtcVpCVHFnNmREanBNZlBiRUlGMEEtQmVrY2ZsbDZTUzFyOGdRYlU?oc=5",
     "applyUrl": "https://www.isro.gov.in/Careers.html"
   },
   "source": {
     "type": "verified-seed",
     "feed": "Core Govt Exam Catalog"
   },
-  "contentHash": "c276c035387484f6",
+  "contentHash": "2b78c5a3cfe51fe1",
   "discoveredAt": "2026-12-10T05:25:51.331Z",
-  "updatedAt": "2026-12-10T05:25:51.331Z",
-  "updateHistory": []
+  "updatedAt": "2026-12-11T15:58:35.580Z",
+  "updateHistory": [
+    {
+      "at": "2026-12-11T15:58:35.580Z",
+      "changedFields": [
+        "timeline",
+        "links"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DUHF4S3RONDY4d3IwZEp5dFNrLWVLbVRaLWc2V3VVRFJZUzg5Xzc5RTF0c2J5cnFyNFBNdzNDNTVxODNVSFVRem50OGpXTmRoUHZ0Wld0YzZtcVpCVHFnNmREanBNZlBiRUlGMEEtQmVrY2ZsbDZTUzFyOGdRYlU?oc=5"
+    }
+  ]
 }

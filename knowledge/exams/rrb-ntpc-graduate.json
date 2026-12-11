@@ -74,17 +74,24 @@
   },
   "links": {
     "officialSite": "https://www.rrbapply.gov.in/",
-    "notificationUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZFQ5LWdqQlVpenBsWGVCeVBMZXZuZEZyN2Z5QlBXQ0xSaHVJNXVyZ1hFVmlMNGdnWlpWVjJ0WVoxZGkxQ3dvQ1BpT0lLQ29CeTJkb1ozVkpKOXZqdHVSVndkZHNGUnNTblpNbXZjRDVQM3VlNk9icGdkajRFb21UMEF6enZhaGNZNzlXM2l3WC1IMFNYVnlZWU1uNl9ITU1KMjgwZU54TENDVm9ZWjdib0JqajJUSG55aE5HbjdjWV9FYkl4MV9LOHZBcmZaSTBwX1dUVmFBeVJteGd3eUFSTmxUTGg?oc=5",
+    "notificationUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZFNNZHV5dzRWZzZyUmYxbjlLZ0dUR2VWbG5oLXRoM0xHSWN3aUJKTUNBUjNEX1hjZTFERmw0a2VIQXdULUVRcnpmelZsS0JmM1hQR3h3Ql92SkJNSGVYX3IxZUxpZVg1bjNhYkZSc3ljeVpBSEMxcGRhaDlGcTBDTjAtRk54eGhTU0xfbEZVV193YThQQmFxZHJpNHlGdGVXcHlnVXI2SmRpSi1lOVNQVkpSM0d0RDJSSWZIVnhiWURnWVFtVzExTVBoWmNyV2lFaC1qVlU5VG84amZubUNyYjBURXRiWEN6YlNnUg?oc=5",
     "applyUrl": "https://www.rrbapply.gov.in/"
   },
   "source": {
     "type": "verified-seed",
     "feed": "Core Govt Exam Catalog"
   },
-  "contentHash": "311d10c5fb39b8a9",
+  "contentHash": "e08a0af83769a20c",
   "discoveredAt": "2026-12-10T05:25:51.331Z",
-  "updatedAt": "2026-12-10T05:25:51.746Z",
+  "updatedAt": "2026-12-11T15:58:35.560Z",
   "updateHistory": [
+    {
+      "at": "2026-12-11T15:58:35.560Z",
+      "changedFields": [
+        "links"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZFNNZHV5dzRWZzZyUmYxbjlLZ0dUR2VWbG5oLXRoM0xHSWN3aUJKTUNBUjNEX1hjZTFERmw0a2VIQXdULUVRcnpmelZsS0JmM1hQR3h3Ql92SkJNSGVYX3IxZUxpZVg1bjNhYkZSc3ljeVpBSEMxcGRhaDlGcTBDTjAtRk54eGhTU0xfbEZVV193YThQQmFxZHJpNHlGdGVXcHlnVXI2SmRpSi1lOVNQVkpSM0d0RDJSSWZIVnhiWURnWVFtVzExTVBoWmNyV2lFaC1qVlU5VG84amZubUNyYjBURXRiWEN6YlNnUg?oc=5"
+    },
     {
       "at": "2026-12-10T05:25:51.746Z",
       "changedFields": [
