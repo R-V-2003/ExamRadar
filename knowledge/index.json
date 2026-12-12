@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T15:58:35.662Z",
-  "totalExams": 42,
+  "generatedAt": "2026-12-12T15:15:20.311Z",
+  "totalExams": 49,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -127,6 +127,25 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-10T05:25:51.795Z",
       "contentHash": "8da5bfd5455bde44"
+    },
+    {
+      "id": "drdo-opens-144-paid-internships-for-engineering-iti-stud",
+      "title": "DRDO opens 144 paid internships for engineering, ITI students: Here's how to get in",
+      "shortName": "DRDO opens 144 paid internship",
+      "organization": "DRDO opens 144",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-12T15:15:20.301Z",
+      "contentHash": "0f9f7ea9a4f112e0"
     },
     {
       "id": "drdo-rac-scientist-b",
@@ -299,6 +318,43 @@
       "contentHash": "b92f13f9c27830d5"
     },
     {
+      "id": "ibps-rrb-clerk-prelims-exam-analysis-2026-shift-1-for-12",
+      "title": "IBPS RRB Clerk Prelims Exam Analysis 2026 Shift 1 for 12 December: Difficulty Level, Good Attempts, Questions Asked",
+      "shortName": "IBPS RRB Clerk Prelims Exam An",
+      "organization": "IBPS RRB Clerk",
+      "sector": "banking-finance",
+      "degrees": [
+        "btech",
+        "be"
+      ],
+      "branches": [
+        "ece"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-12T15:15:20.307Z",
+      "contentHash": "63749fad970a4427"
+    },
+    {
+      "id": "ibps-so-interview-call-letter-2026-out-ibps-in-download",
+      "title": "IBPS SO Interview Call Letter 2026 Out @ibps.in, Download Link, Interview Date and Documents Required",
+      "shortName": "IBPS SO Interview Call Letter ",
+      "organization": "IBPS SO Interview",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-12T15:15:20.305Z",
+      "contentHash": "fb78d9879bf5e38d"
+    },
+    {
       "id": "ibps-so-it",
       "title": "IBPS Specialist Officer (IT Officer Scale-I)",
       "shortName": "IBPS SO IT",
@@ -399,6 +455,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-10T05:25:51.792Z",
       "contentHash": "36d1841ebd9c4173"
+    },
+    {
+      "id": "mp-apex-bank-exam-date-2026-out-check-official-schedule",
+      "title": "MP Apex Bank Exam Date 2026 Out, Check Official Schedule - Bankersadda",
+      "shortName": "MP Apex Bank Exam Date 2026 Ou",
+      "organization": "MP Apex Bank",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-12T15:15:20.309Z",
+      "contentHash": "06edf1a496fb6377"
     },
     {
       "id": "mp-iti-to-recruitment-2027-release-soon-for-884-iti-trai",
@@ -522,6 +596,26 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-10T05:25:51.786Z",
       "contentHash": "867f0c1eb51fec71"
+    },
+    {
+      "id": "rbi-grade-a-notification-2026-out-for-40-posts-last-date",
+      "title": "RBI Grade A Notification 2026 Out for 40 Posts, Last Date 24 December - Bankersadda",
+      "shortName": "RBI Grade A Notification 2026 ",
+      "organization": "RBI Grade A",
+      "sector": "banking-finance",
+      "degrees": [
+        "btech",
+        "be",
+        "any_graduate"
+      ],
+      "branches": [
+        "ece"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-12T15:15:20.305Z",
+      "contentHash": "1af2c00b6dced4f7"
     },
     {
       "id": "rbi-grade-b-general",
@@ -648,6 +742,24 @@
       "basicPayInr": 35400,
       "updatedAt": "2026-12-11T15:58:35.560Z",
       "contentHash": "e08a0af83769a20c"
+    },
+    {
+      "id": "rrc-er-sports-quota-recruitment-2026-notification-out-60",
+      "title": "RRC ER Sports Quota Recruitment 2026: Notification Out, 60 Vacancies, Eligibility, Apply Online",
+      "shortName": "RRC ER Sports Quota Recruitmen",
+      "organization": "RRC ER Sports Quota",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-12T15:15:20.306Z",
+      "contentHash": "bf5ef592a37c3389"
     },
     {
       "id": "rssb-computer-instructor",
@@ -795,6 +907,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-10T05:25:51.769Z",
       "contentHash": "6eea26013aeb5190"
+    },
+    {
+      "id": "tifr-hyderabad-recruitment-2026-notification-out-for-cle",
+      "title": "TIFR Hyderabad Recruitment 2026 Notification Out for Clerk & Other Posts, Apply Online Till 01 Jan",
+      "shortName": "TIFR Hyderabad Recruitment 202",
+      "organization": "TIFR Hyderabad",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-12T15:15:20.303Z",
+      "contentHash": "8658aff1e6387fe4"
     },
     {
       "id": "uksssc-draftsman-recruitment-2026-notification-out-for-1",
