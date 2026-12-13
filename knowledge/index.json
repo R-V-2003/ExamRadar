@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T15:15:20.311Z",
+  "generatedAt": "2026-12-13T14:02:08.389Z",
   "totalExams": 49,
   "exams": [
     {
@@ -740,8 +740,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 35400,
-      "updatedAt": "2026-12-11T15:58:35.560Z",
-      "contentHash": "e08a0af83769a20c"
+      "updatedAt": "2026-12-13T14:02:08.382Z",
+      "contentHash": "ab9db8196ebd596b"
     },
     {
       "id": "rrc-er-sports-quota-recruitment-2026-notification-out-60",

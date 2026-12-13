@@ -1,5 +1,16 @@
 [
   {
+    "at": "2026-12-13T14:02:08.382Z",
+    "action": "updated",
+    "examId": "rrb-ntpc-graduate",
+    "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+    "changedFields": [
+      "timeline",
+      "links"
+    ],
+    "summary": "Updated timeline, links for RRB NTPC Grad"
+  },
+  {
     "at": "2026-12-12T15:15:20.309Z",
     "action": "added",
     "examId": "mp-apex-bank-exam-date-2026-out-check-official-schedule",

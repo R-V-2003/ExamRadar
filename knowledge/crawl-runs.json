@@ -1,5 +1,29 @@
 [
   {
+    "runId": "run-1797170528409",
+    "ranAt": "2026-12-13T14:02:08.409Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 19,
+    "addedCount": 0,
+    "updatedCount": 1,
+    "skippedCount": 18,
+    "durationMs": 1633,
+    "changes": [
+      {
+        "action": "updated",
+        "id": "rrb-ntpc-graduate",
+        "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (19 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1797088520332",
     "ranAt": "2026-12-12T15:15:20.332Z",
     "mode": "rss-deterministic",
