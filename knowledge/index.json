@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T14:02:08.389Z",
-  "totalExams": 49,
+  "generatedAt": "2026-12-14T15:06:25.616Z",
+  "totalExams": 54,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -107,6 +107,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-10T05:25:51.779Z",
       "contentHash": "d4ffa675975ddc79"
+    },
+    {
+      "id": "cwc-exam-date-2026-out-official-schedule-for-327-assista",
+      "title": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts - Career Power",
+      "shortName": "CWC Exam Date 2026 Out, Offici",
+      "organization": "CWC Exam Date",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-14T15:06:25.606Z",
+      "contentHash": "9f3471fcae7ecb5a"
     },
     {
       "id": "dpcc-recruitment-2026-out-apply-online-for-54-engineers",
@@ -439,6 +457,24 @@
       "contentHash": "25072b67389f4ade"
     },
     {
+      "id": "kea-sda-fda-exam-date-2026-out-exam-from-8-jan-for-5431",
+      "title": "KEA SDA FDA Exam Date 2026 Out, Exam From 8 Jan for 5431 Posts, Check Complete Scheule - Career Power",
+      "shortName": "KEA SDA FDA Exam Date 2026 Out",
+      "organization": "KEA SDA FDA",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-14T15:06:25.612Z",
+      "contentHash": "7722e2623b7652f8"
+    },
+    {
       "id": "mp-apex-bank-exam-date-2026-out-check-full-exam-schedule",
       "title": "MP Apex Bank Exam Date 2026 Out, Check Full Exam Schedule",
       "shortName": "MP Apex Bank Exam Date 2026 Ou",
@@ -618,6 +654,24 @@
       "contentHash": "1af2c00b6dced4f7"
     },
     {
+      "id": "rbi-grade-a-officer-recruitment-2026-out-for-40-posts-no",
+      "title": "RBI Grade A Officer Recruitment 2026 Out for 40 Posts, Notification PDF & Online Form - Career Power",
+      "shortName": "RBI Grade A Officer Recruitmen",
+      "organization": "RBI Grade A Officer",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-14T15:06:25.610Z",
+      "contentHash": "1e4df48bee65b7a6"
+    },
+    {
       "id": "rbi-grade-b-general",
       "title": "RBI Grade B Officer (General)",
       "shortName": "RBI Grade B",
@@ -740,8 +794,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 35400,
-      "updatedAt": "2026-12-13T14:02:08.382Z",
-      "contentHash": "ab9db8196ebd596b"
+      "updatedAt": "2026-12-14T15:06:25.607Z",
+      "contentHash": "a5b5258096dc83a4"
     },
     {
       "id": "rrc-er-sports-quota-recruitment-2026-notification-out-60",
@@ -785,8 +839,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 26300,
-      "updatedAt": "2026-12-10T05:25:51.331Z",
-      "contentHash": "9187113061910234"
+      "updatedAt": "2026-12-14T15:06:25.613Z",
+      "contentHash": "54937fff241e1e69"
     },
     {
       "id": "sebi-grade-a-it",
@@ -812,6 +866,24 @@
       "basicPayInr": 44500,
       "updatedAt": "2026-12-10T05:25:51.331Z",
       "contentHash": "7e355414e5a5f24d"
+    },
+    {
+      "id": "sidbi-grade-a-and-b-recruitment-2026-last-date-to-apply",
+      "title": "SIDBI Grade A and B Recruitment 2026 Last Date to Apply For 68 Posts - Bankersadda",
+      "shortName": "SIDBI Grade A and B Recruitmen",
+      "organization": "SIDBI Grade A and B",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-14T15:06:25.609Z",
+      "contentHash": "0af8fda866bc3aca"
     },
     {
       "id": "ssc-cgl",
@@ -959,8 +1031,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-11T15:58:35.552Z",
-      "contentHash": "9436360a14b993fc"
+      "updatedAt": "2026-12-14T15:06:25.608Z",
+      "contentHash": "adcfd68eda2e1c8f"
     },
     {
       "id": "up-police-constable-apply-online-2026-starts-on-11-decem",
@@ -981,6 +1053,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-11T15:58:35.631Z",
       "contentHash": "c2de66cf67a67e2d"
+    },
+    {
+      "id": "up-police-constable-recruitment-2026-notification-out-fo",
+      "title": "UP Police Constable Recruitment 2026 Notification Out For 2954 Posts, Apply Online Starts",
+      "shortName": "UP Police Constable Recruitmen",
+      "organization": "UP Police Constable",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-14T15:06:25.609Z",
+      "contentHash": "7cac09d1463a162c"
     },
     {
       "id": "upsc-cds-ota",

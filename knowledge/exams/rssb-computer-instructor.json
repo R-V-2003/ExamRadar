@@ -35,7 +35,7 @@
     "note": "Basic Computer Instructor: B.Tech/B.E. (CS/IT/ECE/EE), BCA, B.Sc CS/IT, or Graduate + PGDCA. Senior Instructor requires Master degree (MCA/M.Tech/M.Sc CS/IT)."
   },
   "timeline": {
-    "notificationDate": "State Recruitment Cycle",
+    "notificationDate": "2026-08-14",
     "applyStart": "SSO Rajasthan Portal",
     "applyEnd": null,
     "examDate": "Paper I & Paper II (100 Marks Each)",
@@ -88,15 +88,24 @@
   },
   "links": {
     "officialSite": "https://rssb.rajasthan.gov.in/",
-    "notificationUrl": "https://rssb.rajasthan.gov.in/",
+    "notificationUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95bGp4NGJmclZIOVJvOFotTkptc1VkRVFzbGN4ZkRFV3JLWno3elB4S21oUUR3Z2JUbF9DUFVwWWNaV0dEUFRTZm1yNy1RWUZyMGRrekpvU3Ayemc1OXEwNDU3YzZhNnFIVXVKYTRlUV9fR0ZLV2VTVjJqUTlvZw?oc=5",
     "applyUrl": "https://sso.rajasthan.gov.in/"
   },
   "source": {
     "type": "verified-seed",
     "feed": "Core Govt Exam Catalog"
   },
-  "contentHash": "9187113061910234",
+  "contentHash": "54937fff241e1e69",
   "discoveredAt": "2026-12-10T05:25:51.331Z",
-  "updatedAt": "2026-12-10T05:25:51.331Z",
-  "updateHistory": []
+  "updatedAt": "2026-12-14T15:06:25.613Z",
+  "updateHistory": [
+    {
+      "at": "2026-12-14T15:06:25.613Z",
+      "changedFields": [
+        "timeline",
+        "links"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95bGp4NGJmclZIOVJvOFotTkptc1VkRVFzbGN4ZkRFV3JLWno3elB4S21oUUR3Z2JUbF9DUFVwWWNaV0dEUFRTZm1yNy1RWUZyMGRrekpvU3Ayemc1OXEwNDU3YzZhNnFIVXVKYTRlUV9fR0ZLV2VTVjJqUTlvZw?oc=5"
+    }
+  ]
 }

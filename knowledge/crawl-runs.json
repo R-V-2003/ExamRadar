@@ -1,5 +1,71 @@
 [
   {
+    "runId": "run-1797260785632",
+    "ranAt": "2026-12-14T15:06:25.632Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 18,
+    "addedCount": 5,
+    "updatedCount": 3,
+    "skippedCount": 10,
+    "durationMs": 1649,
+    "changes": [
+      {
+        "action": "added",
+        "id": "cwc-exam-date-2026-out-official-schedule-for-327-assista",
+        "title": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts - Career Power"
+      },
+      {
+        "action": "updated",
+        "id": "rrb-ntpc-graduate",
+        "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      },
+      {
+        "action": "updated",
+        "id": "uksssc-police-constable-recruitment-2026-apply-online-fo",
+        "title": "UKSSSC Police Constable Recruitment 2026: Apply Online for 1694 Vacancies, Check Eligibility Here",
+        "changedFields": [
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "sidbi-grade-a-and-b-recruitment-2026-last-date-to-apply",
+        "title": "SIDBI Grade A and B Recruitment 2026 Last Date to Apply For 68 Posts - Bankersadda"
+      },
+      {
+        "action": "added",
+        "id": "up-police-constable-recruitment-2026-notification-out-fo",
+        "title": "UP Police Constable Recruitment 2026 Notification Out For 2954 Posts, Apply Online Starts"
+      },
+      {
+        "action": "added",
+        "id": "rbi-grade-a-officer-recruitment-2026-out-for-40-posts-no",
+        "title": "RBI Grade A Officer Recruitment 2026 Out for 40 Posts, Notification PDF & Online Form - Career Power"
+      },
+      {
+        "action": "added",
+        "id": "kea-sda-fda-exam-date-2026-out-exam-from-8-jan-for-5431",
+        "title": "KEA SDA FDA Exam Date 2026 Out, Exam From 8 Jan for 5431 Posts, Check Complete Scheule - Career Power"
+      },
+      {
+        "action": "updated",
+        "id": "rssb-computer-instructor",
+        "title": "RSSB Basic & Senior Computer Instructor (Anudeshak)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (18 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1797170528409",
     "ranAt": "2026-12-13T14:02:08.409Z",
     "mode": "rss-deterministic",
