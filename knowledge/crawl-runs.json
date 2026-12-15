@@ -1,5 +1,103 @@
 [
   {
+    "runId": "run-1797364594595",
+    "ranAt": "2026-12-15T19:56:34.595Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 24,
+    "addedCount": 13,
+    "updatedCount": 2,
+    "skippedCount": 9,
+    "durationMs": 1732,
+    "changes": [
+      {
+        "action": "added",
+        "id": "goa-ssc-group-c-recruitment-2026-notification-out-check",
+        "title": "Goa SSC Group C Recruitment 2026 Notification Out: Check Eligibility Criteria, Application Process and Apply Online Link Here"
+      },
+      {
+        "action": "added",
+        "id": "kea-fda-sda-exam-date-2026-check-notification-exam-sched",
+        "title": "KEA FDA SDA Exam Date 2026, Check Notification, Exam Schedule and Important Dates"
+      },
+      {
+        "action": "added",
+        "id": "upsc-direct-recruitment-2026-out-apply-online-by-1-janua",
+        "title": "UPSC Direct Recruitment 2026 Out: Apply Online by 1 January 2027"
+      },
+      {
+        "action": "added",
+        "id": "bank-of-maharashtra-generalist-officer-recruitment-2026",
+        "title": "Bank of Maharashtra Generalist Officer Recruitment 2026 Out for 500 Vacancies, Apply Online - Bankersadda"
+      },
+      {
+        "action": "added",
+        "id": "goa-ssc-recruitment-2026-apply-online-for-group-c-posts",
+        "title": "Goa SSC Recruitment 2026: Apply Online for Group C Posts, Check Vacancy, Eligibility & Last Date"
+      },
+      {
+        "action": "added",
+        "id": "goa-ssc-group-c-recruitment-2026-676-vacancies-apply-onl",
+        "title": "Goa SSC Group C Recruitment 2026, 676 Vacancies, Apply Online for MTS, Driver & Other Posts"
+      },
+      {
+        "action": "added",
+        "id": "uksssc-graduate-level-recruitment-2026-apply-online-star",
+        "title": "UKSSSC Graduate Level Recruitment 2026: Apply Online Started for 293 Group C Posts; Check Eligibility & Direct Link Here"
+      },
+      {
+        "action": "added",
+        "id": "uksssc-graduate-level-recruitment-2026-apply-online-for",
+        "title": "UKSSSC Graduate Level Recruitment 2026: Apply Online for 293 Group C Posts, Eligibility & Dates"
+      },
+      {
+        "action": "added",
+        "id": "bank-of-maharashtra-notification-2026-out-for-500-genera",
+        "title": "Bank of Maharashtra Notification 2026 Out For 500 Generalist Officer Vacancies, Check Eligibility and Apply Online Process"
+      },
+      {
+        "action": "updated",
+        "id": "isro-icrb-scientist-cs",
+        "title": "ISRO Scientist / Engineer SC (Computer Science & IT)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "upsc-recruitment-2026-apply-for-8-posts-online",
+        "title": "UPSC Recruitment 2026, Apply for 8 Posts Online"
+      },
+      {
+        "action": "added",
+        "id": "ibps-exam-date-2026-for-server-administrator-assistant-a",
+        "title": "IBPS Exam Date 2026 for Server Administrator, Assistant and Programming Assistant Posts"
+      },
+      {
+        "action": "updated",
+        "id": "gate-psu-cs",
+        "title": "GATE CS/IT PSU Recruitment Track (IOCL, ONGC, NTPC, PGCIL, GAIL)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "ongc-recruitment-through-gate-2026",
+        "title": "ONGC Recruitment through GATE 2026"
+      },
+      {
+        "action": "added",
+        "id": "top-graduate-jobs-2024-apply-for-various-posts-in-psus-b",
+        "title": "Top Graduate Jobs 2024: Apply for Various Posts In PSUs, Banks, State PSCs & Others"
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (24 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1797260785632",
     "ranAt": "2026-12-14T15:06:25.632Z",
     "mode": "rss-deterministic",

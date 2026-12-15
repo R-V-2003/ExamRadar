@@ -29,7 +29,7 @@
     "note": "B.E./B.Tech in Computer Science / IT with minimum 65% aggregate or 6.84 CGPA."
   },
   "timeline": {
-    "notificationDate": "2026-08-31",
+    "notificationDate": "2026-12-14",
     "applyStart": "Rolling / Check Portal",
     "applyEnd": null,
     "examDate": "Expected Q2/Q3 Cycle",
@@ -81,17 +81,25 @@
   },
   "links": {
     "officialSite": "https://www.isro.gov.in/Careers.html",
-    "notificationUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DUHF4S3RONDY4d3IwZEp5dFNrLWVLbVRaLWc2V3VVRFJZUzg5Xzc5RTF0c2J5cnFyNFBNdzNDNTVxODNVSFVRem50OGpXTmRoUHZ0Wld0YzZtcVpCVHFnNmREanBNZlBiRUlGMEEtQmVrY2ZsbDZTUzFyOGdRYlU?oc=5",
+    "notificationUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWmpEOWd6S2ZvSTFOc19CcmJnNVZpMEl6NG9MRXZUVHVmcWFWOWNlNE5xRmtqay04Q0loM0NZUzVod1Q2ckZxYVpaODdUbXBzZ1FWbE1hNnlGVWJZd3pyZGk2WFhjb2ZnMkVlREYySXRPN3R4d0t6WFZlTi1mX0JwdFJISU5LYnJtUVZrV3lVS1paOGJFZjNvMUdMcjJPYVNWQWpaVTVJNXNkdFJsblItblktemcwcE1uN0dPWXpCMVh4VC1nVVE1Z1dEblU1SzM0cDd3UmhiMUhVbG9xa29hME1NdVROQW9qUk9kM3lmLXZROFBkUDVF0gH-AUFVX3lxTE5tOXQ5YTZteW1HR3ZEVjViZXVabndPV1cxVEFYUTlFVnJmUlpHX1RLeDRrOHBicVI2TGthbE1Bby16SGJ3MU42NHlqQlF3NXB0MUlpa0xUZGJ4RXNVa21vemtIeW1FdklJT1k2bzA0YTVxYWRDQXNKbEZWZkN3bGdCUTNFODB5a1pDUzU4QzBNSENwZkVtd1gxajhNcW9hVk5YVGRhNHZCR0ZiWHVTdS1NZExaeXpaVmFlbHJPbXhhdDlTaWg4aUZLVnRTWVZ4OHJ5TEJ2UlVrcDhMSWMyS0hwOW5oQlR1dUtfSkFmRWJER29Jc0RqZURwYmhuSXhB?oc=5",
     "applyUrl": "https://www.isro.gov.in/Careers.html"
   },
   "source": {
     "type": "verified-seed",
     "feed": "Core Govt Exam Catalog"
   },
-  "contentHash": "2b78c5a3cfe51fe1",
+  "contentHash": "9162f515d46c09a4",
   "discoveredAt": "2026-12-10T05:25:51.331Z",
-  "updatedAt": "2026-12-11T15:58:35.580Z",
+  "updatedAt": "2026-12-15T19:56:34.566Z",
   "updateHistory": [
+    {
+      "at": "2026-12-15T19:56:34.566Z",
+      "changedFields": [
+        "timeline",
+        "links"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWmpEOWd6S2ZvSTFOc19CcmJnNVZpMEl6NG9MRXZUVHVmcWFWOWNlNE5xRmtqay04Q0loM0NZUzVod1Q2ckZxYVpaODdUbXBzZ1FWbE1hNnlGVWJZd3pyZGk2WFhjb2ZnMkVlREYySXRPN3R4d0t6WFZlTi1mX0JwdFJISU5LYnJtUVZrV3lVS1paOGJFZjNvMUdMcjJPYVNWQWpaVTVJNXNkdFJsblItblktemcwcE1uN0dPWXpCMVh4VC1nVVE1Z1dEblU1SzM0cDd3UmhiMUhVbG9xa29hME1NdVROQW9qUk9kM3lmLXZROFBkUDVF0gH-AUFVX3lxTE5tOXQ5YTZteW1HR3ZEVjViZXVabndPV1cxVEFYUTlFVnJmUlpHX1RLeDRrOHBicVI2TGthbE1Bby16SGJ3MU42NHlqQlF3NXB0MUlpa0xUZGJ4RXNVa21vemtIeW1FdklJT1k2bzA0YTVxYWRDQXNKbEZWZkN3bGdCUTNFODB5a1pDUzU4QzBNSENwZkVtd1gxajhNcW9hVk5YVGRhNHZCR0ZiWHVTdS1NZExaeXpaVmFlbHJPbXhhdDlTaWg4aUZLVnRTWVZ4OHJ5TEJ2UlVrcDhMSWMyS0hwOW5oQlR1dUtfSkFmRWJER29Jc0RqZURwYmhuSXhB?oc=5"
+    },
     {
       "at": "2026-12-11T15:58:35.580Z",
       "changedFields": [

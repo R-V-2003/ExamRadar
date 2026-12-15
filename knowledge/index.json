@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T15:06:25.616Z",
-  "totalExams": 54,
+  "generatedAt": "2026-12-15T19:56:34.574Z",
+  "totalExams": 67,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -27,6 +27,42 @@
       "basicPayInr": 40000,
       "updatedAt": "2026-12-10T05:25:51.331Z",
       "contentHash": "fa4581eccf94576c"
+    },
+    {
+      "id": "bank-of-maharashtra-generalist-officer-recruitment-2026",
+      "title": "Bank of Maharashtra Generalist Officer Recruitment 2026 Out for 500 Vacancies, Apply Online - Bankersadda",
+      "shortName": "Bank of Maharashtra Generalist",
+      "organization": "Bank of Maharashtra Generalist Officer",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-15T19:56:34.474Z",
+      "contentHash": "42aa96721523e889"
+    },
+    {
+      "id": "bank-of-maharashtra-notification-2026-out-for-500-genera",
+      "title": "Bank of Maharashtra Notification 2026 Out For 500 Generalist Officer Vacancies, Check Eligibility and Apply Online Process",
+      "shortName": "Bank of Maharashtra Notificati",
+      "organization": "Bank of Maharashtra",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-15T19:56:34.566Z",
+      "contentHash": "a4bd099df2ca1080"
     },
     {
       "id": "barc-oces-dgfs",
@@ -247,8 +283,62 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 60000,
-      "updatedAt": "2026-12-10T05:25:51.331Z",
-      "contentHash": "34846ee53570f41c"
+      "updatedAt": "2026-12-15T19:56:34.570Z",
+      "contentHash": "ca73e4938f9d9459"
+    },
+    {
+      "id": "goa-ssc-group-c-recruitment-2026-676-vacancies-apply-onl",
+      "title": "Goa SSC Group C Recruitment 2026, 676 Vacancies, Apply Online for MTS, Driver & Other Posts",
+      "shortName": "Goa SSC Group C Recruitment 20",
+      "organization": "Goa SSC Group C",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-15T19:56:34.475Z",
+      "contentHash": "e594227b166b7f3c"
+    },
+    {
+      "id": "goa-ssc-group-c-recruitment-2026-notification-out-check",
+      "title": "Goa SSC Group C Recruitment 2026 Notification Out: Check Eligibility Criteria, Application Process and Apply Online Link Here",
+      "shortName": "Goa SSC Group C Recruitment 20",
+      "organization": "Goa SSC Group C",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-15T19:56:34.471Z",
+      "contentHash": "77f8da12f91ad435"
+    },
+    {
+      "id": "goa-ssc-recruitment-2026-apply-online-for-group-c-posts",
+      "title": "Goa SSC Recruitment 2026: Apply Online for Group C Posts, Check Vacancy, Eligibility & Last Date",
+      "shortName": "Goa SSC Recruitment 2026: Appl",
+      "organization": "Goa SSC",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-15T19:56:34.474Z",
+      "contentHash": "6170cadd27729589"
     },
     {
       "id": "harsac-recruitment-2026-out-for-71-posts-apply-offline-f",
@@ -306,6 +396,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-10T05:25:51.763Z",
       "contentHash": "92e3be0e234328b9"
+    },
+    {
+      "id": "ibps-exam-date-2026-for-server-administrator-assistant-a",
+      "title": "IBPS Exam Date 2026 for Server Administrator, Assistant and Programming Assistant Posts",
+      "shortName": "IBPS Exam Date 2026 for Server",
+      "organization": "IBPS Exam Date",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-15T19:56:34.568Z",
+      "contentHash": "3243310193ae325f"
     },
     {
       "id": "ibps-po",
@@ -415,8 +523,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 56100,
-      "updatedAt": "2026-12-11T15:58:35.580Z",
-      "contentHash": "2b78c5a3cfe51fe1"
+      "updatedAt": "2026-12-15T19:56:34.566Z",
+      "contentHash": "9162f515d46c09a4"
     },
     {
       "id": "isro-recruitment-2026-97-vacancies-announced-at-sdsc-sha",
@@ -455,6 +563,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-11T15:58:35.561Z",
       "contentHash": "25072b67389f4ade"
+    },
+    {
+      "id": "kea-fda-sda-exam-date-2026-check-notification-exam-sched",
+      "title": "KEA FDA SDA Exam Date 2026, Check Notification, Exam Schedule and Important Dates",
+      "shortName": "KEA FDA SDA Exam Date 2026, Ch",
+      "organization": "KEA FDA SDA Exam Date 2026, Check",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-15T19:56:34.472Z",
+      "contentHash": "83a194891f1b3569"
     },
     {
       "id": "kea-sda-fda-exam-date-2026-out-exam-from-8-jan-for-5431",
@@ -614,6 +740,24 @@
       "basicPayInr": 56100,
       "updatedAt": "2026-12-10T05:25:51.331Z",
       "contentHash": "aa0accd424e9a3e2"
+    },
+    {
+      "id": "ongc-recruitment-through-gate-2026",
+      "title": "ONGC Recruitment through GATE 2026",
+      "shortName": "ONGC Recruitment through GATE ",
+      "organization": "ONGC",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-15T19:56:34.571Z",
+      "contentHash": "dc4eee149486dd50"
     },
     {
       "id": "ossc-cgl-exam-date-2026-out-at-ossc-gov-in-check-new-exa",
@@ -999,6 +1143,24 @@
       "contentHash": "8658aff1e6387fe4"
     },
     {
+      "id": "top-graduate-jobs-2024-apply-for-various-posts-in-psus-b",
+      "title": "Top Graduate Jobs 2024: Apply for Various Posts In PSUs, Banks, State PSCs & Others",
+      "shortName": "Top Graduate Jobs 2024: Apply ",
+      "organization": "Top Graduate Jobs",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-15T19:56:34.572Z",
+      "contentHash": "a2614236cfc544b2"
+    },
+    {
       "id": "uksssc-draftsman-recruitment-2026-notification-out-for-1",
       "title": "UKSSSC Draftsman Recruitment 2026 Notification OUT for 186 Posts; Check Group C Eligibility & Vacancy Details Here",
       "shortName": "UKSSSC Draftsman Recruitment 2",
@@ -1015,6 +1177,42 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-10T05:25:51.751Z",
       "contentHash": "cf39fed08e716887"
+    },
+    {
+      "id": "uksssc-graduate-level-recruitment-2026-apply-online-for",
+      "title": "UKSSSC Graduate Level Recruitment 2026: Apply Online for 293 Group C Posts, Eligibility & Dates",
+      "shortName": "UKSSSC Graduate Level Recruitm",
+      "organization": "UKSSSC Graduate Level",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-15T19:56:34.565Z",
+      "contentHash": "5e5c57007a9a506b"
+    },
+    {
+      "id": "uksssc-graduate-level-recruitment-2026-apply-online-star",
+      "title": "UKSSSC Graduate Level Recruitment 2026: Apply Online Started for 293 Group C Posts; Check Eligibility & Direct Link Here",
+      "shortName": "UKSSSC Graduate Level Recruitm",
+      "organization": "UKSSSC Graduate Level",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-15T19:56:34.564Z",
+      "contentHash": "195ef92d59756852"
     },
     {
       "id": "uksssc-police-constable-recruitment-2026-apply-online-fo",
@@ -1126,6 +1324,24 @@
       "contentHash": "b6c14d2589e0e36b"
     },
     {
+      "id": "upsc-direct-recruitment-2026-out-apply-online-by-1-janua",
+      "title": "UPSC Direct Recruitment 2026 Out: Apply Online by 1 January 2027",
+      "shortName": "UPSC Direct Recruitment 2026 O",
+      "organization": "UPSC Direct",
+      "sector": "civil-services",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-15T19:56:34.473Z",
+      "contentHash": "1b4280b6a03f8b59"
+    },
+    {
       "id": "upsc-epfo-apfc-exam-date-2026-out-check-exam-schedule",
       "title": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule",
       "shortName": "UPSC EPFO APFC Exam Date 2026 ",
@@ -1142,6 +1358,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-11T15:58:35.548Z",
       "contentHash": "7e69ae31f60daa27"
+    },
+    {
+      "id": "upsc-recruitment-2026-apply-for-8-posts-online",
+      "title": "UPSC Recruitment 2026, Apply for 8 Posts Online",
+      "shortName": "UPSC Recruitment 2026, Apply f",
+      "organization": "UPSC",
+      "sector": "civil-services",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-15T19:56:34.567Z",
+      "contentHash": "829a8c19ba2c502a"
     }
   ]
 }

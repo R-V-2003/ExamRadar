@@ -30,7 +30,7 @@
     "note": "Valid GATE CS/IT score + B.E./B.Tech (most PSUs ask 60%–65% aggregate; no age bar to take GATE itself)."
   },
   "timeline": {
-    "notificationDate": "August (GATE Form)",
+    "notificationDate": "2026-11-05",
     "applyStart": "August – September",
     "applyEnd": null,
     "examDate": "February (Every Year)",
@@ -84,15 +84,24 @@
   },
   "links": {
     "officialSite": "https://gate2026.iitg.ac.in/",
-    "notificationUrl": "https://gate2026.iitg.ac.in/",
+    "notificationUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTNRZXYyVTZwVE9mODJaVVJYYXZKb3o5YlhQVnBBOUt2UjFnYmdmTHdlcGVvTUhBcDFCOGVxR0Z4eVRQR2FXbnU2eHA2Y1JOVUpJVXk3WFBZOURGeVhoSlo5VVBCa3paT2YxamlDeTlVM1F6MHdTT1MtMjlzTkU5c0U1MA?oc=5",
     "applyUrl": "https://gate2026.iitg.ac.in/"
   },
   "source": {
     "type": "verified-seed",
     "feed": "Core Govt Exam Catalog"
   },
-  "contentHash": "34846ee53570f41c",
+  "contentHash": "ca73e4938f9d9459",
   "discoveredAt": "2026-12-10T05:25:51.331Z",
-  "updatedAt": "2026-12-10T05:25:51.331Z",
-  "updateHistory": []
+  "updatedAt": "2026-12-15T19:56:34.570Z",
+  "updateHistory": [
+    {
+      "at": "2026-12-15T19:56:34.570Z",
+      "changedFields": [
+        "timeline",
+        "links"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTNRZXYyVTZwVE9mODJaVVJYYXZKb3o5YlhQVnBBOUt2UjFnYmdmTHdlcGVvTUhBcDFCOGVxR0Z4eVRQR2FXbnU2eHA2Y1JOVUpJVXk3WFBZOURGeVhoSlo5VVBCa3paT2YxamlDeTlVM1F6MHdTT1MtMjlzTkU5c0U1MA?oc=5"
+    }
+  ]
 }
