@@ -1,5 +1,53 @@
 [
   {
+    "runId": "run-1797422397985",
+    "ranAt": "2026-12-16T11:59:57.985Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 21,
+    "addedCount": 5,
+    "updatedCount": 1,
+    "skippedCount": 15,
+    "durationMs": 1390,
+    "changes": [
+      {
+        "action": "added",
+        "id": "jkssb-recruitment-2026-apply-online-begins-for-130-cadre",
+        "title": "JKSSB Recruitment 2026: Apply Online Begins for 130 Cadre Posts; Check Eligibility & Direct Link Here"
+      },
+      {
+        "action": "added",
+        "id": "punjab-and-sind-bank-so-recruitment-2026-registration-cl",
+        "title": "Punjab and Sind Bank SO Recruitment 2026: Registration Closes Today, Apply Now - Bankersadda"
+      },
+      {
+        "action": "added",
+        "id": "nlc-junior-engineer-trainee-recruitment-2026-short-notic",
+        "title": "NLC Junior Engineer Trainee Recruitment 2026, Short Notice Out for 74 Vacancies"
+      },
+      {
+        "action": "added",
+        "id": "upsc-recruitment-2026-applications-open-for-direct-recru",
+        "title": "UPSC Recruitment 2026: Applications open for direct recruitment to central government posts; Check last date and how to apply"
+      },
+      {
+        "action": "updated",
+        "id": "rrb-ntpc-graduate",
+        "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+        "changedFields": [
+          "timeline"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "railway-rrc-er-apprentice-recruitment-2026-notification",
+        "title": "Railway RRC ER Apprentice Recruitment 2026: Notification Out for 3304 Posts; Check Eligibility & Division-Wise Vacancy Here"
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (21 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1797364594595",
     "ranAt": "2026-12-15T19:56:34.595Z",
     "mode": "rss-deterministic",

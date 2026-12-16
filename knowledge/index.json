@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T19:56:34.574Z",
-  "totalExams": 67,
+  "generatedAt": "2026-12-16T11:59:57.962Z",
+  "totalExams": 72,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -565,6 +565,26 @@
       "contentHash": "25072b67389f4ade"
     },
     {
+      "id": "jkssb-recruitment-2026-apply-online-begins-for-130-cadre",
+      "title": "JKSSB Recruitment 2026: Apply Online Begins for 130 Cadre Posts; Check Eligibility & Direct Link Here",
+      "shortName": "JKSSB Recruitment 2026: Apply ",
+      "organization": "JKSSB",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-16T11:59:57.949Z",
+      "contentHash": "55659c91655972b9"
+    },
+    {
       "id": "kea-fda-sda-exam-date-2026-check-notification-exam-sched",
       "title": "KEA FDA SDA Exam Date 2026, Check Notification, Exam Schedule and Important Dates",
       "shortName": "KEA FDA SDA Exam Date 2026, Ch",
@@ -742,6 +762,25 @@
       "contentHash": "aa0accd424e9a3e2"
     },
     {
+      "id": "nlc-junior-engineer-trainee-recruitment-2026-short-notic",
+      "title": "NLC Junior Engineer Trainee Recruitment 2026, Short Notice Out for 74 Vacancies",
+      "shortName": "NLC Junior Engineer Trainee Re",
+      "organization": "NLC Junior Engineer Trainee",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-16T11:59:57.952Z",
+      "contentHash": "0326e6f2611b390f"
+    },
+    {
       "id": "ongc-recruitment-through-gate-2026",
       "title": "ONGC Recruitment through GATE 2026",
       "shortName": "ONGC Recruitment through GATE ",
@@ -776,6 +815,42 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-10T05:25:51.786Z",
       "contentHash": "867f0c1eb51fec71"
+    },
+    {
+      "id": "punjab-and-sind-bank-so-recruitment-2026-registration-cl",
+      "title": "Punjab and Sind Bank SO Recruitment 2026: Registration Closes Today, Apply Now - Bankersadda",
+      "shortName": "Punjab and Sind Bank SO Recrui",
+      "organization": "Punjab and Sind Bank SO",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-16T11:59:57.951Z",
+      "contentHash": "4b0d4c76d316d033"
+    },
+    {
+      "id": "railway-rrc-er-apprentice-recruitment-2026-notification",
+      "title": "Railway RRC ER Apprentice Recruitment 2026: Notification Out for 3304 Posts; Check Eligibility & Division-Wise Vacancy Here",
+      "shortName": "Railway RRC ER Apprentice Recr",
+      "organization": "Railway RRC ER Apprentice",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-16T11:59:57.956Z",
+      "contentHash": "21d99af12cf08eea"
     },
     {
       "id": "rbi-grade-a-notification-2026-out-for-40-posts-last-date",
@@ -938,8 +1013,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 35400,
-      "updatedAt": "2026-12-14T15:06:25.607Z",
-      "contentHash": "a5b5258096dc83a4"
+      "updatedAt": "2026-12-16T11:59:57.955Z",
+      "contentHash": "1d00dafd7a83c96c"
     },
     {
       "id": "rrc-er-sports-quota-recruitment-2026-notification-out-60",
@@ -1358,6 +1433,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-11T15:58:35.548Z",
       "contentHash": "7e69ae31f60daa27"
+    },
+    {
+      "id": "upsc-recruitment-2026-applications-open-for-direct-recru",
+      "title": "UPSC Recruitment 2026: Applications open for direct recruitment to central government posts; Check last date and how to apply",
+      "shortName": "UPSC Recruitment 2026: Applica",
+      "organization": "UPSC",
+      "sector": "civil-services",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-16T11:59:57.953Z",
+      "contentHash": "4ed2b6876b7420de"
     },
     {
       "id": "upsc-recruitment-2026-apply-for-8-posts-online",
