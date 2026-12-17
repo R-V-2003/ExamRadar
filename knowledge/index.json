@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T11:59:57.962Z",
-  "totalExams": 72,
+  "generatedAt": "2026-12-17T06:49:00.316Z",
+  "totalExams": 82,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -29,6 +29,60 @@
       "contentHash": "fa4581eccf94576c"
     },
     {
+      "id": "aau-recruitment-2026-out-last-date-to-apply-11-dec-for-3",
+      "title": "AAU Recruitment 2026 Out, Last Date to Apply 11 Dec for 310 ATM, BTM and Other Posts - Career Power",
+      "shortName": "AAU Recruitment 2026 Out, Last",
+      "organization": "AAU Recruitment 2026",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-17T06:49:00.312Z",
+      "contentHash": "4a026751003e55ae"
+    },
+    {
+      "id": "ap-police-constable-notification-2026-apply-online-ends",
+      "title": "AP Police Constable Notification 2026, Apply Online Ends Today on 16 Dec for 1156 Posts - Career Power",
+      "shortName": "AP Police Constable Notificati",
+      "organization": "AP Police Constable",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-17T06:49:00.301Z",
+      "contentHash": "bae2ce98a97c646e"
+    },
+    {
+      "id": "ap-police-si-notification-2026-out-for-378-civil-ar-and",
+      "title": "AP Police SI Notification 2026 Out For 378 Civil, AR and SPF Posts, Apply Online Last Day Today",
+      "shortName": "AP Police SI Notification 2026",
+      "organization": "AP Police SI",
+      "sector": "civil-services",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "ce"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-17T06:49:00.305Z",
+      "contentHash": "0e1e8b09ec5fb9ee"
+    },
+    {
       "id": "bank-of-maharashtra-generalist-officer-recruitment-2026",
       "title": "Bank of Maharashtra Generalist Officer Recruitment 2026 Out for 500 Vacancies, Apply Online - Bankersadda",
       "shortName": "Bank of Maharashtra Generalist",
@@ -45,6 +99,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-15T19:56:34.474Z",
       "contentHash": "42aa96721523e889"
+    },
+    {
+      "id": "bank-of-maharashtra-generalist-officer-recruitment-2027",
+      "title": "Bank of Maharashtra Generalist Officer Recruitment 2027, Apply Online for 500 Scale II Posts",
+      "shortName": "Bank of Maharashtra Generalist",
+      "organization": "Bank of Maharashtra Generalist Officer",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-17T06:49:00.304Z",
+      "contentHash": "f115fca0519578a0"
     },
     {
       "id": "bank-of-maharashtra-notification-2026-out-for-500-genera",
@@ -107,6 +179,26 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-10T05:25:51.759Z",
       "contentHash": "9bffed04a0b6b3e7"
+    },
+    {
+      "id": "cdb-recruitment-2026-apply-online-last-date-21-december",
+      "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies - Career Power",
+      "shortName": "CDB Recruitment 2026 Apply Onl",
+      "organization": "CDB Recruitment 2026",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "any_graduate"
+      ],
+      "branches": [
+        "ece"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-17T06:49:00.306Z",
+      "contentHash": "ee4afc07b68ef03e"
     },
     {
       "id": "cgssb-forest-guard-recruitment-2026-notification-out-for",
@@ -262,6 +354,25 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-10T05:25:51.790Z",
       "contentHash": "d7a41183f5823a26"
+    },
+    {
+      "id": "eflu-recruitment-2026-guest-faculty-jobs-in-hyderabad-ap",
+      "title": "EFLU Recruitment 2026: Guest Faculty Jobs in Hyderabad, Apply by December 26 - Sakshi Education",
+      "shortName": "EFLU Recruitment 2026: Guest F",
+      "organization": "EFLU",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be"
+      ],
+      "branches": [
+        "ece"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-17T06:49:00.302Z",
+      "contentHash": "daacfcc9a62801ba"
     },
     {
       "id": "gate-psu-cs",
@@ -657,6 +768,25 @@
       "contentHash": "06edf1a496fb6377"
     },
     {
+      "id": "mp-apex-bank-exam-date-2026-out-official-schedule-for-20",
+      "title": "MP Apex Bank Exam Date 2026 Out, Official Schedule for 2076 Computer Operator, and Officer Grade Posts - Career Power",
+      "shortName": "MP Apex Bank Exam Date 2026 Ou",
+      "organization": "MP Apex Bank",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "cs",
+        "it"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-17T06:49:00.308Z",
+      "contentHash": "c81d9b45fe4ba86a"
+    },
+    {
       "id": "mp-iti-to-recruitment-2027-release-soon-for-884-iti-trai",
       "title": "MP ITI TO Recruitment 2027 Release Soon for 884 ITI Training Officer Vacancies",
       "shortName": "MP ITI TO Recruitment 2027 Rel",
@@ -779,6 +909,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-16T11:59:57.952Z",
       "contentHash": "0326e6f2611b390f"
+    },
+    {
+      "id": "oavs-teacher-exam-date-2026-out-check-complete-exam-sche",
+      "title": "OAVS Teacher Exam Date 2026 Out, Check Complete Exam Schedule For 815 Principal and Teacher Vacancies - Career Power",
+      "shortName": "OAVS Teacher Exam Date 2026 Ou",
+      "organization": "OAVS Teacher Exam",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-17T06:49:00.307Z",
+      "contentHash": "79323304130a4b54"
     },
     {
       "id": "ongc-recruitment-through-gate-2026",
@@ -919,6 +1067,24 @@
       "contentHash": "84e1f3cbb2075573"
     },
     {
+      "id": "riico-exam-date-2026-out-for-98-vacancies-check-official",
+      "title": "RIICO Exam Date 2026 Out for 98 Vacancies, Check Official Exam Schedule - Career Power",
+      "shortName": "RIICO Exam Date 2026 Out for 9",
+      "organization": "RIICO Exam Date",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-17T06:49:00.309Z",
+      "contentHash": "3e6d41306ffe31ca"
+    },
+    {
       "id": "riico-exam-date-2026-out-for-98-various-posts-check-exam",
       "title": "RIICO Exam Date 2026 Out for 98 Various Posts, Check Exam Schedule",
       "shortName": "RIICO Exam Date 2026 Out for 9",
@@ -959,6 +1125,24 @@
       "basicPayInr": 44300,
       "updatedAt": "2026-12-10T05:25:51.773Z",
       "contentHash": "d7ef9c43f932bae6"
+    },
+    {
+      "id": "rrb-isolated-categories-exam-date-2027-out-download-cen",
+      "title": "RRB Isolated Categories Exam Date 2027 OUT: Download CEN 09/2026 Exam Schedule Notice PDF Here",
+      "shortName": "RRB Isolated Categories Exam D",
+      "organization": "RRB Isolated Categories",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-17T06:49:00.300Z",
+      "contentHash": "b4646c4f4f38cef3"
     },
     {
       "id": "rrb-je-it-technical",
@@ -1013,8 +1197,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 35400,
-      "updatedAt": "2026-12-16T11:59:57.955Z",
-      "contentHash": "1d00dafd7a83c96c"
+      "updatedAt": "2026-12-17T06:49:00.299Z",
+      "contentHash": "29ddfbb5d764ee80"
     },
     {
       "id": "rrc-er-sports-quota-recruitment-2026-notification-out-60",

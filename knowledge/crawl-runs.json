@@ -1,5 +1,79 @@
 [
   {
+    "runId": "run-1797490140343",
+    "ranAt": "2026-12-17T06:49:00.343Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 25,
+    "addedCount": 10,
+    "updatedCount": 1,
+    "skippedCount": 14,
+    "durationMs": 1851,
+    "changes": [
+      {
+        "action": "updated",
+        "id": "rrb-ntpc-graduate",
+        "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "rrb-isolated-categories-exam-date-2027-out-download-cen",
+        "title": "RRB Isolated Categories Exam Date 2027 OUT: Download CEN 09/2026 Exam Schedule Notice PDF Here"
+      },
+      {
+        "action": "added",
+        "id": "ap-police-constable-notification-2026-apply-online-ends",
+        "title": "AP Police Constable Notification 2026, Apply Online Ends Today on 16 Dec for 1156 Posts - Career Power"
+      },
+      {
+        "action": "added",
+        "id": "eflu-recruitment-2026-guest-faculty-jobs-in-hyderabad-ap",
+        "title": "EFLU Recruitment 2026: Guest Faculty Jobs in Hyderabad, Apply by December 26 - Sakshi Education"
+      },
+      {
+        "action": "added",
+        "id": "bank-of-maharashtra-generalist-officer-recruitment-2027",
+        "title": "Bank of Maharashtra Generalist Officer Recruitment 2027, Apply Online for 500 Scale II Posts"
+      },
+      {
+        "action": "added",
+        "id": "ap-police-si-notification-2026-out-for-378-civil-ar-and",
+        "title": "AP Police SI Notification 2026 Out For 378 Civil, AR and SPF Posts, Apply Online Last Day Today"
+      },
+      {
+        "action": "added",
+        "id": "cdb-recruitment-2026-apply-online-last-date-21-december",
+        "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies - Career Power"
+      },
+      {
+        "action": "added",
+        "id": "oavs-teacher-exam-date-2026-out-check-complete-exam-sche",
+        "title": "OAVS Teacher Exam Date 2026 Out, Check Complete Exam Schedule For 815 Principal and Teacher Vacancies - Career Power"
+      },
+      {
+        "action": "added",
+        "id": "mp-apex-bank-exam-date-2026-out-official-schedule-for-20",
+        "title": "MP Apex Bank Exam Date 2026 Out, Official Schedule for 2076 Computer Operator, and Officer Grade Posts - Career Power"
+      },
+      {
+        "action": "added",
+        "id": "riico-exam-date-2026-out-for-98-vacancies-check-official",
+        "title": "RIICO Exam Date 2026 Out for 98 Vacancies, Check Official Exam Schedule - Career Power"
+      },
+      {
+        "action": "added",
+        "id": "aau-recruitment-2026-out-last-date-to-apply-11-dec-for-3",
+        "title": "AAU Recruitment 2026 Out, Last Date to Apply 11 Dec for 310 ATM, BTM and Other Posts - Career Power"
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (25 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1797422397985",
     "ranAt": "2026-12-16T11:59:57.985Z",
     "mode": "rss-deterministic",
