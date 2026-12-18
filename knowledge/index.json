@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T06:49:00.316Z",
-  "totalExams": 82,
+  "generatedAt": "2026-12-18T06:05:22.663Z",
+  "totalExams": 84,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -251,8 +251,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-14T15:06:25.606Z",
-      "contentHash": "9f3471fcae7ecb5a"
+      "updatedAt": "2026-12-18T06:05:22.658Z",
+      "contentHash": "49c3a3e89ee87ee8"
     },
     {
       "id": "dpcc-recruitment-2026-out-apply-online-for-54-engineers",
@@ -507,6 +507,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-10T05:25:51.763Z",
       "contentHash": "92e3be0e234328b9"
+    },
+    {
+      "id": "ibps-clerk-prelims-result-2026-out-ibps-in-crp-csa-xvi-c",
+      "title": "IBPS Clerk Prelims Result 2026 Out @ibps.in, [CRP CSA-XVI] Check Qualifying Marks - Bankersadda",
+      "shortName": "IBPS Clerk Prelims Result 2026",
+      "organization": "IBPS Clerk Prelims",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-18T06:05:22.658Z",
+      "contentHash": "4f938f369504006f"
     },
     {
       "id": "ibps-exam-date-2026-for-server-administrator-assistant-a",
@@ -1197,8 +1215,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 35400,
-      "updatedAt": "2026-12-17T06:49:00.299Z",
-      "contentHash": "29ddfbb5d764ee80"
+      "updatedAt": "2026-12-18T06:05:22.656Z",
+      "contentHash": "806155c8468b8785"
     },
     {
       "id": "rrc-er-sports-quota-recruitment-2026-notification-out-60",
@@ -1528,6 +1546,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-14T15:06:25.609Z",
       "contentHash": "7cac09d1463a162c"
+    },
+    {
+      "id": "up-police-si-confidential-asi-clerk-recruitment-2026-not",
+      "title": "UP Police SI Confidential & ASI Clerk Recruitment 2026 Notification Out for 151 Posts - Career Power",
+      "shortName": "UP Police SI Confidential & AS",
+      "organization": "UP Police SI Confidential & ASI Clerk",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-18T06:05:22.660Z",
+      "contentHash": "0e9a0ba76f9e276b"
     },
     {
       "id": "upsc-cds-ota",

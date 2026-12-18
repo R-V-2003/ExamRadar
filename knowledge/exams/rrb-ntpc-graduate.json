@@ -35,7 +35,7 @@
     "note": "Any Bachelor degree; standard RRB NTPC Graduate age cap is 18–33 (36 with COVID/cycle relaxations in recent notices)."
   },
   "timeline": {
-    "notificationDate": "2026-12-17",
+    "notificationDate": "2026-12-18",
     "applyStart": "Seasonal Notice",
     "applyEnd": null,
     "examDate": "CBT-1 & CBT-2",
@@ -81,10 +81,17 @@
     "type": "verified-seed",
     "feed": "Core Govt Exam Catalog"
   },
-  "contentHash": "29ddfbb5d764ee80",
+  "contentHash": "806155c8468b8785",
   "discoveredAt": "2026-12-10T05:25:51.331Z",
-  "updatedAt": "2026-12-17T06:49:00.299Z",
+  "updatedAt": "2026-12-18T06:05:22.656Z",
   "updateHistory": [
+    {
+      "at": "2026-12-18T06:05:22.656Z",
+      "changedFields": [
+        "timeline"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2lXaFFWb1oxdHRwZGRZQUhhXzg2YTc1aUdwSGhHSENVd0w3VWd3eFJUSks2ejVDMkFXYmNFc0hkTTZfR0JlOUVmNUZjS1NiTFlxT0Zva3loR2kzckZBOEJ0M1pkRDREbTFuUUhhSm9xSEUxYnBqYmJHQTluc19SOFkxUQ?oc=5"
+    },
     {
       "at": "2026-12-17T06:49:00.299Z",
       "changedFields": [
