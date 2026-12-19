@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T06:05:22.663Z",
-  "totalExams": 84,
+  "generatedAt": "2026-12-19T05:51:38.712Z",
+  "totalExams": 95,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -63,6 +63,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-17T06:49:00.301Z",
       "contentHash": "bae2ce98a97c646e"
+    },
+    {
+      "id": "ap-police-constable-recruitment-2026-out-apply-online-ex",
+      "title": "AP Police Constable Recruitment 2026 Out, Apply Online Extended Till 26 Dec for 1156 Posts - Career Power",
+      "shortName": "AP Police Constable Recruitmen",
+      "organization": "AP Police Constable",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-19T05:51:38.697Z",
+      "contentHash": "e6b610634c9dd3e7"
     },
     {
       "id": "ap-police-si-notification-2026-out-for-378-civil-ar-and",
@@ -161,6 +179,24 @@
       "basicPayInr": 56100,
       "updatedAt": "2026-12-11T15:58:35.591Z",
       "contentHash": "f8d82f9f76ffdd6d"
+    },
+    {
+      "id": "bom-recruitment-2026-notification-out-apply-online-start",
+      "title": "BOM Recruitment 2026 Notification Out, Apply Online Starts For 500 Generalist Officers",
+      "shortName": "BOM Recruitment 2026 Notificat",
+      "organization": "BOM Recruitment 2026",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-19T05:51:38.700Z",
+      "contentHash": "09d85ab6dee499c4"
     },
     {
       "id": "bprd-recruitment-2026-apply-offline-for-98-various-posts",
@@ -452,6 +488,24 @@
       "contentHash": "6170cadd27729589"
     },
     {
+      "id": "gsssb-gujarat-fso-exam-date-2026-check-exam-schedule-and",
+      "title": "GSSSB Gujarat FSO Exam Date 2026, Check Exam Schedule and Latest Updates for 90 Posts",
+      "shortName": "GSSSB Gujarat FSO Exam Date 20",
+      "organization": "GSSSB Gujarat FSO",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-19T05:51:38.702Z",
+      "contentHash": "cfd987e424e2ea57"
+    },
+    {
       "id": "harsac-recruitment-2026-out-for-71-posts-apply-offline-f",
       "title": "HARSAC Recruitment 2026 Out for 71 Posts, Apply Offline for Project Fellow, Junior Electrical Engineer and Other Posts",
       "shortName": "HARSAC Recruitment 2026 Out fo",
@@ -714,6 +768,24 @@
       "contentHash": "55659c91655972b9"
     },
     {
+      "id": "jshps-exam-date-2026-check-expected-exam-schedule-for-63",
+      "title": "JSHPS Exam Date 2026, Check Expected Exam Schedule for 637 Assistant, DEO and Other Posts",
+      "shortName": "JSHPS Exam Date 2026, Check Ex",
+      "organization": "JSHPS Exam Date",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-19T05:51:38.705Z",
+      "contentHash": "93f4373f86c9f76a"
+    },
+    {
       "id": "kea-fda-sda-exam-date-2026-check-notification-exam-sched",
       "title": "KEA FDA SDA Exam Date 2026, Check Notification, Exam Schedule and Important Dates",
       "shortName": "KEA FDA SDA Exam Date 2026, Ch",
@@ -910,6 +982,24 @@
       "contentHash": "aa0accd424e9a3e2"
     },
     {
+      "id": "nlc-executive-recruitment-2026-out-for-145-vacancies-app",
+      "title": "NLC Executive Recruitment 2026 Out for 145 Vacancies, Apply Online Ends on 19 Dec - Career Power",
+      "shortName": "NLC Executive Recruitment 2026",
+      "organization": "NLC Executive",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-19T05:51:38.706Z",
+      "contentHash": "838aff4334cbcc1d"
+    },
+    {
       "id": "nlc-junior-engineer-trainee-recruitment-2026-short-notic",
       "title": "NLC Junior Engineer Trainee Recruitment 2026, Short Notice Out for 74 Vacancies",
       "shortName": "NLC Junior Engineer Trainee Re",
@@ -999,6 +1089,42 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-16T11:59:57.951Z",
       "contentHash": "4b0d4c76d316d033"
+    },
+    {
+      "id": "railway-group-d-recruitment-2026-27-35-600-vacancies-app",
+      "title": "Railway Group D Recruitment 2026-27: 35,600 Vacancies Approved Across 15 Categories",
+      "shortName": "Railway Group D Recruitment 20",
+      "organization": "Railway Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-19T05:51:38.700Z",
+      "contentHash": "0f57fd156416a10a"
+    },
+    {
+      "id": "railway-rrb-group-d-2027-vacancy-35-600-posts-approved-b",
+      "title": "Railway RRB Group D 2027 Vacancy: 35,600 Posts Approved by Railway Board",
+      "shortName": "Railway RRB Group D 2027 Vacan",
+      "organization": "Railway RRB Group",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-19T05:51:38.701Z",
+      "contentHash": "95bbdfdfcf8d3e31"
     },
     {
       "id": "railway-rrc-er-apprentice-recruitment-2026-notification",
@@ -1145,6 +1271,42 @@
       "contentHash": "d7ef9c43f932bae6"
     },
     {
+      "id": "rrb-group-d-recruitment-2026-27-35-600-railway-jobs-appr",
+      "title": "RRB Group D Recruitment 2026-27: 35,600 Railway jobs approved! Know post-wise vacancies and latest update",
+      "shortName": "RRB Group D Recruitment 2026-2",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-19T05:51:38.696Z",
+      "contentHash": "c89bdef130275ffb"
+    },
+    {
+      "id": "rrb-group-d-vacancy-2026-27-out-35-600-posts-approved-ch",
+      "title": "RRB Group D Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here",
+      "shortName": "RRB Group D Vacancy 2026-27 (O",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-19T05:51:38.698Z",
+      "contentHash": "6deb177acae5c698"
+    },
+    {
       "id": "rrb-isolated-categories-exam-date-2027-out-download-cen",
       "title": "RRB Isolated Categories Exam Date 2027 OUT: Download CEN 09/2026 Exam Schedule Notice PDF Here",
       "shortName": "RRB Isolated Categories Exam D",
@@ -1215,8 +1377,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 35400,
-      "updatedAt": "2026-12-18T06:05:22.656Z",
-      "contentHash": "806155c8468b8785"
+      "updatedAt": "2026-12-19T05:51:38.703Z",
+      "contentHash": "5c2a87354f71704c"
     },
     {
       "id": "rrc-er-sports-quota-recruitment-2026-notification-out-60",
@@ -1548,6 +1710,25 @@
       "contentHash": "7cac09d1463a162c"
     },
     {
+      "id": "up-police-si-asi-recruitment-2026-151-vacancies-announce",
+      "title": "UP Police SI, ASI recruitment 2026: 151 vacancies announced, salary up to Rs 1.12 lakh; check eligibility, age limit and how to apply",
+      "shortName": "UP Police SI, ASI recruitment ",
+      "organization": "UP Police SI,",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "cs",
+        "it"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-19T05:51:38.707Z",
+      "contentHash": "048592d399384a04"
+    },
+    {
       "id": "up-police-si-confidential-asi-clerk-recruitment-2026-not",
       "title": "UP Police SI Confidential & ASI Clerk Recruitment 2026 Notification Out for 151 Posts - Career Power",
       "shortName": "UP Police SI Confidential & AS",
@@ -1689,6 +1870,25 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-15T19:56:34.567Z",
       "contentHash": "829a8c19ba2c502a"
+    },
+    {
+      "id": "upsc-recruitment-2026-last-chance-to-apply-for-8-governm",
+      "title": "UPSC Recruitment 2026: Last chance to apply for 8 government vacancies today; Check medical qualifications and age limit",
+      "shortName": "UPSC Recruitment 2026: Last ch",
+      "organization": "UPSC",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "cs",
+        "it"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-19T05:51:38.704Z",
+      "contentHash": "d5c6f4d6a4d0b636"
     }
   ]
 }

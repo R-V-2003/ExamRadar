@@ -1,5 +1,84 @@
 [
   {
+    "runId": "run-1797659498737",
+    "ranAt": "2026-12-19T05:51:38.737Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 27,
+    "addedCount": 11,
+    "updatedCount": 1,
+    "skippedCount": 15,
+    "durationMs": 1899,
+    "changes": [
+      {
+        "action": "added",
+        "id": "rrb-group-d-recruitment-2026-27-35-600-railway-jobs-appr",
+        "title": "RRB Group D Recruitment 2026-27: 35,600 Railway jobs approved! Know post-wise vacancies and latest update"
+      },
+      {
+        "action": "added",
+        "id": "ap-police-constable-recruitment-2026-out-apply-online-ex",
+        "title": "AP Police Constable Recruitment 2026 Out, Apply Online Extended Till 26 Dec for 1156 Posts - Career Power"
+      },
+      {
+        "action": "added",
+        "id": "rrb-group-d-vacancy-2026-27-out-35-600-posts-approved-ch",
+        "title": "RRB Group D Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here"
+      },
+      {
+        "action": "added",
+        "id": "bom-recruitment-2026-notification-out-apply-online-start",
+        "title": "BOM Recruitment 2026 Notification Out, Apply Online Starts For 500 Generalist Officers"
+      },
+      {
+        "action": "added",
+        "id": "railway-group-d-recruitment-2026-27-35-600-vacancies-app",
+        "title": "Railway Group D Recruitment 2026-27: 35,600 Vacancies Approved Across 15 Categories"
+      },
+      {
+        "action": "added",
+        "id": "railway-rrb-group-d-2027-vacancy-35-600-posts-approved-b",
+        "title": "Railway RRB Group D 2027 Vacancy: 35,600 Posts Approved by Railway Board"
+      },
+      {
+        "action": "added",
+        "id": "gsssb-gujarat-fso-exam-date-2026-check-exam-schedule-and",
+        "title": "GSSSB Gujarat FSO Exam Date 2026, Check Exam Schedule and Latest Updates for 90 Posts"
+      },
+      {
+        "action": "updated",
+        "id": "rrb-ntpc-graduate",
+        "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "upsc-recruitment-2026-last-chance-to-apply-for-8-governm",
+        "title": "UPSC Recruitment 2026: Last chance to apply for 8 government vacancies today; Check medical qualifications and age limit"
+      },
+      {
+        "action": "added",
+        "id": "jshps-exam-date-2026-check-expected-exam-schedule-for-63",
+        "title": "JSHPS Exam Date 2026, Check Expected Exam Schedule for 637 Assistant, DEO and Other Posts"
+      },
+      {
+        "action": "added",
+        "id": "nlc-executive-recruitment-2026-out-for-145-vacancies-app",
+        "title": "NLC Executive Recruitment 2026 Out for 145 Vacancies, Apply Online Ends on 19 Dec - Career Power"
+      },
+      {
+        "action": "added",
+        "id": "up-police-si-asi-recruitment-2026-151-vacancies-announce",
+        "title": "UP Police SI, ASI recruitment 2026: 151 vacancies announced, salary up to Rs 1.12 lakh; check eligibility, age limit and how to apply"
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (27 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1797573922976",
     "ranAt": "2026-12-18T06:05:22.976Z",
     "mode": "rss-deterministic",
