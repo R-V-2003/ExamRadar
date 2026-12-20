@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T05:51:38.712Z",
-  "totalExams": 95,
+  "generatedAt": "2026-12-20T05:48:59.178Z",
+  "totalExams": 104,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -79,8 +79,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-19T05:51:38.697Z",
-      "contentHash": "e6b610634c9dd3e7"
+      "updatedAt": "2026-12-20T05:48:59.169Z",
+      "contentHash": "70d295139beb75a1"
     },
     {
       "id": "ap-police-si-notification-2026-out-for-378-civil-ar-and",
@@ -99,6 +99,43 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-17T06:49:00.305Z",
       "contentHash": "0e1e8b09ec5fb9ee"
+    },
+    {
+      "id": "apsc-assistant-accounts-officer-recruitment-2026-notific",
+      "title": "APSC Assistant Accounts Officer Recruitment 2026 Notification Out for 12 APGCL Posts, Apply Online",
+      "shortName": "APSC Assistant Accounts Office",
+      "organization": "APSC Assistant Accounts Officer",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-20T05:48:59.162Z",
+      "contentHash": "cf0155ba633ff136"
+    },
+    {
+      "id": "bank-of-baroda-recruitment-2026-apply-online-for-418-it",
+      "title": "Bank of Baroda Recruitment 2026, Apply Online for 418 IT SO Vacancies - Career Power",
+      "shortName": "Bank of Baroda Recruitment 202",
+      "organization": "Bank of Baroda",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "cs",
+        "it"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-20T05:48:59.175Z",
+      "contentHash": "20e063b66fa1d16d"
     },
     {
       "id": "bank-of-maharashtra-generalist-officer-recruitment-2026",
@@ -545,6 +582,42 @@
       "contentHash": "621506b6a98443a1"
     },
     {
+      "id": "hp-assistant-forest-guard-recruitment-2026-notification",
+      "title": "HP Assistant Forest Guard Recruitment 2026 Notification Out for 468 AFG Posts, Apply Online",
+      "shortName": "HP Assistant Forest Guard Recr",
+      "organization": "HP Assistant Forest Guard",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-20T05:48:59.170Z",
+      "contentHash": "348dda75fbc4c2d1"
+    },
+    {
+      "id": "hp-forest-guard-recruitment-2026-notification-out-for-46",
+      "title": "HP Forest Guard Recruitment 2026: Notification Out for 468 Vacancies, Check Eligibility and Apply Online Date Here",
+      "shortName": "HP Forest Guard Recruitment 20",
+      "organization": "HP Forest Guard",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-20T05:48:59.166Z",
+      "contentHash": "9eb1d047512716a0"
+    },
+    {
       "id": "hsedcl-recruitment-2026-notification-vacancies-eligibili",
       "title": "HSEDCL Recruitment 2026: Notification, Vacancies & Eligibility",
       "shortName": "HSEDCL Recruitment 2026: Notif",
@@ -688,6 +761,24 @@
       "contentHash": "c8d6f0056366ff45"
     },
     {
+      "id": "ippb-recruitment-2026-notification-out-for-285-junior-as",
+      "title": "IPPB Recruitment 2026 Notification Out For 285 Junior Associates and Assistant Managers Posts, Check Application Window",
+      "shortName": "IPPB Recruitment 2026 Notifica",
+      "organization": "IPPB",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-20T05:48:59.168Z",
+      "contentHash": "712fcd435e3981ba"
+    },
+    {
       "id": "isro-icrb-scientist-cs",
       "title": "ISRO Scientist / Engineer SC (Computer Science & IT)",
       "shortName": "ISRO ICRB CS",
@@ -746,6 +837,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-11T15:58:35.561Z",
       "contentHash": "25072b67389f4ade"
+    },
+    {
+      "id": "j-k-bank-exam-date-2026-official-schedule-soon-for-1397",
+      "title": "J & K Bank Exam Date 2026, Official Schedule Soon for 1397 PO & Clerk Vacancies - Career Power",
+      "shortName": "J & K Bank Exam Date 2026, Off",
+      "organization": "J & K",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-20T05:48:59.163Z",
+      "contentHash": "98feac20b005fd9a"
     },
     {
       "id": "jkssb-recruitment-2026-apply-online-begins-for-130-cadre",
@@ -1267,8 +1376,26 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 44300,
-      "updatedAt": "2026-12-10T05:25:51.773Z",
-      "contentHash": "d7ef9c43f932bae6"
+      "updatedAt": "2026-12-20T05:48:59.173Z",
+      "contentHash": "9f96d7b1075968ee"
+    },
+    {
+      "id": "rrb-group-d-new-vacancy-2026-27-out-35-600-posts-approve",
+      "title": "RRB Group D New Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here",
+      "shortName": "RRB Group D New Vacancy 2026-2",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-20T05:48:59.161Z",
+      "contentHash": "ebb8d667caa6ef35"
     },
     {
       "id": "rrb-group-d-recruitment-2026-27-35-600-railway-jobs-appr",
@@ -1285,8 +1412,26 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-19T05:51:38.696Z",
-      "contentHash": "c89bdef130275ffb"
+      "updatedAt": "2026-12-20T05:48:59.164Z",
+      "contentHash": "05a5f22a88adcd80"
+    },
+    {
+      "id": "rrb-group-d-recruitment-2026-35-600-vacancies-approved-j",
+      "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved - jeevanutsahnews.in",
+      "shortName": "RRB Group D Recruitment 2026: ",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-20T05:48:59.165Z",
+      "contentHash": "4b8e62b283db34af"
     },
     {
       "id": "rrb-group-d-vacancy-2026-27-out-35-600-posts-approved-ch",
@@ -1424,6 +1569,24 @@
       "basicPayInr": 26300,
       "updatedAt": "2026-12-14T15:06:25.613Z",
       "contentHash": "54937fff241e1e69"
+    },
+    {
+      "id": "sarkari-naukri-year-ender-2026-total-vacancies-in-rrb-ss",
+      "title": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs",
+      "shortName": "Sarkari Naukri Year Ender 2026",
+      "organization": "Sarkari Naukri Year",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-20T05:48:59.171Z",
+      "contentHash": "b4ed1464bfa9289d"
     },
     {
       "id": "sebi-grade-a-it",

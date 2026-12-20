@@ -31,7 +31,7 @@
     "note": "B.E./B.Tech/M.Sc in IT/CS/Electronics & Comm OR MCA. Candidates from outside Rajasthan apply under General category."
   },
   "timeline": {
-    "notificationDate": "2024-07-08",
+    "notificationDate": "2024-07-16",
     "applyStart": "SSO Rajasthan Portal",
     "applyEnd": null,
     "examDate": "Paper I & Paper II (Same Day)",
@@ -76,17 +76,25 @@
   },
   "links": {
     "officialSite": "https://rpsc.rajasthan.gov.in/",
-    "notificationUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS05wOWlYTFFtRnJsZVJIbk01Uk1NZGRFcHNnb2dxbklTLV8zd1k2bW9YV3pUakZlY2tlaXM0anh3ZnVJck1JZnBqaHZwelVlTU4wUkdScFB3ekVEV3lUVEtHd1dIQVU3Qkx5c0RVQ0JoZWFtUHZoM3p6UV9XTzRSaDVVMW9aemdVOEJ2NlpmWmNvSzZwSjcwVWlXNDVWU1NJYlFHQW16VTFBUkhSTm5aNXhQdUJKbHlHcFYwdlhNU2JNTkZ4cnVIMlE5a3ZuSGo5X1d5b3FLal8?oc=5",
+    "notificationUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS3l0ME81RUFGNzFmbVlWeFdHR2VoMzRidzk0dlVqODJseEpVVHJCTUNwaGlmQ2VoRndwZnhYV0pnQVRKYjZGS3JYUy1xV2JhTE5oX0xXQ1FrTkxXaVlnUzhQSExPUkJob2R1NC0xbnpPZ3BRcF9iTWFFR3lrcHF4QmxCOTR6cmlGa0pVM0FYdU9kc3hVRTR0UVJzNDY4bTNFR19FeFFweFI3TTkxbEl3ZXVWT2IxYkZJczdfN05JUGpGRTNlRUlz0gHMAUFVX3lxTE10aEtLQ05FN1ZZclQ1dUZsYWhHLTltTmpDOGdpRndCTm5meEhLa3NYc05jbmpIX0ZRNF9fcDFDeE50QUo0aHBWNXdERlVWLW9HU1F6bVFjS3Q4Q3h3UG1BZlVJaFdKR3dZM29qLXZjSE85aVMyeTh3azc0elVrZ1V4UWtDT1NPZkNtRER4QldJVFRpRmNGYXdONWlBUW1FNndCc1VXUC1LVkVlWHpPTFNnTnlTVmgyRjFxY2hXdGdVeEdzRTNhdkpZVkFwQw?oc=5",
     "applyUrl": "https://sso.rajasthan.gov.in/"
   },
   "source": {
     "type": "verified-seed",
     "feed": "Core Govt Exam Catalog"
   },
-  "contentHash": "d7ef9c43f932bae6",
+  "contentHash": "9f96d7b1075968ee",
   "discoveredAt": "2026-12-10T05:25:51.331Z",
-  "updatedAt": "2026-12-10T05:25:51.773Z",
+  "updatedAt": "2026-12-20T05:48:59.173Z",
   "updateHistory": [
+    {
+      "at": "2026-12-20T05:48:59.173Z",
+      "changedFields": [
+        "timeline",
+        "links"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS3l0ME81RUFGNzFmbVlWeFdHR2VoMzRidzk0dlVqODJseEpVVHJCTUNwaGlmQ2VoRndwZnhYV0pnQVRKYjZGS3JYUy1xV2JhTE5oX0xXQ1FrTkxXaVlnUzhQSExPUkJob2R1NC0xbnpPZ3BRcF9iTWFFR3lrcHF4QmxCOTR6cmlGa0pVM0FYdU9kc3hVRTR0UVJzNDY4bTNFR19FeFFweFI3TTkxbEl3ZXVWT2IxYkZJczdfN05JUGpGRTNlRUlz0gHMAUFVX3lxTE10aEtLQ05FN1ZZclQ1dUZsYWhHLTltTmpDOGdpRndCTm5meEhLa3NYc05jbmpIX0ZRNF9fcDFDeE50QUo0aHBWNXdERlVWLW9HU1F6bVFjS3Q4Q3h3UG1BZlVJaFdKR3dZM29qLXZjSE85aVMyeTh3azc0elVrZ1V4UWtDT1NPZkNtRER4QldJVFRpRmNGYXdONWlBUW1FNndCc1VXUC1LVkVlWHpPTFNnTnlTVmgyRjFxY2hXdGdVeEdzRTNhdkpZVkFwQw?oc=5"
+    },
     {
       "at": "2026-12-10T05:25:51.773Z",
       "changedFields": [

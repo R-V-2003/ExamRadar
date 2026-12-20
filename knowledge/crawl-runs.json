@@ -1,5 +1,90 @@
 [
   {
+    "runId": "run-1797745739488",
+    "ranAt": "2026-12-20T05:48:59.488Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 28,
+    "addedCount": 9,
+    "updatedCount": 3,
+    "skippedCount": 16,
+    "durationMs": 1978,
+    "changes": [
+      {
+        "action": "added",
+        "id": "rrb-group-d-new-vacancy-2026-27-out-35-600-posts-approve",
+        "title": "RRB Group D New Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here"
+      },
+      {
+        "action": "added",
+        "id": "apsc-assistant-accounts-officer-recruitment-2026-notific",
+        "title": "APSC Assistant Accounts Officer Recruitment 2026 Notification Out for 12 APGCL Posts, Apply Online"
+      },
+      {
+        "action": "added",
+        "id": "j-k-bank-exam-date-2026-official-schedule-soon-for-1397",
+        "title": "J & K Bank Exam Date 2026, Official Schedule Soon for 1397 PO & Clerk Vacancies - Career Power"
+      },
+      {
+        "action": "updated",
+        "id": "rrb-group-d-recruitment-2026-27-35-600-railway-jobs-appr",
+        "title": "RRB Group D Recruitment 2026-27: 35,600 Railway jobs approved! Know post-wise vacancies and latest update",
+        "changedFields": [
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "rrb-group-d-recruitment-2026-35-600-vacancies-approved-j",
+        "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved - jeevanutsahnews.in"
+      },
+      {
+        "action": "added",
+        "id": "hp-forest-guard-recruitment-2026-notification-out-for-46",
+        "title": "HP Forest Guard Recruitment 2026: Notification Out for 468 Vacancies, Check Eligibility and Apply Online Date Here"
+      },
+      {
+        "action": "added",
+        "id": "ippb-recruitment-2026-notification-out-for-285-junior-as",
+        "title": "IPPB Recruitment 2026 Notification Out For 285 Junior Associates and Assistant Managers Posts, Check Application Window"
+      },
+      {
+        "action": "updated",
+        "id": "ap-police-constable-recruitment-2026-out-apply-online-ex",
+        "title": "AP Police Constable Recruitment 2026 Out, Apply Online Extended Till 26 Dec for 1156 Posts - Career Power",
+        "changedFields": [
+          "timeline"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "hp-assistant-forest-guard-recruitment-2026-notification",
+        "title": "HP Assistant Forest Guard Recruitment 2026 Notification Out for 468 AFG Posts, Apply Online"
+      },
+      {
+        "action": "added",
+        "id": "sarkari-naukri-year-ender-2026-total-vacancies-in-rrb-ss",
+        "title": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs"
+      },
+      {
+        "action": "updated",
+        "id": "rpsc-programmer",
+        "title": "RPSC Programmer (Department of IT & Communication)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "bank-of-baroda-recruitment-2026-apply-online-for-418-it",
+        "title": "Bank of Baroda Recruitment 2026, Apply Online for 418 IT SO Vacancies - Career Power"
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (28 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1797659498737",
     "ranAt": "2026-12-19T05:51:38.737Z",
     "mode": "rss-deterministic",
