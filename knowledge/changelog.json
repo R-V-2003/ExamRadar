@@ -1,5 +1,25 @@
 [
   {
+    "at": "2026-12-21T06:42:40.809Z",
+    "action": "updated",
+    "examId": "bom-recruitment-2026-notification-out-apply-online-start",
+    "title": "BOM Recruitment 2026 Notification Out, Apply Online Starts For 500 Generalist Officers",
+    "changedFields": [
+      "timeline"
+    ],
+    "summary": "Updated timeline for BOM Recruitment 2026 Notificat"
+  },
+  {
+    "at": "2026-12-21T06:42:40.807Z",
+    "action": "updated",
+    "examId": "apsc-assistant-accounts-officer-recruitment-2026-notific",
+    "title": "APSC Assistant Accounts Officer Recruitment 2026 Notification Out for 12 APGCL Posts, Apply Online",
+    "changedFields": [
+      "timeline"
+    ],
+    "summary": "Updated timeline for APSC Assistant Accounts Office"
+  },
+  {
     "at": "2026-12-20T05:48:59.175Z",
     "action": "added",
     "examId": "bank-of-baroda-recruitment-2026-apply-online-for-418-it",

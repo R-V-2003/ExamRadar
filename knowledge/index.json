@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:48:59.178Z",
+  "generatedAt": "2026-12-21T06:42:40.813Z",
   "totalExams": 104,
   "exams": [
     {
@@ -115,8 +115,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-20T05:48:59.162Z",
-      "contentHash": "cf0155ba633ff136"
+      "updatedAt": "2026-12-21T06:42:40.807Z",
+      "contentHash": "f18e9b707d94102a"
     },
     {
       "id": "bank-of-baroda-recruitment-2026-apply-online-for-418-it",
@@ -232,8 +232,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-19T05:51:38.700Z",
-      "contentHash": "09d85ab6dee499c4"
+      "updatedAt": "2026-12-21T06:42:40.809Z",
+      "contentHash": "85619df2740054e3"
     },
     {
       "id": "bprd-recruitment-2026-apply-offline-for-98-various-posts",

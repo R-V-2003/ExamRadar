@@ -1,5 +1,36 @@
 [
   {
+    "runId": "run-1797835361297",
+    "ranAt": "2026-12-21T06:42:41.297Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 25,
+    "addedCount": 0,
+    "updatedCount": 2,
+    "skippedCount": 23,
+    "durationMs": 1875,
+    "changes": [
+      {
+        "action": "updated",
+        "id": "apsc-assistant-accounts-officer-recruitment-2026-notific",
+        "title": "APSC Assistant Accounts Officer Recruitment 2026 Notification Out for 12 APGCL Posts, Apply Online",
+        "changedFields": [
+          "timeline"
+        ]
+      },
+      {
+        "action": "updated",
+        "id": "bom-recruitment-2026-notification-out-apply-online-start",
+        "title": "BOM Recruitment 2026 Notification Out, Apply Online Starts For 500 Generalist Officers",
+        "changedFields": [
+          "timeline"
+        ]
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (25 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1797745739488",
     "ranAt": "2026-12-20T05:48:59.488Z",
     "mode": "rss-deterministic",

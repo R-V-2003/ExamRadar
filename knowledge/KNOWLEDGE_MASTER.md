@@ -1,7 +1,7 @@
 # ExamRadar — Master Government Exam Knowledge Sheet
 
 > Auto-generated from structured files in `knowledge/exams/` (104 exams tracked).
-> Last synced: 2026-12-20T05:48:59.178Z
+> Last synced: 2026-12-21T06:42:40.814Z
 
 | Exam | Organization | Eligible Degrees / Branches | Status / Deadline | Basic Pay (₹) | Apply Portal |
 | :--- | :--- | :--- | :--- | :--- | :--- |
