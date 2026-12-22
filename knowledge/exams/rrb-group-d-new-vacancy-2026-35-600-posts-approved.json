@@ -1,0 +1,66 @@
+{
+  "id": "rrb-group-d-new-vacancy-2026-35-600-posts-approved",
+  "title": "RRB Group D New Vacancy 2026, 35,600 Posts Approved",
+  "shortName": "RRB Group D New Vacancy 2026, ",
+  "organization": "RRB Group D",
+  "sector": "railways",
+  "level": "Official Notification / Discovered Update",
+  "eligibility": {
+    "degrees": [
+      "any_graduate"
+    ],
+    "branches": [
+      "all"
+    ],
+    "minAge": 18,
+    "maxAge": 35,
+    "ageRelaxation": {
+      "obc": 3,
+      "sc": 5,
+      "st": 5,
+      "pwbd": 10
+    },
+    "minPercentage": 0,
+    "note": "RRB Group D New Vacancy 2026, 35,600 Posts Approved PW"
+  },
+  "timeline": {
+    "notificationDate": "2026-12-21",
+    "applyStart": "As per notice",
+    "applyEnd": null,
+    "examDate": "Check Official Notice",
+    "frequency": "Notification-Based",
+    "status": "upcoming"
+  },
+  "vacancies": "See official notice",
+  "salary": {
+    "payLevel": "As per Govt Pay Matrix",
+    "basicPayInr": 0,
+    "inHandEstimate": "Check notification pay scale"
+  },
+  "applicationFee": "Refer official notification",
+  "simpleBullets": [
+    "RRB Group D New Vacancy 2026, 35,600 Posts Approved PW",
+    "Verify official apply deadline and detailed category eligibility on portal link.",
+    "Discovered automatically via Google News — Central/Tech Govt Exams."
+  ],
+  "selectionStages": [
+    "As notified (Written / Interview / DV)"
+  ],
+  "syllabus": {
+    "subjects": []
+  },
+  "links": {
+    "officialSite": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGZpeFhLclF3QUJmSVJNMkxnX3lyV2VpUkhVaDhDRktvNWZRM25UTnJPa1NCOEFCOWZjR1RES1ZYeFNSa3ZfZGNuclY1ZmEtd0gwYjhIb1BkN256RW5LdHk3WndIM3dyWnM0Q1o1dkowdkR3Ry1mYVZyN041amhoSw?oc=5",
+    "notificationUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGZpeFhLclF3QUJmSVJNMkxnX3lyV2VpUkhVaDhDRktvNWZRM25UTnJPa1NCOEFCOWZjR1RES1ZYeFNSa3ZfZGNuclY1ZmEtd0gwYjhIb1BkN256RW5LdHk3WndIM3dyWnM0Q1o1dkowdkR3Ry1mYVZyN041amhoSw?oc=5",
+    "applyUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGZpeFhLclF3QUJmSVJNMkxnX3lyV2VpUkhVaDhDRktvNWZRM25UTnJPa1NCOEFCOWZjR1RES1ZYeFNSa3ZfZGNuclY1ZmEtd0gwYjhIb1BkN256RW5LdHk3WndIM3dyWnM0Q1o1dkowdkR3Ry1mYVZyN041amhoSw?oc=5"
+  },
+  "source": {
+    "type": "rss-crawler",
+    "feed": "Google News — Central/Tech Govt Exams",
+    "pubDate": "Mon, 21 Dec 2026 06:40:02 GMT"
+  },
+  "contentHash": "1ea951461cc1c27e",
+  "discoveredAt": "2026-12-22T07:13:33.712Z",
+  "updatedAt": "2026-12-22T07:13:33.712Z",
+  "updateHistory": []
+}

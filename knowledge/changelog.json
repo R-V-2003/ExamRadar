@@ -1,5 +1,111 @@
 [
   {
+    "at": "2026-12-22T07:13:33.854Z",
+    "action": "updated",
+    "examId": "rpsc-programmer",
+    "title": "RPSC Programmer (Department of IT & Communication)",
+    "changedFields": [
+      "timeline",
+      "links"
+    ],
+    "summary": "Updated timeline, links for RPSC Programmer"
+  },
+  {
+    "at": "2026-12-22T07:13:33.851Z",
+    "action": "added",
+    "examId": "how-to-apply-for-bank-of-maharashtra-generalist-officer",
+    "title": "How to Apply for Bank of Maharashtra Generalist Officer (Scale II) Recruitment 2026?",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: How to Apply for Bank of Maharashtra Generalist Officer (Scale II) Recruitment 2026?"
+  },
+  {
+    "at": "2026-12-22T07:13:33.842Z",
+    "action": "added",
+    "examId": "tgpsc-technical-posts-recruitment-2026-notification-out",
+    "title": "TGPSC Technical Posts Recruitment 2026 Notification Out for 235 Vacancies, Apply Online from 23 December - Career Power",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: TGPSC Technical Posts Recruitment 2026 Notification Out for 235 Vacancies, Apply Online from 23 December - Career Power"
+  },
+  {
+    "at": "2026-12-22T07:13:33.832Z",
+    "action": "updated",
+    "examId": "railway-group-d-recruitment-2026-27-35-600-vacancies-app",
+    "title": "Railway Group D Recruitment 2026-27: 35,600 Vacancies Approved",
+    "changedFields": [
+      "title",
+      "eligibility",
+      "timeline",
+      "simpleBullets",
+      "links"
+    ],
+    "summary": "Updated title, eligibility, timeline, simpleBullets, links for Railway Group D Recruitment 20"
+  },
+  {
+    "at": "2026-12-22T07:13:33.832Z",
+    "action": "added",
+    "examId": "mpsc-group-c-exam-date-2026-check-notification-16-797-po",
+    "title": "MPSC Group C Exam Date 2026, Check Notification, 16,797 Posts and Exam Schedule",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: MPSC Group C Exam Date 2026, Check Notification, 16,797 Posts and Exam Schedule"
+  },
+  {
+    "at": "2026-12-22T07:13:33.802Z",
+    "action": "updated",
+    "examId": "rrb-ntpc-graduate",
+    "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+    "changedFields": [
+      "timeline",
+      "links"
+    ],
+    "summary": "Updated timeline, links for RRB NTPC Grad"
+  },
+  {
+    "at": "2026-12-22T07:13:33.712Z",
+    "action": "added",
+    "examId": "rrb-group-d-new-vacancy-2026-35-600-posts-approved",
+    "title": "RRB Group D New Vacancy 2026, 35,600 Posts Approved",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: RRB Group D New Vacancy 2026, 35,600 Posts Approved"
+  },
+  {
+    "at": "2026-12-22T07:13:33.600Z",
+    "action": "updated",
+    "examId": "rrb-group-d-new-vacancy-2026-27-out-35-600-posts-approve",
+    "title": "RRB Group D New Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here",
+    "changedFields": [
+      "timeline"
+    ],
+    "summary": "Updated timeline for RRB Group D New Vacancy 2026-2"
+  },
+  {
+    "at": "2026-12-22T07:13:33.480Z",
+    "action": "added",
+    "examId": "cdb-recruitment-2026",
+    "title": "CDB Recruitment 2026",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: CDB Recruitment 2026"
+  },
+  {
+    "at": "2026-12-22T07:13:33.372Z",
+    "action": "added",
+    "examId": "ippb-recruitment-2026-out-for-285-associates-and-manager",
+    "title": "IPPB Recruitment 2026 Out For 285 Associates and Managers Posts, Apply Online Starts Now",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: IPPB Recruitment 2026 Out For 285 Associates and Managers Posts, Apply Online Starts Now"
+  },
+  {
     "at": "2026-12-21T06:42:40.809Z",
     "action": "updated",
     "examId": "bom-recruitment-2026-notification-out-apply-online-start",

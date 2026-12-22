@@ -31,7 +31,7 @@
     "note": "B.E./B.Tech/M.Sc in IT/CS/Electronics & Comm OR MCA. Candidates from outside Rajasthan apply under General category."
   },
   "timeline": {
-    "notificationDate": "2024-07-16",
+    "notificationDate": "2024-01-25",
     "applyStart": "SSO Rajasthan Portal",
     "applyEnd": null,
     "examDate": "Paper I & Paper II (Same Day)",
@@ -76,17 +76,25 @@
   },
   "links": {
     "officialSite": "https://rpsc.rajasthan.gov.in/",
-    "notificationUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS3l0ME81RUFGNzFmbVlWeFdHR2VoMzRidzk0dlVqODJseEpVVHJCTUNwaGlmQ2VoRndwZnhYV0pnQVRKYjZGS3JYUy1xV2JhTE5oX0xXQ1FrTkxXaVlnUzhQSExPUkJob2R1NC0xbnpPZ3BRcF9iTWFFR3lrcHF4QmxCOTR6cmlGa0pVM0FYdU9kc3hVRTR0UVJzNDY4bTNFR19FeFFweFI3TTkxbEl3ZXVWT2IxYkZJczdfN05JUGpGRTNlRUlz0gHMAUFVX3lxTE10aEtLQ05FN1ZZclQ1dUZsYWhHLTltTmpDOGdpRndCTm5meEhLa3NYc05jbmpIX0ZRNF9fcDFDeE50QUo0aHBWNXdERlVWLW9HU1F6bVFjS3Q4Q3h3UG1BZlVJaFdKR3dZM29qLXZjSE85aVMyeTh3azc0elVrZ1V4UWtDT1NPZkNtRER4QldJVFRpRmNGYXdONWlBUW1FNndCc1VXUC1LVkVlWHpPTFNnTnlTVmgyRjFxY2hXdGdVeEdzRTNhdkpZVkFwQw?oc=5",
+    "notificationUrl": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRWVOWS1ZMUMxOWN5WVMydmFoSDFVaWY4ZG5wR0sxaXlPbE5hS2ZjUUZqdzBkejVLZUFITjNNaHQyS0F5WW90a3d6ZlI5RXFXeXJfRmJXLXQ3eVptWV9nX1ZBeWpmRC1rMjhlM0NnX0NqZ3R0OVlKeUhFU2FJNVpaWVdCUXBwOU9KRWNXdTVqd1hQS05Wam5VWVFKZ1QtVWIxMlB4RjNZVEJtdTIzVzRSdnJFQnZZNkN5Q1Fzb1VCVXppaHZpem4xR2hkaUtXeS1iRWI4VkpITHNvSUtrbG5xd0pEZktRam1ydTYyLWlvWTRZSlNBMU9PaXFSOTlzeDdVQnRWNEhramNJUEFB0gGSAkFVX3lxTE53b1Rja2JBWWlYVFBnOWQ3SUk5cC1ROHdHNTFHaGxyNGE2Vk1DYWt0QWVEb21sRVFiOGJwcXpaeHNfSUhDd1RqXzMyYV96Z0YzV3J0MUg5T3JlZGFteXAwbFlzM0NMczJkMzVFemVmZG03RDdRUi1sc0phWklBMllLRHlIbkZ2Z2ZMZUlNNzJZY2xvWmxwUjhPNC00SWdLZkNYTGtKZDhzWWRxQW5wWjNiVFpnclU5a09BMWhOZmNQLV9ZbVZVci1QTnlzRnBjazJLckx2emN2QmV6T1oxbjNoOFdMZDdrb2ROVXhZcVdFSHl2aDhQMXQtS2dsUjNLWFZMZUtRRHJhZjdxX1VDNFQ1elE?oc=5",
     "applyUrl": "https://sso.rajasthan.gov.in/"
   },
   "source": {
     "type": "verified-seed",
     "feed": "Core Govt Exam Catalog"
   },
-  "contentHash": "9f96d7b1075968ee",
+  "contentHash": "25840410004fcac8",
   "discoveredAt": "2026-12-10T05:25:51.331Z",
-  "updatedAt": "2026-12-20T05:48:59.173Z",
+  "updatedAt": "2026-12-22T07:13:33.854Z",
   "updateHistory": [
+    {
+      "at": "2026-12-22T07:13:33.854Z",
+      "changedFields": [
+        "timeline",
+        "links"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRWVOWS1ZMUMxOWN5WVMydmFoSDFVaWY4ZG5wR0sxaXlPbE5hS2ZjUUZqdzBkejVLZUFITjNNaHQyS0F5WW90a3d6ZlI5RXFXeXJfRmJXLXQ3eVptWV9nX1ZBeWpmRC1rMjhlM0NnX0NqZ3R0OVlKeUhFU2FJNVpaWVdCUXBwOU9KRWNXdTVqd1hQS05Wam5VWVFKZ1QtVWIxMlB4RjNZVEJtdTIzVzRSdnJFQnZZNkN5Q1Fzb1VCVXppaHZpem4xR2hkaUtXeS1iRWI4VkpITHNvSUtrbG5xd0pEZktRam1ydTYyLWlvWTRZSlNBMU9PaXFSOTlzeDdVQnRWNEhramNJUEFB0gGSAkFVX3lxTE53b1Rja2JBWWlYVFBnOWQ3SUk5cC1ROHdHNTFHaGxyNGE2Vk1DYWt0QWVEb21sRVFiOGJwcXpaeHNfSUhDd1RqXzMyYV96Z0YzV3J0MUg5T3JlZGFteXAwbFlzM0NMczJkMzVFemVmZG03RDdRUi1sc0phWklBMllLRHlIbkZ2Z2ZMZUlNNzJZY2xvWmxwUjhPNC00SWdLZkNYTGtKZDhzWWRxQW5wWjNiVFpnclU5a09BMWhOZmNQLV9ZbVZVci1QTnlzRnBjazJLckx2emN2QmV6T1oxbjNoOFdMZDdrb2ROVXhZcVdFSHl2aDhQMXQtS2dsUjNLWFZMZUtRRHJhZjdxX1VDNFQ1elE?oc=5"
+    },
     {
       "at": "2026-12-20T05:48:59.173Z",
       "changedFields": [

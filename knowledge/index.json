@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T06:42:40.813Z",
-  "totalExams": 104,
+  "generatedAt": "2026-12-22T07:13:33.865Z",
+  "totalExams": 110,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -272,6 +272,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-17T06:49:00.306Z",
       "contentHash": "ee4afc07b68ef03e"
+    },
+    {
+      "id": "cdb-recruitment-2026",
+      "title": "CDB Recruitment 2026",
+      "shortName": "CDB Recruitment 2026",
+      "organization": "CDB Recruitment 2026",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-22T07:13:33.480Z",
+      "contentHash": "fc94a159677d51e1"
     },
     {
       "id": "cgssb-forest-guard-recruitment-2026-notification-out-for",
@@ -582,6 +600,24 @@
       "contentHash": "621506b6a98443a1"
     },
     {
+      "id": "how-to-apply-for-bank-of-maharashtra-generalist-officer",
+      "title": "How to Apply for Bank of Maharashtra Generalist Officer (Scale II) Recruitment 2026?",
+      "shortName": "How to Apply for Bank of Mahar",
+      "organization": "How to Apply",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-22T07:13:33.851Z",
+      "contentHash": "2e7156273e8e6868"
+    },
+    {
       "id": "hp-assistant-forest-guard-recruitment-2026-notification",
       "title": "HP Assistant Forest Guard Recruitment 2026 Notification Out for 468 AFG Posts, Apply Online",
       "shortName": "HP Assistant Forest Guard Recr",
@@ -777,6 +813,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-20T05:48:59.168Z",
       "contentHash": "712fcd435e3981ba"
+    },
+    {
+      "id": "ippb-recruitment-2026-out-for-285-associates-and-manager",
+      "title": "IPPB Recruitment 2026 Out For 285 Associates and Managers Posts, Apply Online Starts Now",
+      "shortName": "IPPB Recruitment 2026 Out For ",
+      "organization": "IPPB",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-22T07:13:33.372Z",
+      "contentHash": "a83e39fa3513d877"
     },
     {
       "id": "isro-icrb-scientist-cs",
@@ -1023,6 +1077,24 @@
       "contentHash": "76c3e89067065886"
     },
     {
+      "id": "mpsc-group-c-exam-date-2026-check-notification-16-797-po",
+      "title": "MPSC Group C Exam Date 2026, Check Notification, 16,797 Posts and Exam Schedule",
+      "shortName": "MPSC Group C Exam Date 2026, C",
+      "organization": "MPSC Group C Exam Date 2026, Check",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-22T07:13:33.832Z",
+      "contentHash": "5306ba8737a5c476"
+    },
+    {
       "id": "nbems-recruitment-2026-exam-on-september-5-and-6-for-53",
       "title": "NBEMS Recruitment 2026 exam on September 5 and 6 for 53 Group A, B and C posts - The Times of India",
       "shortName": "NBEMS Recruitment 2026 exam on",
@@ -1201,7 +1273,7 @@
     },
     {
       "id": "railway-group-d-recruitment-2026-27-35-600-vacancies-app",
-      "title": "Railway Group D Recruitment 2026-27: 35,600 Vacancies Approved Across 15 Categories",
+      "title": "Railway Group D Recruitment 2026-27: 35,600 Vacancies Approved",
       "shortName": "Railway Group D Recruitment 20",
       "organization": "Railway Group D",
       "sector": "railways",
@@ -1214,8 +1286,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-19T05:51:38.700Z",
-      "contentHash": "0f57fd156416a10a"
+      "updatedAt": "2026-12-22T07:13:33.832Z",
+      "contentHash": "cf22aad081c2cfdc"
     },
     {
       "id": "railway-rrb-group-d-2027-vacancy-35-600-posts-approved-b",
@@ -1376,8 +1448,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 44300,
-      "updatedAt": "2026-12-20T05:48:59.173Z",
-      "contentHash": "9f96d7b1075968ee"
+      "updatedAt": "2026-12-22T07:13:33.854Z",
+      "contentHash": "25840410004fcac8"
     },
     {
       "id": "rrb-group-d-new-vacancy-2026-27-out-35-600-posts-approve",
@@ -1394,8 +1466,26 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-20T05:48:59.161Z",
-      "contentHash": "ebb8d667caa6ef35"
+      "updatedAt": "2026-12-22T07:13:33.600Z",
+      "contentHash": "a8ab46a78f3b4040"
+    },
+    {
+      "id": "rrb-group-d-new-vacancy-2026-35-600-posts-approved",
+      "title": "RRB Group D New Vacancy 2026, 35,600 Posts Approved",
+      "shortName": "RRB Group D New Vacancy 2026, ",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-22T07:13:33.712Z",
+      "contentHash": "1ea951461cc1c27e"
     },
     {
       "id": "rrb-group-d-recruitment-2026-27-35-600-railway-jobs-appr",
@@ -1522,8 +1612,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 35400,
-      "updatedAt": "2026-12-19T05:51:38.703Z",
-      "contentHash": "5c2a87354f71704c"
+      "updatedAt": "2026-12-22T07:13:33.802Z",
+      "contentHash": "77ba9fd271eb4339"
     },
     {
       "id": "rrc-er-sports-quota-recruitment-2026-notification-out-60",
@@ -1725,6 +1815,26 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-10T05:25:51.769Z",
       "contentHash": "6eea26013aeb5190"
+    },
+    {
+      "id": "tgpsc-technical-posts-recruitment-2026-notification-out",
+      "title": "TGPSC Technical Posts Recruitment 2026 Notification Out for 235 Vacancies, Apply Online from 23 December - Career Power",
+      "shortName": "TGPSC Technical Posts Recruitm",
+      "organization": "TGPSC Technical Posts",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "any_graduate"
+      ],
+      "branches": [
+        "ece"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-22T07:13:33.842Z",
+      "contentHash": "96793ff25626bcc5"
     },
     {
       "id": "tifr-hyderabad-recruitment-2026-notification-out-for-cle",

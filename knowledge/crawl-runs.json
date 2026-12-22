@@ -1,5 +1,88 @@
 [
   {
+    "runId": "run-1797923613911",
+    "ranAt": "2026-12-22T07:13:33.911Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 26,
+    "addedCount": 6,
+    "updatedCount": 4,
+    "skippedCount": 16,
+    "durationMs": 1952,
+    "changes": [
+      {
+        "action": "added",
+        "id": "ippb-recruitment-2026-out-for-285-associates-and-manager",
+        "title": "IPPB Recruitment 2026 Out For 285 Associates and Managers Posts, Apply Online Starts Now"
+      },
+      {
+        "action": "added",
+        "id": "cdb-recruitment-2026",
+        "title": "CDB Recruitment 2026"
+      },
+      {
+        "action": "updated",
+        "id": "rrb-group-d-new-vacancy-2026-27-out-35-600-posts-approve",
+        "title": "RRB Group D New Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here",
+        "changedFields": [
+          "timeline"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "rrb-group-d-new-vacancy-2026-35-600-posts-approved",
+        "title": "RRB Group D New Vacancy 2026, 35,600 Posts Approved"
+      },
+      {
+        "action": "updated",
+        "id": "rrb-ntpc-graduate",
+        "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "mpsc-group-c-exam-date-2026-check-notification-16-797-po",
+        "title": "MPSC Group C Exam Date 2026, Check Notification, 16,797 Posts and Exam Schedule"
+      },
+      {
+        "action": "updated",
+        "id": "railway-group-d-recruitment-2026-27-35-600-vacancies-app",
+        "title": "Railway Group D Recruitment 2026-27: 35,600 Vacancies Approved",
+        "changedFields": [
+          "title",
+          "eligibility",
+          "timeline",
+          "simpleBullets",
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "tgpsc-technical-posts-recruitment-2026-notification-out",
+        "title": "TGPSC Technical Posts Recruitment 2026 Notification Out for 235 Vacancies, Apply Online from 23 December - Career Power"
+      },
+      {
+        "action": "added",
+        "id": "how-to-apply-for-bank-of-maharashtra-generalist-officer",
+        "title": "How to Apply for Bank of Maharashtra Generalist Officer (Scale II) Recruitment 2026?"
+      },
+      {
+        "action": "updated",
+        "id": "rpsc-programmer",
+        "title": "RPSC Programmer (Department of IT & Communication)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (26 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1797835361297",
     "ranAt": "2026-12-21T06:42:41.297Z",
     "mode": "rss-deterministic",

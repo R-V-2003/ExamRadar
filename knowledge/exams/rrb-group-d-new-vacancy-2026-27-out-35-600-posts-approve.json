@@ -24,7 +24,7 @@
     "note": "RRB Group D New Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here Jagran Josh"
   },
   "timeline": {
-    "notificationDate": "2026-12-20",
+    "notificationDate": "2026-12-18",
     "applyStart": "As per notice",
     "applyEnd": null,
     "examDate": "Check Official Notice",
@@ -57,10 +57,18 @@
   "source": {
     "type": "rss-crawler",
     "feed": "Google News — Central/Tech Govt Exams",
-    "pubDate": "Sun, 20 Dec 2026 03:41:00 GMT"
+    "pubDate": "Fri, 18 Dec 2026 16:46:32 GMT"
   },
-  "contentHash": "ebb8d667caa6ef35",
+  "contentHash": "a8ab46a78f3b4040",
   "discoveredAt": "2026-12-20T05:48:59.161Z",
-  "updatedAt": "2026-12-20T05:48:59.161Z",
-  "updateHistory": []
+  "updatedAt": "2026-12-22T07:13:33.600Z",
+  "updateHistory": [
+    {
+      "at": "2026-12-22T07:13:33.600Z",
+      "changedFields": [
+        "timeline"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWEFnQXZLcVo3MFREWGhTTDRpQTJoV3ZhV1N2UTMtLTJqYVNJc0hUdjNDbVBfOWttR050NkhaaFpxRHRqcTdZbzlhV2F0SjByNF84M2ZyTmZiYUR0UTR5Q2wwRGVrR2owVVpZVEsxRGZzSXozR1ZYalpCaEpHeWlxMlpqbWJZTjZUOS1CM2p5Y2FzaDFnbThiOHNfN0ozRU9QNjB5bFRBRkg4OGh2amtYLWE1dVVzSE9ycGRMRE93bl9yeDh1czFjNl9IM0owS1lwRW5xR29udlRRYUVXUHlWV2d6ME5RQdIB7AFBVV95cUxQcW5uczNOMFJoU1hnT1RhNTZPNktIYWFkU1U0QzlrRmFmQWlHOGlNeThqYmgtYTVTS0IybnJyUmYzZzB2YzdrelZDWlFJaS1zdjM3WmJxcHF2ZmtJNk94UHpkcEpxUUp3aWhXaTk3ZnZadnZSSzZKM1Rka1NmdkNaRlFyb3pmT1FZSC1HQkdGUkc3bHMxeGxSa3JXQVVxQU9RMEFuald2SF9JTnR2RDhmM2hwVUJJZDRYaV9tM3NVa1VwTnl2ZHluSDk2RWhydzdSYm5IQjA1NV83UklWNGlmTE5MbEkxX3JHYzQtQg?oc=5"
+    }
+  ]
 }
