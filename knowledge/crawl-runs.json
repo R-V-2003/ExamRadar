@@ -1,5 +1,72 @@
 [
   {
+    "runId": "run-1798008484450",
+    "ranAt": "2026-12-23T06:48:04.450Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 28,
+    "addedCount": 7,
+    "updatedCount": 2,
+    "skippedCount": 19,
+    "durationMs": 2033,
+    "changes": [
+      {
+        "action": "added",
+        "id": "sarkari-naukri-year-ender-2026-top-5-govt-departments-wi",
+        "title": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC)"
+      },
+      {
+        "action": "added",
+        "id": "ksfes-recruitment-2026-notification-out-for-476-fire-fig",
+        "title": "KSFES Recruitment 2026 Notification Out for 476 Fire Fighter & Fire Station Officer Posts, Last Date to Apply Today"
+      },
+      {
+        "action": "added",
+        "id": "cpri-exam-date-2026-out-check-offical-schedule-for-110-v",
+        "title": "CPRI Exam Date 2026 Out, Check Offical Schedule for 110 Vacancies - Career Power"
+      },
+      {
+        "action": "added",
+        "id": "drdo-apprentice-2026-don-t-miss-this-opportunity-full-no",
+        "title": "DRDO Apprentice 2026: Don't Miss This Opportunity! Full Notification Explained - YouTube"
+      },
+      {
+        "action": "updated",
+        "id": "upsc-cds-ota",
+        "title": "UPSC CDS / AFCAT Defence Commissioned Officer (Tech & Non-Tech)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "cdb-exam-date-2026-official-schedule-soon-for-35-coconut",
+        "title": "CDB Exam Date 2026, Official Schedule Soon For 35 Coconut Development Board Vacancies - Career Power"
+      },
+      {
+        "action": "added",
+        "id": "haryana-pwd-ae-recruitment-2026-notification-out-apply-o",
+        "title": "Haryana PWD AE Recruitment 2026 Notification Out, Apply Online For 130 Posts Through GATE Score"
+      },
+      {
+        "action": "updated",
+        "id": "ippb-recruitment-2026-out-for-285-associates-and-manager",
+        "title": "IPPB Recruitment 2026 Out For 285 Associates and Managers Posts, Apply Online Starts Now",
+        "changedFields": [
+          "timeline"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "crpf-paramedical-staff-recruitment-2027-notification-out",
+        "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts, Apply Online"
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (28 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1797923613911",
     "ranAt": "2026-12-22T07:13:33.911Z",
     "mode": "rss-deterministic",

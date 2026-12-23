@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T07:13:33.865Z",
-  "totalExams": 110,
+  "generatedAt": "2026-12-23T06:48:04.433Z",
+  "totalExams": 117,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -254,6 +254,24 @@
       "contentHash": "9bffed04a0b6b3e7"
     },
     {
+      "id": "cdb-exam-date-2026-official-schedule-soon-for-35-coconut",
+      "title": "CDB Exam Date 2026, Official Schedule Soon For 35 Coconut Development Board Vacancies - Career Power",
+      "shortName": "CDB Exam Date 2026, Official S",
+      "organization": "CDB Exam Date",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-23T06:48:04.426Z",
+      "contentHash": "a195222ab50fe71e"
+    },
+    {
       "id": "cdb-recruitment-2026-apply-online-last-date-21-december",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies - Career Power",
       "shortName": "CDB Recruitment 2026 Apply Onl",
@@ -328,6 +346,42 @@
       "contentHash": "d4ffa675975ddc79"
     },
     {
+      "id": "cpri-exam-date-2026-out-check-offical-schedule-for-110-v",
+      "title": "CPRI Exam Date 2026 Out, Check Offical Schedule for 110 Vacancies - Career Power",
+      "shortName": "CPRI Exam Date 2026 Out, Check",
+      "organization": "CPRI Exam Date",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-23T06:48:04.423Z",
+      "contentHash": "5985986a596d99db"
+    },
+    {
+      "id": "crpf-paramedical-staff-recruitment-2027-notification-out",
+      "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts, Apply Online",
+      "shortName": "CRPF Paramedical Staff Recruit",
+      "organization": "CRPF Paramedical Staff",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-23T06:48:04.429Z",
+      "contentHash": "fe3619e3ac011203"
+    },
+    {
       "id": "cwc-exam-date-2026-out-official-schedule-for-327-assista",
       "title": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts - Career Power",
       "shortName": "CWC Exam Date 2026 Out, Offici",
@@ -364,6 +418,26 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-10T05:25:51.795Z",
       "contentHash": "8da5bfd5455bde44"
+    },
+    {
+      "id": "drdo-apprentice-2026-don-t-miss-this-opportunity-full-no",
+      "title": "DRDO Apprentice 2026: Don't Miss This Opportunity! Full Notification Explained - YouTube",
+      "shortName": "DRDO Apprentice 2026: Don't Mi",
+      "organization": "DRDO Apprentice 2026:",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-23T06:48:04.423Z",
+      "contentHash": "dcc7186dc028a096"
     },
     {
       "id": "drdo-opens-144-paid-internships-for-engineering-iti-stud",
@@ -600,6 +674,24 @@
       "contentHash": "621506b6a98443a1"
     },
     {
+      "id": "haryana-pwd-ae-recruitment-2026-notification-out-apply-o",
+      "title": "Haryana PWD AE Recruitment 2026 Notification Out, Apply Online For 130 Posts Through GATE Score",
+      "shortName": "Haryana PWD AE Recruitment 202",
+      "organization": "Haryana PWD AE",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-23T06:48:04.427Z",
+      "contentHash": "0a9277143f765ef1"
+    },
+    {
       "id": "how-to-apply-for-bank-of-maharashtra-generalist-officer",
       "title": "How to Apply for Bank of Maharashtra Generalist Officer (Scale II) Recruitment 2026?",
       "shortName": "How to Apply for Bank of Mahar",
@@ -829,8 +921,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-22T07:13:33.372Z",
-      "contentHash": "a83e39fa3513d877"
+      "updatedAt": "2026-12-23T06:48:04.427Z",
+      "contentHash": "f00e4b13b0445023"
     },
     {
       "id": "isro-icrb-scientist-cs",
@@ -983,6 +1075,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-14T15:06:25.612Z",
       "contentHash": "7722e2623b7652f8"
+    },
+    {
+      "id": "ksfes-recruitment-2026-notification-out-for-476-fire-fig",
+      "title": "KSFES Recruitment 2026 Notification Out for 476 Fire Fighter & Fire Station Officer Posts, Last Date to Apply Today",
+      "shortName": "KSFES Recruitment 2026 Notific",
+      "organization": "KSFES",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-23T06:48:04.422Z",
+      "contentHash": "64e986013bd837b0"
     },
     {
       "id": "mp-apex-bank-exam-date-2026-out-check-full-exam-schedule",
@@ -1661,6 +1771,24 @@
       "contentHash": "54937fff241e1e69"
     },
     {
+      "id": "sarkari-naukri-year-ender-2026-top-5-govt-departments-wi",
+      "title": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC)",
+      "shortName": "Sarkari Naukri Year Ender 2026",
+      "organization": "Sarkari Naukri Year",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-23T06:48:04.421Z",
+      "contentHash": "40066ba16bc5020a"
+    },
+    {
       "id": "sarkari-naukri-year-ender-2026-total-vacancies-in-rrb-ss",
       "title": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs",
       "shortName": "Sarkari Naukri Year Ender 2026",
@@ -2041,8 +2169,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 56100,
-      "updatedAt": "2026-12-10T05:25:51.331Z",
-      "contentHash": "e4b2adc44ed8b35a"
+      "updatedAt": "2026-12-23T06:48:04.425Z",
+      "contentHash": "8f23e648563ac5b0"
     },
     {
       "id": "upsc-cse",

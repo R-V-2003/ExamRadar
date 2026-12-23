@@ -32,7 +32,7 @@
     "note": "IMA/OTA open to Any Graduate (age 19–25). Air Force Academy & IAF EKT Technical specifically take B.E./B.Tech graduates (60% for AFCAT; NO written age relaxation in defence academies)."
   },
   "timeline": {
-    "notificationDate": "Twice Yearly (May & Dec)",
+    "notificationDate": "2026-12-22",
     "applyStart": "Dec–Jan & May–Jun",
     "applyEnd": null,
     "examDate": "April & September",
@@ -72,15 +72,24 @@
   },
   "links": {
     "officialSite": "https://upsc.gov.in/",
-    "notificationUrl": "https://joinindianarmy.nic.in/",
+    "notificationUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT19lWHNlSjVoZnhzTV90RWt2ck9QS2NEd1IyNThUcGNLbFp2d0xld1VFTlgyRDUtQnZ5TXVUb1lxMm9hbTVGSzNSeTJFQkhmMmJybEFWckJaekNzWDl6X0o0bkJrMGZ4R0R3bHFrT0s4cThvUU0ycDRXS1gxbmxfLTR1UUs0ZGp0Vnk0RjB5SU51Y0M1cDV3VEpqSS1hMVZLS01EUXJPNUVTcFpCcWdUcGJVWVVLMnNweEE2X2c2UjNXQWFxQ3hMSll1NmlOMWk0dEJGYzhBbHNWR0nSAeABQVVfeXFMTXktNWV3Qk9pSnI4UzA3eHdrMVZFa0R2MHpWazdvZjdOYnkzSGp3OEpKN2d6eGxvOURyS3NacU5DalhCa1YzQzZLYVhOSFNpSWhvLVp5a3U3R0FUVFVkUWUyV3lQSTlhXzFZMEhWWlJqTFJWQUkyWlFEQi1PbExtUGkzTmt3Y182M1lFX0ozMERqa09DVFFERHBlaU9aeHpwRjFNRWZnZzNEZEFEZC1WdEF1Tm1sa05WcC14NTdKU3A3aTVLSmg3YktlOVZjd1hWd1VSNk0zcllGdTRnZUNWb3U?oc=5",
     "applyUrl": "https://upsconline.gov.in/"
   },
   "source": {
     "type": "verified-seed",
     "feed": "Core Govt Exam Catalog"
   },
-  "contentHash": "e4b2adc44ed8b35a",
+  "contentHash": "8f23e648563ac5b0",
   "discoveredAt": "2026-12-10T05:25:51.331Z",
-  "updatedAt": "2026-12-10T05:25:51.331Z",
-  "updateHistory": []
+  "updatedAt": "2026-12-23T06:48:04.425Z",
+  "updateHistory": [
+    {
+      "at": "2026-12-23T06:48:04.425Z",
+      "changedFields": [
+        "timeline",
+        "links"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT19lWHNlSjVoZnhzTV90RWt2ck9QS2NEd1IyNThUcGNLbFp2d0xld1VFTlgyRDUtQnZ5TXVUb1lxMm9hbTVGSzNSeTJFQkhmMmJybEFWckJaekNzWDl6X0o0bkJrMGZ4R0R3bHFrT0s4cThvUU0ycDRXS1gxbmxfLTR1UUs0ZGp0Vnk0RjB5SU51Y0M1cDV3VEpqSS1hMVZLS01EUXJPNUVTcFpCcWdUcGJVWVVLMnNweEE2X2c2UjNXQWFxQ3hMSll1NmlOMWk0dEJGYzhBbHNWR0nSAeABQVVfeXFMTXktNWV3Qk9pSnI4UzA3eHdrMVZFa0R2MHpWazdvZjdOYnkzSGp3OEpKN2d6eGxvOURyS3NacU5DalhCa1YzQzZLYVhOSFNpSWhvLVp5a3U3R0FUVFVkUWUyV3lQSTlhXzFZMEhWWlJqTFJWQUkyWlFEQi1PbExtUGkzTmt3Y182M1lFX0ozMERqa09DVFFERHBlaU9aeHpwRjFNRWZnZzNEZEFEZC1WdEF1Tm1sa05WcC14NTdKU3A3aTVLSmg3YktlOVZjd1hWd1VSNk0zcllGdTRnZUNWb3U?oc=5"
+    }
+  ]
 }
