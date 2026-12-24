@@ -24,7 +24,7 @@
     "note": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts, Apply Online Adda247"
   },
   "timeline": {
-    "notificationDate": "2026-12-22",
+    "notificationDate": "2026-12-24",
     "applyStart": "As per notice",
     "applyEnd": null,
     "examDate": "Check Official Notice",
@@ -57,10 +57,18 @@
   "source": {
     "type": "rss-crawler",
     "feed": "Google News — Central/Tech Govt Exams",
-    "pubDate": "Tue, 22 Dec 2026 13:13:40 GMT"
+    "pubDate": "Thu, 24 Dec 2026 06:28:24 GMT"
   },
-  "contentHash": "fe3619e3ac011203",
+  "contentHash": "702be96e5ff762f0",
   "discoveredAt": "2026-12-23T06:48:04.429Z",
-  "updatedAt": "2026-12-23T06:48:04.429Z",
-  "updateHistory": []
+  "updatedAt": "2026-12-24T06:56:33.217Z",
+  "updateHistory": [
+    {
+      "at": "2026-12-24T06:56:33.217Z",
+      "changedFields": [
+        "timeline"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWNldDdRQ3hlbGNuMzdCQTNvT05yUXFER0RzZVB3aEdHMkNYMUllMU10cmZ5RURra0hOOVdPU3d0UmtFdGRQaEVGeGJCcmlBaVptemFnd2MwM0pmWFJBWHpTaVZJVkpUbUR4N3JFMGdlWUVHR2YwZVZySHpiOWluMmtIRnU?oc=5"
+    }
+  ]
 }

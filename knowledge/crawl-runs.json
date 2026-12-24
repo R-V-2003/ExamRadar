@@ -1,5 +1,97 @@
 [
   {
+    "runId": "run-1798095393534",
+    "ranAt": "2026-12-24T06:56:33.534Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 26,
+    "addedCount": 12,
+    "updatedCount": 2,
+    "skippedCount": 12,
+    "durationMs": 2649,
+    "changes": [
+      {
+        "action": "added",
+        "id": "sebi-grade-a-recruitment-2026-short-notification-out-for",
+        "title": "SEBI Grade A recruitment 2026: Short notification out for 184 Assistant Manager posts; steps to apply here"
+      },
+      {
+        "action": "added",
+        "id": "sebi-grade-a-recruitment-2026-notification-out-for-184-a",
+        "title": "SEBI Grade A Recruitment 2026: Notification out for 184 assistant manager posts, when can you apply and how?"
+      },
+      {
+        "action": "added",
+        "id": "rrb-group-d-recruitment-2026-big-change-in-railway-recru",
+        "title": "RRB Group D Recruitment 2026: Big Change In Railway Recruitment Rules, 35,600 Vacancies Approved"
+      },
+      {
+        "action": "added",
+        "id": "sebi-grade-a-recruitment-vacancy-2026-27-out",
+        "title": "SEBI Grade A Recruitment Vacancy 2026-27 Out"
+      },
+      {
+        "action": "added",
+        "id": "sebi-grade-a-notification-2026-out-184-assistant-manager",
+        "title": "SEBI Grade A Notification 2026 Out, 184 Assistant Manager Posts, Apply Online - Bankersadda"
+      },
+      {
+        "action": "added",
+        "id": "up-higher-judicial-service-recruitment-2026-out-allahaba",
+        "title": "UP Higher Judicial Service Recruitment 2026 Out, Allahabad High Court Announces 105 Vacancies"
+      },
+      {
+        "action": "added",
+        "id": "sebi-grade-a-recruitment-2026-184-assistant-manager-vaca",
+        "title": "SEBI Grade A Recruitment 2026: 184 Assistant Manager Vacancies Announced, Check Details"
+      },
+      {
+        "action": "added",
+        "id": "pspcl-clerk-recruitment-2026-notification-out-for-450-po",
+        "title": "PSPCL Clerk Recruitment 2026 Notification Out for 450 Posts, Apply Online from 29 December - Career Power"
+      },
+      {
+        "action": "updated",
+        "id": "crpf-paramedical-staff-recruitment-2027-notification-out",
+        "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts, Apply Online",
+        "changedFields": [
+          "timeline"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "hprca-assistant-forest-guard-recruitment-2026-468-vacanc",
+        "title": "HPRCA assistant forest guard recruitment 2026: 468 vacancies in Himachal, Class 12 pass can apply from December 26; check eligibility and salary"
+      },
+      {
+        "action": "added",
+        "id": "ossc-junior-stenographer-recruitment-2026-notification-o",
+        "title": "OSSC Junior Stenographer Recruitment 2026 Notification Out For 20 Posts, Apply Online"
+      },
+      {
+        "action": "added",
+        "id": "ossc-nursing-tutor-recruitment-2026-notification-out-for",
+        "title": "OSSC Nursing Tutor Recruitment 2026 Notification Out for 197 Group-B Posts - Career Power"
+      },
+      {
+        "action": "added",
+        "id": "icar-technical-assistant-recruitment-2026-last-date-to-a",
+        "title": "ICAR Technical Assistant Recruitment 2026: Last Date To Apply Online For 1,393 Posts Extended Till 6 January, Check More Details Here"
+      },
+      {
+        "action": "updated",
+        "id": "rpsc-programmer",
+        "title": "RPSC Programmer (Department of IT & Communication)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (26 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1798008484450",
     "ranAt": "2026-12-23T06:48:04.450Z",
     "mode": "rss-deterministic",

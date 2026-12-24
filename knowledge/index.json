@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T06:48:04.433Z",
-  "totalExams": 117,
+  "generatedAt": "2026-12-24T06:56:33.231Z",
+  "totalExams": 129,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -378,8 +378,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-23T06:48:04.429Z",
-      "contentHash": "fe3619e3ac011203"
+      "updatedAt": "2026-12-24T06:56:33.217Z",
+      "contentHash": "702be96e5ff762f0"
     },
     {
       "id": "cwc-exam-date-2026-out-official-schedule-for-327-assista",
@@ -746,6 +746,25 @@
       "contentHash": "9eb1d047512716a0"
     },
     {
+      "id": "hprca-assistant-forest-guard-recruitment-2026-468-vacanc",
+      "title": "HPRCA assistant forest guard recruitment 2026: 468 vacancies in Himachal, Class 12 pass can apply from December 26; check eligibility and salary",
+      "shortName": "HPRCA assistant forest guard r",
+      "organization": "HPRCA assistant forest",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be"
+      ],
+      "branches": [
+        "ece"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-24T06:56:33.219Z",
+      "contentHash": "64a1491e31a0d1f1"
+    },
+    {
       "id": "hsedcl-recruitment-2026-notification-vacancies-eligibili",
       "title": "HSEDCL Recruitment 2026: Notification, Vacancies & Eligibility",
       "shortName": "HSEDCL Recruitment 2026: Notif",
@@ -887,6 +906,24 @@
       "basicPayInr": 48480,
       "updatedAt": "2026-12-10T05:25:51.331Z",
       "contentHash": "c8d6f0056366ff45"
+    },
+    {
+      "id": "icar-technical-assistant-recruitment-2026-last-date-to-a",
+      "title": "ICAR Technical Assistant Recruitment 2026: Last Date To Apply Online For 1,393 Posts Extended Till 6 January, Check More Details Here",
+      "shortName": "ICAR Technical Assistant Recru",
+      "organization": "ICAR Technical Assistant",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-24T06:56:33.222Z",
+      "contentHash": "d2cea9bd48612a3b"
     },
     {
       "id": "ippb-recruitment-2026-notification-out-for-285-junior-as",
@@ -1364,6 +1401,62 @@
       "contentHash": "867f0c1eb51fec71"
     },
     {
+      "id": "ossc-junior-stenographer-recruitment-2026-notification-o",
+      "title": "OSSC Junior Stenographer Recruitment 2026 Notification Out For 20 Posts, Apply Online",
+      "shortName": "OSSC Junior Stenographer Recru",
+      "organization": "OSSC Junior Stenographer",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-24T06:56:33.220Z",
+      "contentHash": "fe7b424670ed2efc"
+    },
+    {
+      "id": "ossc-nursing-tutor-recruitment-2026-notification-out-for",
+      "title": "OSSC Nursing Tutor Recruitment 2026 Notification Out for 197 Group-B Posts - Career Power",
+      "shortName": "OSSC Nursing Tutor Recruitment",
+      "organization": "OSSC Nursing Tutor",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-24T06:56:33.221Z",
+      "contentHash": "949e59d011a1f414"
+    },
+    {
+      "id": "pspcl-clerk-recruitment-2026-notification-out-for-450-po",
+      "title": "PSPCL Clerk Recruitment 2026 Notification Out for 450 Posts, Apply Online from 29 December - Career Power",
+      "shortName": "PSPCL Clerk Recruitment 2026 N",
+      "organization": "PSPCL Clerk",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "any_graduate"
+      ],
+      "branches": [
+        "ece"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-24T06:56:33.216Z",
+      "contentHash": "e246d7c52997f0eb"
+    },
+    {
       "id": "punjab-and-sind-bank-so-recruitment-2026-registration-cl",
       "title": "Punjab and Sind Bank SO Recruitment 2026: Registration Closes Today, Apply Now - Bankersadda",
       "shortName": "Punjab and Sind Bank SO Recrui",
@@ -1558,8 +1651,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 44300,
-      "updatedAt": "2026-12-22T07:13:33.854Z",
-      "contentHash": "25840410004fcac8"
+      "updatedAt": "2026-12-24T06:56:33.225Z",
+      "contentHash": "9f96d7b1075968ee"
     },
     {
       "id": "rrb-group-d-new-vacancy-2026-27-out-35-600-posts-approve",
@@ -1632,6 +1725,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-20T05:48:59.165Z",
       "contentHash": "4b8e62b283db34af"
+    },
+    {
+      "id": "rrb-group-d-recruitment-2026-big-change-in-railway-recru",
+      "title": "RRB Group D Recruitment 2026: Big Change In Railway Recruitment Rules, 35,600 Vacancies Approved",
+      "shortName": "RRB Group D Recruitment 2026: ",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-24T06:56:33.188Z",
+      "contentHash": "c7c9abeb979b0cf4"
     },
     {
       "id": "rrb-group-d-vacancy-2026-27-out-35-600-posts-approved-ch",
@@ -1830,6 +1941,96 @@
       "basicPayInr": 44500,
       "updatedAt": "2026-12-10T05:25:51.331Z",
       "contentHash": "7e355414e5a5f24d"
+    },
+    {
+      "id": "sebi-grade-a-notification-2026-out-184-assistant-manager",
+      "title": "SEBI Grade A Notification 2026 Out, 184 Assistant Manager Posts, Apply Online - Bankersadda",
+      "shortName": "SEBI Grade A Notification 2026",
+      "organization": "SEBI Grade A",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-24T06:56:33.212Z",
+      "contentHash": "3a63b5d6e438c47d"
+    },
+    {
+      "id": "sebi-grade-a-recruitment-2026-184-assistant-manager-vaca",
+      "title": "SEBI Grade A Recruitment 2026: 184 Assistant Manager Vacancies Announced, Check Details",
+      "shortName": "SEBI Grade A Recruitment 2026:",
+      "organization": "SEBI Grade A",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-24T06:56:33.214Z",
+      "contentHash": "b0d52b9cb686d940"
+    },
+    {
+      "id": "sebi-grade-a-recruitment-2026-notification-out-for-184-a",
+      "title": "SEBI Grade A Recruitment 2026: Notification out for 184 assistant manager posts, when can you apply and how?",
+      "shortName": "SEBI Grade A Recruitment 2026:",
+      "organization": "SEBI Grade A",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-24T06:56:33.158Z",
+      "contentHash": "23b104bcb1eecc62"
+    },
+    {
+      "id": "sebi-grade-a-recruitment-2026-short-notification-out-for",
+      "title": "SEBI Grade A recruitment 2026: Short notification out for 184 Assistant Manager posts; steps to apply here",
+      "shortName": "SEBI Grade A recruitment 2026:",
+      "organization": "SEBI Grade A",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-24T06:56:33.157Z",
+      "contentHash": "f16a076f80f1e827"
+    },
+    {
+      "id": "sebi-grade-a-recruitment-vacancy-2026-27-out",
+      "title": "SEBI Grade A Recruitment Vacancy 2026-27 Out",
+      "shortName": "SEBI Grade A Recruitment Vacan",
+      "organization": "SEBI Grade A",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-24T06:56:33.210Z",
+      "contentHash": "3ec35879e4fa5e61"
     },
     {
       "id": "sidbi-grade-a-and-b-recruitment-2026-last-date-to-apply",
@@ -2071,6 +2272,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-14T15:06:25.608Z",
       "contentHash": "adcfd68eda2e1c8f"
+    },
+    {
+      "id": "up-higher-judicial-service-recruitment-2026-out-allahaba",
+      "title": "UP Higher Judicial Service Recruitment 2026 Out, Allahabad High Court Announces 105 Vacancies",
+      "shortName": "UP Higher Judicial Service Rec",
+      "organization": "UP Higher Judicial Service",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-24T06:56:33.213Z",
+      "contentHash": "6067f6c5dc9beda7"
     },
     {
       "id": "up-police-constable-apply-online-2026-starts-on-11-decem",
