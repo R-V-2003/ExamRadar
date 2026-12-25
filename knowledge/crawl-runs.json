@@ -1,5 +1,29 @@
 [
   {
+    "runId": "run-1798182975600",
+    "ranAt": "2026-12-25T07:16:15.600Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 15,
+    "itemsEvaluated": 15,
+    "addedCount": 0,
+    "updatedCount": 1,
+    "skippedCount": 14,
+    "durationMs": 1429,
+    "changes": [
+      {
+        "action": "updated",
+        "id": "gate-psu-cs",
+        "title": "GATE CS/IT PSU Recruitment Track (IOCL, ONGC, NTPC, PGCIL, GAIL)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (15 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1798095393534",
     "ranAt": "2026-12-24T06:56:33.534Z",
     "mode": "rss-deterministic",

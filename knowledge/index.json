@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:56:33.231Z",
+  "generatedAt": "2026-12-25T07:16:15.576Z",
   "totalExams": 129,
   "exams": [
     {
@@ -559,8 +559,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 60000,
-      "updatedAt": "2026-12-15T19:56:34.570Z",
-      "contentHash": "ca73e4938f9d9459"
+      "updatedAt": "2026-12-25T07:16:15.566Z",
+      "contentHash": "35b433016af7a707"
     },
     {
       "id": "goa-ssc-group-c-recruitment-2026-676-vacancies-apply-onl",

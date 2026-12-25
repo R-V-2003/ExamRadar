@@ -1,5 +1,16 @@
 [
   {
+    "at": "2026-12-25T07:16:15.566Z",
+    "action": "updated",
+    "examId": "gate-psu-cs",
+    "title": "GATE CS/IT PSU Recruitment Track (IOCL, ONGC, NTPC, PGCIL, GAIL)",
+    "changedFields": [
+      "timeline",
+      "links"
+    ],
+    "summary": "Updated timeline, links for GATE CS PSU"
+  },
+  {
     "at": "2026-12-24T06:56:33.225Z",
     "action": "updated",
     "examId": "rpsc-programmer",
