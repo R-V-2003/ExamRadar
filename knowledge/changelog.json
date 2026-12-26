@@ -1,5 +1,126 @@
 [
   {
+    "at": "2026-12-26T06:54:10.176Z",
+    "action": "added",
+    "examId": "nabard-grade-a-notification-2026-out-download-official-p",
+    "title": "NABARD Grade A Notification 2026 Out, Download Official PDF and Apply Online Starts Now",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: NABARD Grade A Notification 2026 Out, Download Official PDF and Apply Online Starts Now"
+  },
+  {
+    "at": "2026-12-26T06:54:10.175Z",
+    "action": "updated",
+    "examId": "rrb-ntpc-graduate",
+    "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+    "changedFields": [
+      "timeline",
+      "links"
+    ],
+    "summary": "Updated timeline, links for RRB NTPC Grad"
+  },
+  {
+    "at": "2026-12-26T06:54:10.173Z",
+    "action": "added",
+    "examId": "jkssb-warder-recruitment-2026-apply-online-reopened-for",
+    "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link"
+  },
+  {
+    "at": "2026-12-26T06:54:10.172Z",
+    "action": "added",
+    "examId": "jkssb-junior-assistant-recruitment-2026-out-for-409-vaca",
+    "title": "JKSSB Junior Assistant Recruitment 2026 Out for 409 Vacancies, Apply Online at jkssb.nic.in",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: JKSSB Junior Assistant Recruitment 2026 Out for 409 Vacancies, Apply Online at jkssb.nic.in"
+  },
+  {
+    "at": "2026-12-26T06:54:10.171Z",
+    "action": "added",
+    "examId": "sebi-grade-a-vacancy-2026-27-out",
+    "title": "SEBI Grade A Vacancy 2026-27 Out",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: SEBI Grade A Vacancy 2026-27 Out"
+  },
+  {
+    "at": "2026-12-26T06:54:10.170Z",
+    "action": "added",
+    "examId": "indian-navy-ssc-officer-recruitment-2026-notification-ou",
+    "title": "Indian Navy SSC Officer Recruitment 2026: Notification Out for 270 Vacancies, Apply Online from January 1",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: Indian Navy SSC Officer Recruitment 2026: Notification Out for 270 Vacancies, Apply Online from January 1"
+  },
+  {
+    "at": "2026-12-26T06:54:10.034Z",
+    "action": "added",
+    "examId": "sebi-grade-a-notification-2026-vacancies-eligibility-imp",
+    "title": "SEBI Grade A Notification 2026: Vacancies, Eligibility, Important Dates, and Apply Link",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: SEBI Grade A Notification 2026: Vacancies, Eligibility, Important Dates, and Apply Link"
+  },
+  {
+    "at": "2026-12-26T06:54:10.033Z",
+    "action": "added",
+    "examId": "sebi-grade-a-recruitment-2026-184-assistant-manager-post",
+    "title": "SEBI Grade A Recruitment 2026: 184 Assistant Manager Posts, Salary Up To Rs 1.93 Lakh",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: SEBI Grade A Recruitment 2026: 184 Assistant Manager Posts, Salary Up To Rs 1.93 Lakh"
+  },
+  {
+    "at": "2026-12-26T06:54:10.031Z",
+    "action": "updated",
+    "examId": "sebi-grade-a-recruitment-2026-notification-out-for-184-a",
+    "title": "SEBI Grade A Recruitment 2026: Notification out for 184 assistant manager posts, when can you apply and how?",
+    "changedFields": [
+      "links"
+    ],
+    "summary": "Updated links for SEBI Grade A Recruitment 2026:"
+  },
+  {
+    "at": "2026-12-26T06:54:10.030Z",
+    "action": "added",
+    "examId": "jkssb-junior-assistant-recruitment-2026-notification-out",
+    "title": "JKSSB Junior Assistant Recruitment 2026: Notification Out For 409 Vacancies, Check Eligibility and Apply Online Here",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: JKSSB Junior Assistant Recruitment 2026: Notification Out For 409 Vacancies, Check Eligibility and Apply Online Here"
+  },
+  {
+    "at": "2026-12-26T06:54:10.029Z",
+    "action": "added",
+    "examId": "uiic-assistant-apply-online-2026-starts-now-check-offici",
+    "title": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link"
+  },
+  {
+    "at": "2026-12-26T06:54:10.028Z",
+    "action": "added",
+    "examId": "uiic-assistant-apply-online-2026-starts-at-uiic-co-in-ap",
+    "title": "UIIC Assistant Apply Online 2026 Starts at uiic.co.in, Application Link Active - Career Power",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: UIIC Assistant Apply Online 2026 Starts at uiic.co.in, Application Link Active - Career Power"
+  },
+  {
     "at": "2026-12-25T07:16:15.566Z",
     "action": "updated",
     "examId": "gate-psu-cs",

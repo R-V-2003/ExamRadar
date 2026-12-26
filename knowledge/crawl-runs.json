@@ -1,5 +1,87 @@
 [
   {
+    "runId": "run-1798268050203",
+    "ranAt": "2026-12-26T06:54:10.203Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 29,
+    "addedCount": 10,
+    "updatedCount": 2,
+    "skippedCount": 17,
+    "durationMs": 2353,
+    "changes": [
+      {
+        "action": "added",
+        "id": "uiic-assistant-apply-online-2026-starts-at-uiic-co-in-ap",
+        "title": "UIIC Assistant Apply Online 2026 Starts at uiic.co.in, Application Link Active - Career Power"
+      },
+      {
+        "action": "added",
+        "id": "uiic-assistant-apply-online-2026-starts-now-check-offici",
+        "title": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link"
+      },
+      {
+        "action": "added",
+        "id": "jkssb-junior-assistant-recruitment-2026-notification-out",
+        "title": "JKSSB Junior Assistant Recruitment 2026: Notification Out For 409 Vacancies, Check Eligibility and Apply Online Here"
+      },
+      {
+        "action": "updated",
+        "id": "sebi-grade-a-recruitment-2026-notification-out-for-184-a",
+        "title": "SEBI Grade A Recruitment 2026: Notification out for 184 assistant manager posts, when can you apply and how?",
+        "changedFields": [
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "sebi-grade-a-recruitment-2026-184-assistant-manager-post",
+        "title": "SEBI Grade A Recruitment 2026: 184 Assistant Manager Posts, Salary Up To Rs 1.93 Lakh"
+      },
+      {
+        "action": "added",
+        "id": "sebi-grade-a-notification-2026-vacancies-eligibility-imp",
+        "title": "SEBI Grade A Notification 2026: Vacancies, Eligibility, Important Dates, and Apply Link"
+      },
+      {
+        "action": "added",
+        "id": "indian-navy-ssc-officer-recruitment-2026-notification-ou",
+        "title": "Indian Navy SSC Officer Recruitment 2026: Notification Out for 270 Vacancies, Apply Online from January 1"
+      },
+      {
+        "action": "added",
+        "id": "sebi-grade-a-vacancy-2026-27-out",
+        "title": "SEBI Grade A Vacancy 2026-27 Out"
+      },
+      {
+        "action": "added",
+        "id": "jkssb-junior-assistant-recruitment-2026-out-for-409-vaca",
+        "title": "JKSSB Junior Assistant Recruitment 2026 Out for 409 Vacancies, Apply Online at jkssb.nic.in"
+      },
+      {
+        "action": "added",
+        "id": "jkssb-warder-recruitment-2026-apply-online-reopened-for",
+        "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link"
+      },
+      {
+        "action": "updated",
+        "id": "rrb-ntpc-graduate",
+        "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "nabard-grade-a-notification-2026-out-download-official-p",
+        "title": "NABARD Grade A Notification 2026 Out, Download Official PDF and Apply Online Starts Now"
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (29 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1798182975600",
     "ranAt": "2026-12-25T07:16:15.600Z",
     "mode": "rss-deterministic",

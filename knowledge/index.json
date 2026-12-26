@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T07:16:15.576Z",
-  "totalExams": 129,
+  "generatedAt": "2026-12-26T06:54:10.184Z",
+  "totalExams": 139,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -926,6 +926,24 @@
       "contentHash": "d2cea9bd48612a3b"
     },
     {
+      "id": "indian-navy-ssc-officer-recruitment-2026-notification-ou",
+      "title": "Indian Navy SSC Officer Recruitment 2026: Notification Out for 270 Vacancies, Apply Online from January 1",
+      "shortName": "Indian Navy SSC Officer Recrui",
+      "organization": "Indian Navy SSC Officer",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-26T06:54:10.170Z",
+      "contentHash": "222145bed1eaf011"
+    },
+    {
       "id": "ippb-recruitment-2026-notification-out-for-285-junior-as",
       "title": "IPPB Recruitment 2026 Notification Out For 285 Junior Associates and Assistant Managers Posts, Check Application Window",
       "shortName": "IPPB Recruitment 2026 Notifica",
@@ -1040,6 +1058,42 @@
       "contentHash": "98feac20b005fd9a"
     },
     {
+      "id": "jkssb-junior-assistant-recruitment-2026-notification-out",
+      "title": "JKSSB Junior Assistant Recruitment 2026: Notification Out For 409 Vacancies, Check Eligibility and Apply Online Here",
+      "shortName": "JKSSB Junior Assistant Recruit",
+      "organization": "JKSSB Junior Assistant",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-26T06:54:10.030Z",
+      "contentHash": "9158f8e73a8f654e"
+    },
+    {
+      "id": "jkssb-junior-assistant-recruitment-2026-out-for-409-vaca",
+      "title": "JKSSB Junior Assistant Recruitment 2026 Out for 409 Vacancies, Apply Online at jkssb.nic.in",
+      "shortName": "JKSSB Junior Assistant Recruit",
+      "organization": "JKSSB Junior Assistant",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-26T06:54:10.172Z",
+      "contentHash": "2fab59b633e0d2a9"
+    },
+    {
       "id": "jkssb-recruitment-2026-apply-online-begins-for-130-cadre",
       "title": "JKSSB Recruitment 2026: Apply Online Begins for 130 Cadre Posts; Check Eligibility & Direct Link Here",
       "shortName": "JKSSB Recruitment 2026: Apply ",
@@ -1058,6 +1112,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-16T11:59:57.949Z",
       "contentHash": "55659c91655972b9"
+    },
+    {
+      "id": "jkssb-warder-recruitment-2026-apply-online-reopened-for",
+      "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
+      "shortName": "JKSSB Warder Recruitment 2026:",
+      "organization": "JKSSB Warder",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-26T06:54:10.173Z",
+      "contentHash": "3ab66e9477d852b6"
     },
     {
       "id": "jshps-exam-date-2026-check-expected-exam-schedule-for-63",
@@ -1240,6 +1312,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-22T07:13:33.832Z",
       "contentHash": "5306ba8737a5c476"
+    },
+    {
+      "id": "nabard-grade-a-notification-2026-out-download-official-p",
+      "title": "NABARD Grade A Notification 2026 Out, Download Official PDF and Apply Online Starts Now",
+      "shortName": "NABARD Grade A Notification 20",
+      "organization": "NABARD Grade A",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-26T06:54:10.176Z",
+      "contentHash": "a96557af6669c1e8"
     },
     {
       "id": "nbems-recruitment-2026-exam-on-september-5-and-6-for-53",
@@ -1833,8 +1923,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 35400,
-      "updatedAt": "2026-12-22T07:13:33.802Z",
-      "contentHash": "77ba9fd271eb4339"
+      "updatedAt": "2026-12-26T06:54:10.175Z",
+      "contentHash": "b97fb839042c0c3f"
     },
     {
       "id": "rrc-er-sports-quota-recruitment-2026-notification-out-60",
@@ -1961,6 +2051,42 @@
       "contentHash": "3a63b5d6e438c47d"
     },
     {
+      "id": "sebi-grade-a-notification-2026-vacancies-eligibility-imp",
+      "title": "SEBI Grade A Notification 2026: Vacancies, Eligibility, Important Dates, and Apply Link",
+      "shortName": "SEBI Grade A Notification 2026",
+      "organization": "SEBI Grade A",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-26T06:54:10.034Z",
+      "contentHash": "c70b32884bdb95b4"
+    },
+    {
+      "id": "sebi-grade-a-recruitment-2026-184-assistant-manager-post",
+      "title": "SEBI Grade A Recruitment 2026: 184 Assistant Manager Posts, Salary Up To Rs 1.93 Lakh",
+      "shortName": "SEBI Grade A Recruitment 2026:",
+      "organization": "SEBI Grade A",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-26T06:54:10.033Z",
+      "contentHash": "81c7eaa528527113"
+    },
+    {
       "id": "sebi-grade-a-recruitment-2026-184-assistant-manager-vaca",
       "title": "SEBI Grade A Recruitment 2026: 184 Assistant Manager Vacancies Announced, Check Details",
       "shortName": "SEBI Grade A Recruitment 2026:",
@@ -1993,8 +2119,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-24T06:56:33.158Z",
-      "contentHash": "23b104bcb1eecc62"
+      "updatedAt": "2026-12-26T06:54:10.031Z",
+      "contentHash": "5556358ffd0450d1"
     },
     {
       "id": "sebi-grade-a-recruitment-2026-short-notification-out-for",
@@ -2031,6 +2157,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-24T06:56:33.210Z",
       "contentHash": "3ec35879e4fa5e61"
+    },
+    {
+      "id": "sebi-grade-a-vacancy-2026-27-out",
+      "title": "SEBI Grade A Vacancy 2026-27 Out",
+      "shortName": "SEBI Grade A Vacancy 2026-27 O",
+      "organization": "SEBI Grade A",
+      "sector": "banking-finance",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-26T06:54:10.171Z",
+      "contentHash": "1a5cdd607ad8af6c"
     },
     {
       "id": "sidbi-grade-a-and-b-recruitment-2026-last-date-to-apply",
@@ -2200,6 +2344,42 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-15T19:56:34.572Z",
       "contentHash": "a2614236cfc544b2"
+    },
+    {
+      "id": "uiic-assistant-apply-online-2026-starts-at-uiic-co-in-ap",
+      "title": "UIIC Assistant Apply Online 2026 Starts at uiic.co.in, Application Link Active - Career Power",
+      "shortName": "UIIC Assistant Apply Online 20",
+      "organization": "UIIC Assistant Apply",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-26T06:54:10.028Z",
+      "contentHash": "181893290440922f"
+    },
+    {
+      "id": "uiic-assistant-apply-online-2026-starts-now-check-offici",
+      "title": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link",
+      "shortName": "UIIC Assistant Apply Online 20",
+      "organization": "UIIC Assistant Apply",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-26T06:54:10.029Z",
+      "contentHash": "6e75e683d590566f"
     },
     {
       "id": "uksssc-draftsman-recruitment-2026-notification-out-for-1",
