@@ -35,7 +35,7 @@
     "note": "Any Bachelor degree; standard RRB NTPC Graduate age cap is 18–33 (36 with COVID/cycle relaxations in recent notices)."
   },
   "timeline": {
-    "notificationDate": "2026-12-21",
+    "notificationDate": "2026-12-26",
     "applyStart": "Seasonal Notice",
     "applyEnd": null,
     "examDate": "CBT-1 & CBT-2",
@@ -74,17 +74,25 @@
   },
   "links": {
     "officialSite": "https://www.rrbapply.gov.in/",
-    "notificationUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GN2c4N1VvM1pnNjRIOTBBYXFfSGtaSUtiZVZ1clZvSm1BcFc1dlRYaFpEajB1ekFBRlNOR1IyaDh0THFjSl9jZ0tTVDQtNWNFXy1wbzl6OTZZMnRtdWZ1Q0xCSUkxc0d2N0V5MA?oc=5",
+    "notificationUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmxUWnUwMS1BNkdWSUtaMlNIdEhYUkRCZ19MNVpqS01nZVNRYkF6WDhTT0xfSlNTOTNkLTU5QVpWLVdRRjRfMEpJaUxESzJjZUs3RmhpeFpEMHV1RFVPNm8wSE5aSVlaNWt3NUNmb1BTSUFHU25lZXZkNDdVZkJ4X0xha2xhY1p1eDNCVExrMjYyRGhvUWNJaUVqaXp0aEYydWVoS3Vma0x4ajBMUUE?oc=5",
     "applyUrl": "https://www.rrbapply.gov.in/"
   },
   "source": {
     "type": "verified-seed",
     "feed": "Core Govt Exam Catalog"
   },
-  "contentHash": "b97fb839042c0c3f",
+  "contentHash": "f43f678d4b2eb393",
   "discoveredAt": "2026-12-10T05:25:51.331Z",
-  "updatedAt": "2026-12-26T06:54:10.175Z",
+  "updatedAt": "2026-12-27T06:46:11.066Z",
   "updateHistory": [
+    {
+      "at": "2026-12-27T06:46:11.066Z",
+      "changedFields": [
+        "timeline",
+        "links"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmxUWnUwMS1BNkdWSUtaMlNIdEhYUkRCZ19MNVpqS01nZVNRYkF6WDhTT0xfSlNTOTNkLTU5QVpWLVdRRjRfMEpJaUxESzJjZUs3RmhpeFpEMHV1RFVPNm8wSE5aSVlaNWt3NUNmb1BTSUFHU25lZXZkNDdVZkJ4X0xha2xhY1p1eDNCVExrMjYyRGhvUWNJaUVqaXp0aEYydWVoS3Vma0x4ajBMUUE?oc=5"
+    },
     {
       "at": "2026-12-26T06:54:10.175Z",
       "changedFields": [

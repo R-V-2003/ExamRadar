@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T06:54:10.184Z",
-  "totalExams": 139,
+  "generatedAt": "2026-12-27T06:46:11.080Z",
+  "totalExams": 144,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -783,6 +783,25 @@
       "contentHash": "92e3be0e234328b9"
     },
     {
+      "id": "ibps-clerk-mains-exam-analysis-2026-starts-1st-shift-27t",
+      "title": "IBPS Clerk Mains Exam Analysis 2026 Starts 1st Shift 27th December, Check Difficulty Level and Good Attempts",
+      "shortName": "IBPS Clerk Mains Exam Analysis",
+      "organization": "IBPS Clerk Mains",
+      "sector": "banking-finance",
+      "degrees": [
+        "btech",
+        "be"
+      ],
+      "branches": [
+        "ece"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-27T06:46:11.069Z",
+      "contentHash": "28735ff5a066b139"
+    },
+    {
       "id": "ibps-clerk-prelims-result-2026-out-ibps-in-crp-csa-xvi-c",
       "title": "IBPS Clerk Prelims Result 2026 Out @ibps.in, [CRP CSA-XVI] Check Qualifying Marks - Bankersadda",
       "shortName": "IBPS Clerk Prelims Result 2026",
@@ -927,7 +946,7 @@
     },
     {
       "id": "indian-navy-ssc-officer-recruitment-2026-notification-ou",
-      "title": "Indian Navy SSC Officer Recruitment 2026: Notification Out for 270 Vacancies, Apply Online from January 1",
+      "title": "Indian Navy SSC Officer Recruitment 2026: Notification Out for 270 Vacancies, Apply Online",
       "shortName": "Indian Navy SSC Officer Recrui",
       "organization": "Indian Navy SSC Officer",
       "sector": "tech-psu",
@@ -940,8 +959,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-26T06:54:10.170Z",
-      "contentHash": "222145bed1eaf011"
+      "updatedAt": "2026-12-27T06:46:11.062Z",
+      "contentHash": "6997838796768432"
     },
     {
       "id": "ippb-recruitment-2026-notification-out-for-285-junior-as",
@@ -1114,6 +1133,24 @@
       "contentHash": "55659c91655972b9"
     },
     {
+      "id": "jkssb-si-recruitment-2026-notification-out-for-274-vacan",
+      "title": "JKSSB SI Recruitment 2026: Notification Out for 274 Vacancies, Check Eligibility and Apply Online Date Here",
+      "shortName": "JKSSB SI Recruitment 2026: Not",
+      "organization": "JKSSB SI",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-27T06:46:11.057Z",
+      "contentHash": "da8049c5075a8ee3"
+    },
+    {
       "id": "jkssb-warder-recruitment-2026-apply-online-reopened-for",
       "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
       "shortName": "JKSSB Warder Recruitment 2026:",
@@ -1186,6 +1223,24 @@
       "contentHash": "7722e2623b7652f8"
     },
     {
+      "id": "ksfes-recruitment-2026-apply-online-last-date-for-490-va",
+      "title": "KSFES Recruitment 2026: Apply Online Last Date for 490 Vacancies Tomorrow, Check Eligibility Here",
+      "shortName": "KSFES Recruitment 2026: Apply ",
+      "organization": "KSFES",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-27T06:46:11.067Z",
+      "contentHash": "db07d75efa217bcb"
+    },
+    {
       "id": "ksfes-recruitment-2026-notification-out-for-476-fire-fig",
       "title": "KSFES Recruitment 2026 Notification Out for 476 Fire Fighter & Fire Station Officer Posts, Last Date to Apply Today",
       "shortName": "KSFES Recruitment 2026 Notific",
@@ -1202,6 +1257,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-23T06:48:04.422Z",
       "contentHash": "64e986013bd837b0"
+    },
+    {
+      "id": "lic-hfl-junior-assistant-recruitment-2026-notification-o",
+      "title": "LIC HFL Junior Assistant Recruitment 2026 Notification Out For 16 Posts, Apply Online Starts",
+      "shortName": "LIC HFL Junior Assistant Recru",
+      "organization": "LIC HFL Junior Assistant",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-27T06:46:11.064Z",
+      "contentHash": "5c538c14311678bc"
     },
     {
       "id": "mp-apex-bank-exam-date-2026-out-check-full-exam-schedule",
@@ -1330,6 +1403,26 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-26T06:54:10.176Z",
       "contentHash": "a96557af6669c1e8"
+    },
+    {
+      "id": "nbems-recruitment-2026-exam-date-revised-out-for-53-grou",
+      "title": "NBEMS Recruitment 2026 Exam Date (Revised) Out for 53 Group A, B and C Posts, Pattern & Selection Process - Career Power",
+      "shortName": "NBEMS Recruitment 2026 Exam Da",
+      "organization": "NBEMS",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-27T06:46:11.073Z",
+      "contentHash": "257e6ad6a7a481d0"
     },
     {
       "id": "nbems-recruitment-2026-exam-on-september-5-and-6-for-53",
@@ -1923,8 +2016,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 35400,
-      "updatedAt": "2026-12-26T06:54:10.175Z",
-      "contentHash": "b97fb839042c0c3f"
+      "updatedAt": "2026-12-27T06:46:11.066Z",
+      "contentHash": "f43f678d4b2eb393"
     },
     {
       "id": "rrc-er-sports-quota-recruitment-2026-notification-out-60",
@@ -2047,8 +2140,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-24T06:56:33.212Z",
-      "contentHash": "3a63b5d6e438c47d"
+      "updatedAt": "2026-12-27T06:46:11.061Z",
+      "contentHash": "2c52481196f77efc"
     },
     {
       "id": "sebi-grade-a-notification-2026-vacancies-eligibility-imp",
@@ -2119,8 +2212,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-26T06:54:10.031Z",
-      "contentHash": "5556358ffd0450d1"
+      "updatedAt": "2026-12-27T06:46:11.059Z",
+      "contentHash": "23b104bcb1eecc62"
     },
     {
       "id": "sebi-grade-a-recruitment-2026-short-notification-out-for",
