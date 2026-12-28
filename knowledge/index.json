@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T06:46:11.080Z",
-  "totalExams": 144,
+  "generatedAt": "2026-12-28T07:37:50.857Z",
+  "totalExams": 149,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -1838,6 +1838,24 @@
       "contentHash": "9f96d7b1075968ee"
     },
     {
+      "id": "rrb-group-d-2026-35-600-vacancies-applications-open-janu",
+      "title": "RRB Group D 2026: 35,600 vacancies; applications open January 5, 2027 - FlipItMoney",
+      "shortName": "RRB Group D 2026: 35,600 vacan",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-28T07:37:50.831Z",
+      "contentHash": "1a4589a84c5d9786"
+    },
+    {
       "id": "rrb-group-d-new-vacancy-2026-27-out-35-600-posts-approve",
       "title": "RRB Group D New Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here",
       "shortName": "RRB Group D New Vacancy 2026-2",
@@ -1910,6 +1928,24 @@
       "contentHash": "4b8e62b283db34af"
     },
     {
+      "id": "rrb-group-d-recruitment-2026-announces-35000-vacancies-f",
+      "title": "RRB Group D Recruitment 2026 Announces 35000+ Vacancies for Level 1; Check Application Date - Telegraph India",
+      "shortName": "RRB Group D Recruitment 2026 A",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-28T07:37:50.542Z",
+      "contentHash": "a618ba58e95f4182"
+    },
+    {
       "id": "rrb-group-d-recruitment-2026-big-change-in-railway-recru",
       "title": "RRB Group D Recruitment 2026: Big Change In Railway Recruitment Rules, 35,600 Vacancies Approved",
       "shortName": "RRB Group D Recruitment 2026: ",
@@ -1926,6 +1962,42 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-24T06:56:33.188Z",
       "contentHash": "c7c9abeb979b0cf4"
+    },
+    {
+      "id": "rrb-group-d-recruitment-2026-for-over-35-000-vacancies-s",
+      "title": "RRB group D recruitment 2026 for over 35,000 vacancies starts on January 5",
+      "shortName": "RRB group D recruitment 2026 f",
+      "organization": "RRB group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-28T07:37:50.620Z",
+      "contentHash": "ee1fd6ef05f01eb1"
+    },
+    {
+      "id": "rrb-group-d-recruitment-2026-indicative-notice-out-for-3",
+      "title": "RRB Group D Recruitment 2026: Indicative notice out for 35,600 vacancies, applications from January 5 - The Times of India",
+      "shortName": "RRB Group D Recruitment 2026: ",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-28T07:37:50.741Z",
+      "contentHash": "9bb6bf249d87e6e3"
     },
     {
       "id": "rrb-group-d-vacancy-2026-27-out-35-600-posts-approved-ch",
@@ -2016,8 +2088,27 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 35400,
-      "updatedAt": "2026-12-27T06:46:11.066Z",
-      "contentHash": "f43f678d4b2eb393"
+      "updatedAt": "2026-12-28T07:37:50.841Z",
+      "contentHash": "5704d7312e849d43"
+    },
+    {
+      "id": "rrb-technician-grade-1-result-2026-out-download-zone-wis",
+      "title": "RRB Technician Grade 1 Result 2026 (OUT): Download Zone-Wise Merit List PDF",
+      "shortName": "RRB Technician Grade 1 Result ",
+      "organization": "RRB Technician Grade",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "cs",
+        "it"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-28T07:37:50.830Z",
+      "contentHash": "ce093707c1930e1a"
     },
     {
       "id": "rrc-er-sports-quota-recruitment-2026-notification-out-60",
@@ -2471,8 +2562,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-26T06:54:10.029Z",
-      "contentHash": "6e75e683d590566f"
+      "updatedAt": "2026-12-28T07:37:50.800Z",
+      "contentHash": "ec5411d50a168471"
     },
     {
       "id": "uksssc-draftsman-recruitment-2026-notification-out-for-1",

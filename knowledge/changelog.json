@@ -1,5 +1,76 @@
 [
   {
+    "at": "2026-12-28T07:37:50.841Z",
+    "action": "updated",
+    "examId": "rrb-ntpc-graduate",
+    "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+    "changedFields": [
+      "timeline",
+      "links"
+    ],
+    "summary": "Updated timeline, links for RRB NTPC Grad"
+  },
+  {
+    "at": "2026-12-28T07:37:50.831Z",
+    "action": "added",
+    "examId": "rrb-group-d-2026-35-600-vacancies-applications-open-janu",
+    "title": "RRB Group D 2026: 35,600 vacancies; applications open January 5, 2027 - FlipItMoney",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: RRB Group D 2026: 35,600 vacancies; applications open January 5, 2027 - FlipItMoney"
+  },
+  {
+    "at": "2026-12-28T07:37:50.830Z",
+    "action": "added",
+    "examId": "rrb-technician-grade-1-result-2026-out-download-zone-wis",
+    "title": "RRB Technician Grade 1 Result 2026 (OUT): Download Zone-Wise Merit List PDF",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: RRB Technician Grade 1 Result 2026 (OUT): Download Zone-Wise Merit List PDF"
+  },
+  {
+    "at": "2026-12-28T07:37:50.800Z",
+    "action": "updated",
+    "examId": "uiic-assistant-apply-online-2026-starts-now-check-offici",
+    "title": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link",
+    "changedFields": [
+      "timeline"
+    ],
+    "summary": "Updated timeline for UIIC Assistant Apply Online 20"
+  },
+  {
+    "at": "2026-12-28T07:37:50.741Z",
+    "action": "added",
+    "examId": "rrb-group-d-recruitment-2026-indicative-notice-out-for-3",
+    "title": "RRB Group D Recruitment 2026: Indicative notice out for 35,600 vacancies, applications from January 5 - The Times of India",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: RRB Group D Recruitment 2026: Indicative notice out for 35,600 vacancies, applications from January 5 - The Times of India"
+  },
+  {
+    "at": "2026-12-28T07:37:50.620Z",
+    "action": "added",
+    "examId": "rrb-group-d-recruitment-2026-for-over-35-000-vacancies-s",
+    "title": "RRB group D recruitment 2026 for over 35,000 vacancies starts on January 5",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: RRB group D recruitment 2026 for over 35,000 vacancies starts on January 5"
+  },
+  {
+    "at": "2026-12-28T07:37:50.542Z",
+    "action": "added",
+    "examId": "rrb-group-d-recruitment-2026-announces-35000-vacancies-f",
+    "title": "RRB Group D Recruitment 2026 Announces 35000+ Vacancies for Level 1; Check Application Date - Telegraph India",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: RRB Group D Recruitment 2026 Announces 35000+ Vacancies for Level 1; Check Application Date - Telegraph India"
+  },
+  {
     "at": "2026-12-27T06:46:11.073Z",
     "action": "added",
     "examId": "nbems-recruitment-2026-exam-date-revised-out-for-53-grou",

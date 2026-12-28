@@ -24,7 +24,7 @@
     "note": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link Adda247"
   },
   "timeline": {
-    "notificationDate": "2026-12-26",
+    "notificationDate": "2026-12-28",
     "applyStart": "As per notice",
     "applyEnd": null,
     "examDate": "Check Official Notice",
@@ -57,10 +57,18 @@
   "source": {
     "type": "rss-crawler",
     "feed": "Google News — Central/Tech Govt Exams",
-    "pubDate": "Sat, 26 Dec 2026 04:06:21 GMT"
+    "pubDate": "Mon, 28 Dec 2026 06:06:47 GMT"
   },
-  "contentHash": "6e75e683d590566f",
+  "contentHash": "ec5411d50a168471",
   "discoveredAt": "2026-12-26T06:54:10.029Z",
-  "updatedAt": "2026-12-26T06:54:10.029Z",
-  "updateHistory": []
+  "updatedAt": "2026-12-28T07:37:50.800Z",
+  "updateHistory": [
+    {
+      "at": "2026-12-28T07:37:50.800Z",
+      "changedFields": [
+        "timeline"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByRnlia3pxN0dkNzMtTWd4RXg2aHhxTnZvTzhGVVl4WHQwaUhMM01QblVWejRvT09DNlk5RERfWkc3WkU3NEVxUjZKdlBIN2JvV19Cc0FZb3IwUFJ4U3ZYRDZMbTNBTml0Ym5BTjVobmt5V1pULVBVMmxtQklFdw?oc=5"
+    }
+  ]
 }
