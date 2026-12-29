@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T07:37:50.857Z",
-  "totalExams": 149,
+  "generatedAt": "2026-12-29T07:50:14.040Z",
+  "totalExams": 157,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -1077,6 +1077,42 @@
       "contentHash": "98feac20b005fd9a"
     },
     {
+      "id": "jk-police-constable-recruitment-2026-notification-out-fo",
+      "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
+      "shortName": "JK Police Constable Recruitmen",
+      "organization": "JK Police Constable",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-29T07:50:13.986Z",
+      "contentHash": "09a0561619a8a35b"
+    },
+    {
+      "id": "jkssb-je-civil-recruitment-2026-last-date-to-apply-onlin",
+      "title": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here",
+      "shortName": "JKSSB JE Civil Recruitment 202",
+      "organization": "JKSSB JE Civil",
+      "sector": "civil-services",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "ce"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-29T07:50:13.575Z",
+      "contentHash": "0166a81a868c6702"
+    },
+    {
       "id": "jkssb-junior-assistant-recruitment-2026-notification-out",
       "title": "JKSSB Junior Assistant Recruitment 2026: Notification Out For 409 Vacancies, Check Eligibility and Apply Online Here",
       "shortName": "JKSSB Junior Assistant Recruit",
@@ -1548,6 +1584,24 @@
       "contentHash": "79323304130a4b54"
     },
     {
+      "id": "oicl-ao-apply-online-2026-27-starts-check-apply-link-fee",
+      "title": "OICL AO Apply Online 2026-27 Starts, Check Apply Link, Fee and Official Notification PDF",
+      "shortName": "OICL AO Apply Online 2026-27 S",
+      "organization": "OICL AO Apply",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-29T07:50:14.028Z",
+      "contentHash": "95833dc9222330ab"
+    },
+    {
       "id": "ongc-recruitment-through-gate-2026",
       "title": "ONGC Recruitment through GATE 2026",
       "shortName": "ONGC Recruitment through GATE ",
@@ -1838,6 +1892,24 @@
       "contentHash": "9f96d7b1075968ee"
     },
     {
+      "id": "rrb-group-d-2026-27-notification-out-for-35-600-posts-ap",
+      "title": "RRB Group D 2026-27 notification out for 35,600 posts; apply from Jan 5 - FlipItMoney",
+      "shortName": "RRB Group D 2026-27 notificati",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-29T07:50:13.956Z",
+      "contentHash": "b47087e10ff3e974"
+    },
+    {
       "id": "rrb-group-d-2026-35-600-vacancies-applications-open-janu",
       "title": "RRB Group D 2026: 35,600 vacancies; applications open January 5, 2027 - FlipItMoney",
       "shortName": "RRB Group D 2026: 35,600 vacan",
@@ -1964,6 +2036,24 @@
       "contentHash": "c7c9abeb979b0cf4"
     },
     {
+      "id": "rrb-group-d-recruitment-2026-board-announces-35-600-post",
+      "title": "RRB Group D Recruitment 2026: Board announces 35,600 posts; applications to open soon",
+      "shortName": "RRB Group D Recruitment 2026: ",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-29T07:50:14.026Z",
+      "contentHash": "808ee8ad11f159c9"
+    },
+    {
       "id": "rrb-group-d-recruitment-2026-for-over-35-000-vacancies-s",
       "title": "RRB group D recruitment 2026 for over 35,000 vacancies starts on January 5",
       "shortName": "RRB group D recruitment 2026 f",
@@ -1983,7 +2073,7 @@
     },
     {
       "id": "rrb-group-d-recruitment-2026-indicative-notice-out-for-3",
-      "title": "RRB Group D Recruitment 2026: Indicative notice out for 35,600 vacancies, applications from January 5 - The Times of India",
+      "title": "RRB Group D Recruitment 2026: Indicative Notice Out for 35,600 Vacancies; Application from Jan 5",
       "shortName": "RRB Group D Recruitment 2026: ",
       "organization": "RRB Group D",
       "sector": "railways",
@@ -1996,8 +2086,62 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-28T07:37:50.741Z",
-      "contentHash": "9bb6bf249d87e6e3"
+      "updatedAt": "2026-12-29T07:50:13.696Z",
+      "contentHash": "8130bb7b3f3c93c6"
+    },
+    {
+      "id": "rrb-group-d-recruitment-2026-indicative-notice-released",
+      "title": "RRB Group D Recruitment 2026: Indicative notice released for 35,600 posts, apply from January 5",
+      "shortName": "RRB Group D Recruitment 2026: ",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-29T07:50:13.387Z",
+      "contentHash": "3691c90da77eb5ea"
+    },
+    {
+      "id": "rrb-group-d-short-notice-2026-27-out-apply-online-for-35",
+      "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
+      "shortName": "RRB Group D Short Notice 2026-",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-29T07:50:14.029Z",
+      "contentHash": "cf9cd8805e78ff7c"
+    },
+    {
+      "id": "rrb-group-d-short-notice-2026-27-out-for-35-600-posts-ap",
+      "title": "RRB Group D short notice 2026-27 out for 35,600 posts, apply from January 5 - Business Standard",
+      "shortName": "RRB Group D short notice 2026-",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-29T07:50:13.906Z",
+      "contentHash": "389e1632c51ae366"
     },
     {
       "id": "rrb-group-d-vacancy-2026-27-out-35-600-posts-approved-ch",
@@ -2303,8 +2447,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-27T06:46:11.059Z",
-      "contentHash": "23b104bcb1eecc62"
+      "updatedAt": "2026-12-29T07:50:14.032Z",
+      "contentHash": "5556358ffd0450d1"
     },
     {
       "id": "sebi-grade-a-recruitment-2026-short-notification-out-for",
@@ -2562,8 +2706,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-28T07:37:50.800Z",
-      "contentHash": "ec5411d50a168471"
+      "updatedAt": "2026-12-29T07:50:13.454Z",
+      "contentHash": "a5310d9f3f86bdf7"
     },
     {
       "id": "uksssc-draftsman-recruitment-2026-notification-out-for-1",

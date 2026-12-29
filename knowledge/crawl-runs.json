@@ -1,5 +1,87 @@
 [
   {
+    "runId": "run-1798530614047",
+    "ranAt": "2026-12-29T07:50:14.047Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 27,
+    "addedCount": 8,
+    "updatedCount": 3,
+    "skippedCount": 16,
+    "durationMs": 2274,
+    "changes": [
+      {
+        "action": "added",
+        "id": "rrb-group-d-recruitment-2026-indicative-notice-released",
+        "title": "RRB Group D Recruitment 2026: Indicative notice released for 35,600 posts, apply from January 5"
+      },
+      {
+        "action": "updated",
+        "id": "uiic-assistant-apply-online-2026-starts-now-check-offici",
+        "title": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link",
+        "changedFields": [
+          "timeline"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "jkssb-je-civil-recruitment-2026-last-date-to-apply-onlin",
+        "title": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here"
+      },
+      {
+        "action": "updated",
+        "id": "rrb-group-d-recruitment-2026-indicative-notice-out-for-3",
+        "title": "RRB Group D Recruitment 2026: Indicative Notice Out for 35,600 Vacancies; Application from Jan 5",
+        "changedFields": [
+          "title",
+          "eligibility",
+          "simpleBullets",
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "rrb-group-d-short-notice-2026-27-out-for-35-600-posts-ap",
+        "title": "RRB Group D short notice 2026-27 out for 35,600 posts, apply from January 5 - Business Standard"
+      },
+      {
+        "action": "added",
+        "id": "rrb-group-d-2026-27-notification-out-for-35-600-posts-ap",
+        "title": "RRB Group D 2026-27 notification out for 35,600 posts; apply from Jan 5 - FlipItMoney"
+      },
+      {
+        "action": "added",
+        "id": "jk-police-constable-recruitment-2026-notification-out-fo",
+        "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here"
+      },
+      {
+        "action": "added",
+        "id": "rrb-group-d-recruitment-2026-board-announces-35-600-post",
+        "title": "RRB Group D Recruitment 2026: Board announces 35,600 posts; applications to open soon"
+      },
+      {
+        "action": "added",
+        "id": "oicl-ao-apply-online-2026-27-starts-check-apply-link-fee",
+        "title": "OICL AO Apply Online 2026-27 Starts, Check Apply Link, Fee and Official Notification PDF"
+      },
+      {
+        "action": "added",
+        "id": "rrb-group-d-short-notice-2026-27-out-apply-online-for-35",
+        "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More"
+      },
+      {
+        "action": "updated",
+        "id": "sebi-grade-a-recruitment-2026-notification-out-for-184-a",
+        "title": "SEBI Grade A Recruitment 2026: Notification out for 184 assistant manager posts, when can you apply and how?",
+        "changedFields": [
+          "links"
+        ]
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (27 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1798443470890",
     "ranAt": "2026-12-28T07:37:50.890Z",
     "mode": "rss-deterministic",

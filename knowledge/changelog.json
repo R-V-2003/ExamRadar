@@ -1,5 +1,118 @@
 [
   {
+    "at": "2026-12-29T07:50:14.032Z",
+    "action": "updated",
+    "examId": "sebi-grade-a-recruitment-2026-notification-out-for-184-a",
+    "title": "SEBI Grade A Recruitment 2026: Notification out for 184 assistant manager posts, when can you apply and how?",
+    "changedFields": [
+      "links"
+    ],
+    "summary": "Updated links for SEBI Grade A Recruitment 2026:"
+  },
+  {
+    "at": "2026-12-29T07:50:14.029Z",
+    "action": "added",
+    "examId": "rrb-group-d-short-notice-2026-27-out-apply-online-for-35",
+    "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More"
+  },
+  {
+    "at": "2026-12-29T07:50:14.028Z",
+    "action": "added",
+    "examId": "oicl-ao-apply-online-2026-27-starts-check-apply-link-fee",
+    "title": "OICL AO Apply Online 2026-27 Starts, Check Apply Link, Fee and Official Notification PDF",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: OICL AO Apply Online 2026-27 Starts, Check Apply Link, Fee and Official Notification PDF"
+  },
+  {
+    "at": "2026-12-29T07:50:14.026Z",
+    "action": "added",
+    "examId": "rrb-group-d-recruitment-2026-board-announces-35-600-post",
+    "title": "RRB Group D Recruitment 2026: Board announces 35,600 posts; applications to open soon",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: RRB Group D Recruitment 2026: Board announces 35,600 posts; applications to open soon"
+  },
+  {
+    "at": "2026-12-29T07:50:13.986Z",
+    "action": "added",
+    "examId": "jk-police-constable-recruitment-2026-notification-out-fo",
+    "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here"
+  },
+  {
+    "at": "2026-12-29T07:50:13.956Z",
+    "action": "added",
+    "examId": "rrb-group-d-2026-27-notification-out-for-35-600-posts-ap",
+    "title": "RRB Group D 2026-27 notification out for 35,600 posts; apply from Jan 5 - FlipItMoney",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: RRB Group D 2026-27 notification out for 35,600 posts; apply from Jan 5 - FlipItMoney"
+  },
+  {
+    "at": "2026-12-29T07:50:13.906Z",
+    "action": "added",
+    "examId": "rrb-group-d-short-notice-2026-27-out-for-35-600-posts-ap",
+    "title": "RRB Group D short notice 2026-27 out for 35,600 posts, apply from January 5 - Business Standard",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: RRB Group D short notice 2026-27 out for 35,600 posts, apply from January 5 - Business Standard"
+  },
+  {
+    "at": "2026-12-29T07:50:13.696Z",
+    "action": "updated",
+    "examId": "rrb-group-d-recruitment-2026-indicative-notice-out-for-3",
+    "title": "RRB Group D Recruitment 2026: Indicative Notice Out for 35,600 Vacancies; Application from Jan 5",
+    "changedFields": [
+      "title",
+      "eligibility",
+      "simpleBullets",
+      "links"
+    ],
+    "summary": "Updated title, eligibility, simpleBullets, links for RRB Group D Recruitment 2026: "
+  },
+  {
+    "at": "2026-12-29T07:50:13.575Z",
+    "action": "added",
+    "examId": "jkssb-je-civil-recruitment-2026-last-date-to-apply-onlin",
+    "title": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here"
+  },
+  {
+    "at": "2026-12-29T07:50:13.454Z",
+    "action": "updated",
+    "examId": "uiic-assistant-apply-online-2026-starts-now-check-offici",
+    "title": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link",
+    "changedFields": [
+      "timeline"
+    ],
+    "summary": "Updated timeline for UIIC Assistant Apply Online 20"
+  },
+  {
+    "at": "2026-12-29T07:50:13.387Z",
+    "action": "added",
+    "examId": "rrb-group-d-recruitment-2026-indicative-notice-released",
+    "title": "RRB Group D Recruitment 2026: Indicative notice released for 35,600 posts, apply from January 5",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: RRB Group D Recruitment 2026: Indicative notice released for 35,600 posts, apply from January 5"
+  },
+  {
     "at": "2026-12-28T07:37:50.841Z",
     "action": "updated",
     "examId": "rrb-ntpc-graduate",
@@ -1921,25 +2034,5 @@
       "initial_seed"
     ],
     "summary": "Indexed core verified exam: RRB JE / IT"
-  },
-  {
-    "at": "2026-12-10T05:25:51.331Z",
-    "action": "added",
-    "examId": "ssc-chsl",
-    "title": "SSC Combined Higher Secondary Level (CHSL 10+2)",
-    "changedFields": [
-      "initial_seed"
-    ],
-    "summary": "Indexed core verified exam: SSC CHSL"
-  },
-  {
-    "at": "2026-12-10T05:25:51.331Z",
-    "action": "added",
-    "examId": "ssc-je",
-    "title": "SSC Junior Engineer (Civil / Mechanical / Electrical)",
-    "changedFields": [
-      "initial_seed"
-    ],
-    "summary": "Indexed core verified exam: SSC JE"
   }
 ]
