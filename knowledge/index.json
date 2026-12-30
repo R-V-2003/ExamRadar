@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T07:50:14.040Z",
-  "totalExams": 157,
+  "generatedAt": "2026-12-30T07:30:59.125Z",
+  "totalExams": 161,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -1694,6 +1694,42 @@
       "contentHash": "e246d7c52997f0eb"
     },
     {
+      "id": "pstcl-ldc-recruitment-2026-notification-out-for-100-post",
+      "title": "PSTCL LDC Recruitment 2026 Notification Out For 100 Posts, Apply Online",
+      "shortName": "PSTCL LDC Recruitment 2026 Not",
+      "organization": "PSTCL LDC",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-30T07:30:59.117Z",
+      "contentHash": "170465e09cbcbbe7"
+    },
+    {
+      "id": "pstcl-recruitment-2026-27-notification-out-for-637-assa",
+      "title": "PSTCL Recruitment 2026-27 Notification Out for 637 ASSA, JE, LDC & Other Posts - Career Power",
+      "shortName": "PSTCL Recruitment 2026-27 Noti",
+      "organization": "PSTCL",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-30T07:30:59.113Z",
+      "contentHash": "01d7495f505d13a2"
+    },
+    {
       "id": "punjab-and-sind-bank-so-recruitment-2026-registration-cl",
       "title": "Punjab and Sind Bank SO Recruitment 2026: Registration Closes Today, Apply Now - Bankersadda",
       "shortName": "Punjab and Sind Bank SO Recrui",
@@ -1928,6 +1964,24 @@
       "contentHash": "1a4589a84c5d9786"
     },
     {
+      "id": "rrb-group-d-2026-check-year-wise-vacancy-age-salary-comp",
+      "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison",
+      "shortName": "RRB Group D 2026: Check Year-W",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-30T07:30:59.119Z",
+      "contentHash": "d4c294f98b7e175d"
+    },
+    {
       "id": "rrb-group-d-new-vacancy-2026-27-out-35-600-posts-approve",
       "title": "RRB Group D New Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here",
       "shortName": "RRB Group D New Vacancy 2026-2",
@@ -1998,6 +2052,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-20T05:48:59.165Z",
       "contentHash": "4b8e62b283db34af"
+    },
+    {
+      "id": "rrb-group-d-recruitment-2026-35000-vacancies-for-level-1",
+      "title": "RRB Group D Recruitment 2026: 35000+ Vacancies for Level 1 Released; Check Application Date - Telegraph India",
+      "shortName": "RRB Group D Recruitment 2026: ",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-30T07:30:59.114Z",
+      "contentHash": "aec9bcc072ab3c55"
     },
     {
       "id": "rrb-group-d-recruitment-2026-announces-35000-vacancies-f",
@@ -2232,8 +2304,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 35400,
-      "updatedAt": "2026-12-28T07:37:50.841Z",
-      "contentHash": "5704d7312e849d43"
+      "updatedAt": "2026-12-30T07:30:59.111Z",
+      "contentHash": "48a3d5cba3ba58af"
     },
     {
       "id": "rrb-technician-grade-1-result-2026-out-download-zone-wis",

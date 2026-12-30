@@ -1,5 +1,48 @@
 [
   {
+    "runId": "run-1798615859158",
+    "ranAt": "2026-12-30T07:30:59.158Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 15,
+    "itemsEvaluated": 12,
+    "addedCount": 4,
+    "updatedCount": 1,
+    "skippedCount": 7,
+    "durationMs": 1384,
+    "changes": [
+      {
+        "action": "updated",
+        "id": "rrb-ntpc-graduate",
+        "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+        "changedFields": [
+          "timeline"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "pstcl-recruitment-2026-27-notification-out-for-637-assa",
+        "title": "PSTCL Recruitment 2026-27 Notification Out for 637 ASSA, JE, LDC & Other Posts - Career Power"
+      },
+      {
+        "action": "added",
+        "id": "rrb-group-d-recruitment-2026-35000-vacancies-for-level-1",
+        "title": "RRB Group D Recruitment 2026: 35000+ Vacancies for Level 1 Released; Check Application Date - Telegraph India"
+      },
+      {
+        "action": "added",
+        "id": "pstcl-ldc-recruitment-2026-notification-out-for-100-post",
+        "title": "PSTCL LDC Recruitment 2026 Notification Out For 100 Posts, Apply Online"
+      },
+      {
+        "action": "added",
+        "id": "rrb-group-d-2026-check-year-wise-vacancy-age-salary-comp",
+        "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison"
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (12 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1798530614047",
     "ranAt": "2026-12-29T07:50:14.047Z",
     "mode": "rss-deterministic",

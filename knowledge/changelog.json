@@ -1,5 +1,55 @@
 [
   {
+    "at": "2026-12-30T07:30:59.119Z",
+    "action": "added",
+    "examId": "rrb-group-d-2026-check-year-wise-vacancy-age-salary-comp",
+    "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison"
+  },
+  {
+    "at": "2026-12-30T07:30:59.117Z",
+    "action": "added",
+    "examId": "pstcl-ldc-recruitment-2026-notification-out-for-100-post",
+    "title": "PSTCL LDC Recruitment 2026 Notification Out For 100 Posts, Apply Online",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: PSTCL LDC Recruitment 2026 Notification Out For 100 Posts, Apply Online"
+  },
+  {
+    "at": "2026-12-30T07:30:59.114Z",
+    "action": "added",
+    "examId": "rrb-group-d-recruitment-2026-35000-vacancies-for-level-1",
+    "title": "RRB Group D Recruitment 2026: 35000+ Vacancies for Level 1 Released; Check Application Date - Telegraph India",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: RRB Group D Recruitment 2026: 35000+ Vacancies for Level 1 Released; Check Application Date - Telegraph India"
+  },
+  {
+    "at": "2026-12-30T07:30:59.113Z",
+    "action": "added",
+    "examId": "pstcl-recruitment-2026-27-notification-out-for-637-assa",
+    "title": "PSTCL Recruitment 2026-27 Notification Out for 637 ASSA, JE, LDC & Other Posts - Career Power",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: PSTCL Recruitment 2026-27 Notification Out for 637 ASSA, JE, LDC & Other Posts - Career Power"
+  },
+  {
+    "at": "2026-12-30T07:30:59.111Z",
+    "action": "updated",
+    "examId": "rrb-ntpc-graduate",
+    "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+    "changedFields": [
+      "timeline"
+    ],
+    "summary": "Updated timeline for RRB NTPC Grad"
+  },
+  {
     "at": "2026-12-29T07:50:14.032Z",
     "action": "updated",
     "examId": "sebi-grade-a-recruitment-2026-notification-out-for-184-a",
@@ -1984,55 +2034,5 @@
       "initial_seed"
     ],
     "summary": "Indexed core verified exam: IBPS PO"
-  },
-  {
-    "at": "2026-12-10T05:25:51.331Z",
-    "action": "added",
-    "examId": "rbi-grade-b-general",
-    "title": "RBI Grade B Officer (General)",
-    "changedFields": [
-      "initial_seed"
-    ],
-    "summary": "Indexed core verified exam: RBI Grade B"
-  },
-  {
-    "at": "2026-12-10T05:25:51.331Z",
-    "action": "added",
-    "examId": "nielit-scientist-c-stqc",
-    "title": "NIELIT / STQC Scientific & Technical Officer (Scientist-B/C)",
-    "changedFields": [
-      "initial_seed"
-    ],
-    "summary": "Indexed core verified exam: NIELIT / STQC Tech"
-  },
-  {
-    "at": "2026-12-10T05:25:51.331Z",
-    "action": "added",
-    "examId": "upsc-cds-ota",
-    "title": "UPSC CDS / AFCAT Defence Commissioned Officer (Tech & Non-Tech)",
-    "changedFields": [
-      "initial_seed"
-    ],
-    "summary": "Indexed core verified exam: UPSC CDS / AFCAT"
-  },
-  {
-    "at": "2026-12-10T05:25:51.331Z",
-    "action": "added",
-    "examId": "rrb-ntpc-graduate",
-    "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
-    "changedFields": [
-      "initial_seed"
-    ],
-    "summary": "Indexed core verified exam: RRB NTPC Grad"
-  },
-  {
-    "at": "2026-12-10T05:25:51.331Z",
-    "action": "added",
-    "examId": "rrb-je-it-technical",
-    "title": "RRB Junior Engineer (JE) & Depot Material / Chemical / IT",
-    "changedFields": [
-      "initial_seed"
-    ],
-    "summary": "Indexed core verified exam: RRB JE / IT"
   }
 ]
