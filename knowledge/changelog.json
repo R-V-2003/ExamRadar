@@ -1,5 +1,86 @@
 [
   {
+    "at": "2026-12-31T07:35:45.715Z",
+    "action": "updated",
+    "examId": "rpsc-programmer",
+    "title": "RPSC Programmer (Department of IT & Communication)",
+    "changedFields": [
+      "timeline",
+      "links"
+    ],
+    "summary": "Updated timeline, links for RPSC Programmer"
+  },
+  {
+    "at": "2026-12-31T07:35:45.713Z",
+    "action": "updated",
+    "examId": "riico-exam-date-2026-out-for-98-vacancies-check-official",
+    "title": "RIICO Exam Date 2026 Out for 98 Vacancies, Check Official Exam Schedule - Career Power",
+    "changedFields": [
+      "timeline"
+    ],
+    "summary": "Updated timeline for RIICO Exam Date 2026 Out for 9"
+  },
+  {
+    "at": "2026-12-31T07:35:45.710Z",
+    "action": "added",
+    "examId": "wbp-constable-recruitment-2027-notification-out-eligibil",
+    "title": "WBP Constable Recruitment 2027 Notification Out, Eligibility, Online Form, Exam Date",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: WBP Constable Recruitment 2027 Notification Out, Eligibility, Online Form, Exam Date"
+  },
+  {
+    "at": "2026-12-31T07:35:45.709Z",
+    "action": "added",
+    "examId": "ukpsc-je-ae-recruitment-2026-notification-out-for-487-va",
+    "title": "UKPSC JE AE Recruitment 2026 Notification Out for 487 Vacancies - Career Power",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: UKPSC JE AE Recruitment 2026 Notification Out for 487 Vacancies - Career Power"
+  },
+  {
+    "at": "2026-12-31T07:35:45.708Z",
+    "action": "updated",
+    "examId": "pstcl-recruitment-2026-27-notification-out-for-637-assa",
+    "title": "PSTCL Recruitment 2026-27 Notification Out for 637 ASSA, JE, LDC & Other Posts - Career Power",
+    "changedFields": [
+      "timeline"
+    ],
+    "summary": "Updated timeline for PSTCL Recruitment 2026-27 Noti"
+  },
+  {
+    "at": "2026-12-31T07:35:45.706Z",
+    "action": "added",
+    "examId": "rrb-group-d-recruitment-2027-35-600-expected-vacancies-j",
+    "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News - jeevanutsahnews.in",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News - jeevanutsahnews.in"
+  },
+  {
+    "at": "2026-12-31T07:35:45.704Z",
+    "action": "added",
+    "examId": "dsssb-nursing-officer-recruitment-2027-notification-out",
+    "title": "DSSSB Nursing Officer Recruitment 2027 Notification Out For 1355 Posts, Apply Online",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: DSSSB Nursing Officer Recruitment 2027 Notification Out For 1355 Posts, Apply Online"
+  },
+  {
+    "at": "2026-12-31T07:35:45.703Z",
+    "action": "added",
+    "examId": "dsssb-nursing-officer-recruitment-2026-27-notification-o",
+    "title": "DSSSB Nursing Officer Recruitment 2026-27 Notification OUT for 1,355 Posts, Downlaod PDF",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: DSSSB Nursing Officer Recruitment 2026-27 Notification OUT for 1,355 Posts, Downlaod PDF"
+  },
+  {
     "at": "2026-12-30T07:30:59.119Z",
     "action": "added",
     "examId": "rrb-group-d-2026-check-year-wise-vacancy-age-salary-comp",
@@ -1954,85 +2035,5 @@
       "initial_seed"
     ],
     "summary": "Indexed core verified exam: GATE CS PSU"
-  },
-  {
-    "at": "2026-12-10T05:25:51.331Z",
-    "action": "added",
-    "examId": "drdo-rac-scientist-b",
-    "title": "DRDO RAC Scientist-B (CSE / ECE / Mechanical / Electrical)",
-    "changedFields": [
-      "initial_seed"
-    ],
-    "summary": "Indexed core verified exam: DRDO Scientist-B"
-  },
-  {
-    "at": "2026-12-10T05:25:51.331Z",
-    "action": "added",
-    "examId": "barc-oces-dgfs",
-    "title": "BARC OCES / DGFS Scientific Officer (Engineering & Science)",
-    "changedFields": [
-      "initial_seed"
-    ],
-    "summary": "Indexed core verified exam: BARC Scientific Officer"
-  },
-  {
-    "at": "2026-12-10T05:25:51.331Z",
-    "action": "added",
-    "examId": "aai-atc-junior-executive",
-    "title": "AAI Junior Executive (Air Traffic Control)",
-    "changedFields": [
-      "initial_seed"
-    ],
-    "summary": "Indexed core verified exam: AAI ATC"
-  },
-  {
-    "at": "2026-12-10T05:25:51.331Z",
-    "action": "added",
-    "examId": "rpsc-programmer",
-    "title": "RPSC Programmer (Department of IT & Communication)",
-    "changedFields": [
-      "initial_seed"
-    ],
-    "summary": "Indexed core verified exam: RPSC Programmer"
-  },
-  {
-    "at": "2026-12-10T05:25:51.331Z",
-    "action": "added",
-    "examId": "rssb-computer-instructor",
-    "title": "RSSB Basic & Senior Computer Instructor (Anudeshak)",
-    "changedFields": [
-      "initial_seed"
-    ],
-    "summary": "Indexed core verified exam: Computer Instructor"
-  },
-  {
-    "at": "2026-12-10T05:25:51.331Z",
-    "action": "added",
-    "examId": "ssc-cgl",
-    "title": "SSC Combined Graduate Level (CGL — Group B & C Ministries)",
-    "changedFields": [
-      "initial_seed"
-    ],
-    "summary": "Indexed core verified exam: SSC CGL"
-  },
-  {
-    "at": "2026-12-10T05:25:51.331Z",
-    "action": "added",
-    "examId": "upsc-cse",
-    "title": "UPSC Civil Services Examination (IAS / IPS / IFS)",
-    "changedFields": [
-      "initial_seed"
-    ],
-    "summary": "Indexed core verified exam: UPSC CSE"
-  },
-  {
-    "at": "2026-12-10T05:25:51.331Z",
-    "action": "added",
-    "examId": "ibps-po",
-    "title": "IBPS PO (Probationary Officer / Management Trainee)",
-    "changedFields": [
-      "initial_seed"
-    ],
-    "summary": "Indexed core verified exam: IBPS PO"
   }
 ]

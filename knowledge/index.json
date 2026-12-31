@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T07:30:59.125Z",
-  "totalExams": 161,
+  "generatedAt": "2026-12-31T07:35:45.721Z",
+  "totalExams": 166,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -501,6 +501,42 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-11T15:58:35.551Z",
       "contentHash": "d8d14f35659f5b69"
+    },
+    {
+      "id": "dsssb-nursing-officer-recruitment-2026-27-notification-o",
+      "title": "DSSSB Nursing Officer Recruitment 2026-27 Notification OUT for 1,355 Posts, Downlaod PDF",
+      "shortName": "DSSSB Nursing Officer Recruitm",
+      "organization": "DSSSB Nursing Officer",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-31T07:35:45.703Z",
+      "contentHash": "84b472a98e228324"
+    },
+    {
+      "id": "dsssb-nursing-officer-recruitment-2027-notification-out",
+      "title": "DSSSB Nursing Officer Recruitment 2027 Notification Out For 1355 Posts, Apply Online",
+      "shortName": "DSSSB Nursing Officer Recruitm",
+      "organization": "DSSSB Nursing Officer",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-31T07:35:45.704Z",
+      "contentHash": "d077af165697b09f"
     },
     {
       "id": "dsssb-recruitment-2026-1979-vacancies-apply-from-june-16",
@@ -1726,8 +1762,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-30T07:30:59.113Z",
-      "contentHash": "01d7495f505d13a2"
+      "updatedAt": "2026-12-31T07:35:45.708Z",
+      "contentHash": "c751e0e64b25c4c0"
     },
     {
       "id": "punjab-and-sind-bank-so-recruitment-2026-registration-cl",
@@ -1882,8 +1918,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-17T06:49:00.309Z",
-      "contentHash": "3e6d41306ffe31ca"
+      "updatedAt": "2026-12-31T07:35:45.713Z",
+      "contentHash": "8535ce40594ec23f"
     },
     {
       "id": "riico-exam-date-2026-out-for-98-various-posts-check-exam",
@@ -1924,8 +1960,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 44300,
-      "updatedAt": "2026-12-24T06:56:33.225Z",
-      "contentHash": "9f96d7b1075968ee"
+      "updatedAt": "2026-12-31T07:35:45.715Z",
+      "contentHash": "12e19024ef47972b"
     },
     {
       "id": "rrb-group-d-2026-27-notification-out-for-35-600-posts-ap",
@@ -2178,6 +2214,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-29T07:50:13.387Z",
       "contentHash": "3691c90da77eb5ea"
+    },
+    {
+      "id": "rrb-group-d-recruitment-2027-35-600-expected-vacancies-j",
+      "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News - jeevanutsahnews.in",
+      "shortName": "RRB Group D Recruitment 2027: ",
+      "organization": "RRB Group D",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-31T07:35:45.706Z",
+      "contentHash": "466d60e7c937ab4b"
     },
     {
       "id": "rrb-group-d-short-notice-2026-27-out-apply-online-for-35",
@@ -2782,6 +2836,24 @@
       "contentHash": "a5310d9f3f86bdf7"
     },
     {
+      "id": "ukpsc-je-ae-recruitment-2026-notification-out-for-487-va",
+      "title": "UKPSC JE AE Recruitment 2026 Notification Out for 487 Vacancies - Career Power",
+      "shortName": "UKPSC JE AE Recruitment 2026 N",
+      "organization": "UKPSC JE AE",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-31T07:35:45.709Z",
+      "contentHash": "58913815e730a2c0"
+    },
+    {
       "id": "uksssc-draftsman-recruitment-2026-notification-out-for-1",
       "title": "UKSSSC Draftsman Recruitment 2026 Notification OUT for 186 Posts; Check Group C Eligibility & Vacancy Details Here",
       "shortName": "UKSSSC Draftsman Recruitment 2",
@@ -3089,6 +3161,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-19T05:51:38.704Z",
       "contentHash": "d5c6f4d6a4d0b636"
+    },
+    {
+      "id": "wbp-constable-recruitment-2027-notification-out-eligibil",
+      "title": "WBP Constable Recruitment 2027 Notification Out, Eligibility, Online Form, Exam Date",
+      "shortName": "WBP Constable Recruitment 2027",
+      "organization": "WBP Constable",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2026-12-31T07:35:45.710Z",
+      "contentHash": "a9b48f955e96e2bc"
     }
   ]
 }

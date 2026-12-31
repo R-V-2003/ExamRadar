@@ -1,5 +1,70 @@
 [
   {
+    "runId": "run-1798702545729",
+    "ranAt": "2026-12-31T07:35:45.729Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 26,
+    "addedCount": 5,
+    "updatedCount": 3,
+    "skippedCount": 18,
+    "durationMs": 1615,
+    "changes": [
+      {
+        "action": "added",
+        "id": "dsssb-nursing-officer-recruitment-2026-27-notification-o",
+        "title": "DSSSB Nursing Officer Recruitment 2026-27 Notification OUT for 1,355 Posts, Downlaod PDF"
+      },
+      {
+        "action": "added",
+        "id": "dsssb-nursing-officer-recruitment-2027-notification-out",
+        "title": "DSSSB Nursing Officer Recruitment 2027 Notification Out For 1355 Posts, Apply Online"
+      },
+      {
+        "action": "added",
+        "id": "rrb-group-d-recruitment-2027-35-600-expected-vacancies-j",
+        "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News - jeevanutsahnews.in"
+      },
+      {
+        "action": "updated",
+        "id": "pstcl-recruitment-2026-27-notification-out-for-637-assa",
+        "title": "PSTCL Recruitment 2026-27 Notification Out for 637 ASSA, JE, LDC & Other Posts - Career Power",
+        "changedFields": [
+          "timeline"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "ukpsc-je-ae-recruitment-2026-notification-out-for-487-va",
+        "title": "UKPSC JE AE Recruitment 2026 Notification Out for 487 Vacancies - Career Power"
+      },
+      {
+        "action": "added",
+        "id": "wbp-constable-recruitment-2027-notification-out-eligibil",
+        "title": "WBP Constable Recruitment 2027 Notification Out, Eligibility, Online Form, Exam Date"
+      },
+      {
+        "action": "updated",
+        "id": "riico-exam-date-2026-out-for-98-vacancies-check-official",
+        "title": "RIICO Exam Date 2026 Out for 98 Vacancies, Check Official Exam Schedule - Career Power",
+        "changedFields": [
+          "timeline"
+        ]
+      },
+      {
+        "action": "updated",
+        "id": "rpsc-programmer",
+        "title": "RPSC Programmer (Department of IT & Communication)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (26 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1798615859158",
     "ranAt": "2026-12-30T07:30:59.158Z",
     "mode": "rss-deterministic",
