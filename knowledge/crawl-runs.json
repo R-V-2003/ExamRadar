@@ -1,5 +1,57 @@
 [
   {
+    "runId": "run-1798789675005",
+    "ranAt": "2027-01-01T07:47:55.005Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 24,
+    "addedCount": 4,
+    "updatedCount": 2,
+    "skippedCount": 18,
+    "durationMs": 1391,
+    "changes": [
+      {
+        "action": "added",
+        "id": "appsc-hostel-welfare-officer-exam-date-2026-out-check-of",
+        "title": "APPSC Hostel Welfare Officer Exam Date 2026 Out, Check Official Schedule for 97 Grade 2 Post - Career Power"
+      },
+      {
+        "action": "updated",
+        "id": "rrb-ntpc-graduate",
+        "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "rrb-exam-calendar-2027-28-released-check-quarter-wise-re",
+        "title": "RRB Exam Calendar 2027-28 released: Check quarter-wise recruitment schedule for 11 categories - The Times of India"
+      },
+      {
+        "action": "added",
+        "id": "appsc-aee-exam-date-2026-out-check-official-schedule-for",
+        "title": "APPSC AEE Exam Date 2026 Out, Check Official Schedule for 503 Assistant Executive Engineer Posts - Career Power"
+      },
+      {
+        "action": "added",
+        "id": "hssc-cet-group-c-recruitment-2027-notification-out-for-1",
+        "title": "HSSC CET Group C Recruitment 2027 Notification Out For 10983 Various Posts, Download Vacancy Wise PDF"
+      },
+      {
+        "action": "updated",
+        "id": "riico-exam-date-2026-out-for-98-vacancies-check-official",
+        "title": "RIICO Exam Date 2026 Out for 98 Vacancies, Check Official Exam Schedule - Career Power",
+        "changedFields": [
+          "timeline"
+        ]
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (24 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1798702545729",
     "ranAt": "2026-12-31T07:35:45.729Z",
     "mode": "rss-deterministic",

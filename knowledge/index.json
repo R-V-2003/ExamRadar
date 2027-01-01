@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T07:35:45.721Z",
-  "totalExams": 166,
+  "generatedAt": "2027-01-01T07:47:54.982Z",
+  "totalExams": 170,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -99,6 +99,44 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-17T06:49:00.305Z",
       "contentHash": "0e1e8b09ec5fb9ee"
+    },
+    {
+      "id": "appsc-aee-exam-date-2026-out-check-official-schedule-for",
+      "title": "APPSC AEE Exam Date 2026 Out, Check Official Schedule for 503 Assistant Executive Engineer Posts - Career Power",
+      "shortName": "APPSC AEE Exam Date 2026 Out, ",
+      "organization": "APPSC AEE Exam",
+      "sector": "tech-psu",
+      "degrees": [
+        "btech",
+        "be",
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2027-01-01T07:47:54.972Z",
+      "contentHash": "df8ed8305c02a830"
+    },
+    {
+      "id": "appsc-hostel-welfare-officer-exam-date-2026-out-check-of",
+      "title": "APPSC Hostel Welfare Officer Exam Date 2026 Out, Check Official Schedule for 97 Grade 2 Post - Career Power",
+      "shortName": "APPSC Hostel Welfare Officer E",
+      "organization": "APPSC Hostel Welfare",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2027-01-01T07:47:54.967Z",
+      "contentHash": "2cb43526937ce1eb"
     },
     {
       "id": "apsc-assistant-accounts-officer-recruitment-2026-notific",
@@ -817,6 +855,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-10T05:25:51.763Z",
       "contentHash": "92e3be0e234328b9"
+    },
+    {
+      "id": "hssc-cet-group-c-recruitment-2027-notification-out-for-1",
+      "title": "HSSC CET Group C Recruitment 2027 Notification Out For 10983 Various Posts, Download Vacancy Wise PDF",
+      "shortName": "HSSC CET Group C Recruitment 2",
+      "organization": "HSSC CET Group C",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2027-01-01T07:47:54.974Z",
+      "contentHash": "32a90c573d762b29"
     },
     {
       "id": "ibps-clerk-mains-exam-analysis-2026-starts-1st-shift-27t",
@@ -1918,8 +1974,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-31T07:35:45.713Z",
-      "contentHash": "8535ce40594ec23f"
+      "updatedAt": "2027-01-01T07:47:54.976Z",
+      "contentHash": "3e6d41306ffe31ca"
     },
     {
       "id": "riico-exam-date-2026-out-for-98-various-posts-check-exam",
@@ -1962,6 +2018,24 @@
       "basicPayInr": 44300,
       "updatedAt": "2026-12-31T07:35:45.715Z",
       "contentHash": "12e19024ef47972b"
+    },
+    {
+      "id": "rrb-exam-calendar-2027-28-released-check-quarter-wise-re",
+      "title": "RRB Exam Calendar 2027-28 released: Check quarter-wise recruitment schedule for 11 categories - The Times of India",
+      "shortName": "RRB Exam Calendar 2027-28 rele",
+      "organization": "RRB Exam Calendar",
+      "sector": "railways",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2027-01-01T07:47:54.970Z",
+      "contentHash": "dee92b4f497e69de"
     },
     {
       "id": "rrb-group-d-2026-27-notification-out-for-35-600-posts-ap",
@@ -2358,8 +2432,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 35400,
-      "updatedAt": "2026-12-30T07:30:59.111Z",
-      "contentHash": "48a3d5cba3ba58af"
+      "updatedAt": "2027-01-01T07:47:54.969Z",
+      "contentHash": "ed73e5e44f7c77ef"
     },
     {
       "id": "rrb-technician-grade-1-result-2026-out-download-zone-wis",
