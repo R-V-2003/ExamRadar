@@ -1,5 +1,60 @@
 [
   {
+    "runId": "run-1798874685236",
+    "ranAt": "2027-01-02T07:24:45.236Z",
+    "mode": "rss-deterministic",
+    "feedsScanned": 4,
+    "rawItemsFetched": 30,
+    "itemsEvaluated": 24,
+    "addedCount": 2,
+    "updatedCount": 3,
+    "skippedCount": 19,
+    "durationMs": 2175,
+    "changes": [
+      {
+        "action": "updated",
+        "id": "rrb-ntpc-graduate",
+        "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "hssc-recruitment-2027-notification-out-for-11357-posts-c",
+        "title": "HSSC Recruitment 2027 Notification Out for 11357 Posts, Check HSSC New Vacancy and Apply Online - Career Power"
+      },
+      {
+        "action": "updated",
+        "id": "sebi-grade-a-recruitment-2026-notification-out-for-184-a",
+        "title": "SEBI Grade A Recruitment 2026: Notification Out for 184 Assistant Manager Posts, Check Apply Online And All Details Here",
+        "changedFields": [
+          "title",
+          "eligibility",
+          "timeline",
+          "simpleBullets",
+          "links"
+        ]
+      },
+      {
+        "action": "added",
+        "id": "upsssc-assistant-deputy-controller-recruitment-2027-noti",
+        "title": "UPSSSC Assistant Deputy Controller Recruitment 2027 Notification Out For 105 Posts, Apply Online"
+      },
+      {
+        "action": "updated",
+        "id": "gate-psu-cs",
+        "title": "GATE CS/IT PSU Recruitment Track (IOCL, ONGC, NTPC, PGCIL, GAIL)",
+        "changedFields": [
+          "timeline",
+          "links"
+        ]
+      }
+    ],
+    "notes": "Synced via RSS + deterministic extractor (24 checked; add GEMINI_API_KEY for AI PDF/notice extraction)"
+  },
+  {
     "runId": "run-1798789675005",
     "ranAt": "2027-01-01T07:47:55.005Z",
     "mode": "rss-deterministic",

@@ -1,5 +1,61 @@
 [
   {
+    "at": "2027-01-02T07:24:45.137Z",
+    "action": "updated",
+    "examId": "gate-psu-cs",
+    "title": "GATE CS/IT PSU Recruitment Track (IOCL, ONGC, NTPC, PGCIL, GAIL)",
+    "changedFields": [
+      "timeline",
+      "links"
+    ],
+    "summary": "Updated timeline, links for GATE CS PSU"
+  },
+  {
+    "at": "2027-01-02T07:24:45.016Z",
+    "action": "added",
+    "examId": "upsssc-assistant-deputy-controller-recruitment-2027-noti",
+    "title": "UPSSSC Assistant Deputy Controller Recruitment 2027 Notification Out For 105 Posts, Apply Online",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: UPSSSC Assistant Deputy Controller Recruitment 2027 Notification Out For 105 Posts, Apply Online"
+  },
+  {
+    "at": "2027-01-02T07:24:44.896Z",
+    "action": "updated",
+    "examId": "sebi-grade-a-recruitment-2026-notification-out-for-184-a",
+    "title": "SEBI Grade A Recruitment 2026: Notification Out for 184 Assistant Manager Posts, Check Apply Online And All Details Here",
+    "changedFields": [
+      "title",
+      "eligibility",
+      "timeline",
+      "simpleBullets",
+      "links"
+    ],
+    "summary": "Updated title, eligibility, timeline, simpleBullets, links for SEBI Grade A Recruitment 2026:"
+  },
+  {
+    "at": "2027-01-02T07:24:44.776Z",
+    "action": "added",
+    "examId": "hssc-recruitment-2027-notification-out-for-11357-posts-c",
+    "title": "HSSC Recruitment 2027 Notification Out for 11357 Posts, Check HSSC New Vacancy and Apply Online - Career Power",
+    "changedFields": [
+      "new_notification"
+    ],
+    "summary": "Discovered & indexed new exam: HSSC Recruitment 2027 Notification Out for 11357 Posts, Check HSSC New Vacancy and Apply Online - Career Power"
+  },
+  {
+    "at": "2027-01-02T07:24:44.737Z",
+    "action": "updated",
+    "examId": "rrb-ntpc-graduate",
+    "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
+    "changedFields": [
+      "timeline",
+      "links"
+    ],
+    "summary": "Updated timeline, links for RRB NTPC Grad"
+  },
+  {
     "at": "2027-01-01T07:47:54.976Z",
     "action": "updated",
     "examId": "riico-exam-date-2026-out-for-98-vacancies-check-official",
@@ -1984,57 +2040,5 @@
       "new_notification"
     ],
     "summary": "Discovered & indexed new exam: CGSSB Forest Guard Recruitment 2026 Notification Out For 260 Posts, Apply Online from 8 Dec"
-  },
-  {
-    "at": "2026-12-10T05:25:51.754Z",
-    "action": "added",
-    "examId": "mp-iti-to-recruitment-2027-release-soon-for-884-iti-trai",
-    "title": "MP ITI TO Recruitment 2027 Release Soon for 884 ITI Training Officer Vacancies",
-    "changedFields": [
-      "new_notification"
-    ],
-    "summary": "Discovered & indexed new exam: MP ITI TO Recruitment 2027 Release Soon for 884 ITI Training Officer Vacancies"
-  },
-  {
-    "at": "2026-12-10T05:25:51.751Z",
-    "action": "added",
-    "examId": "uksssc-draftsman-recruitment-2026-notification-out-for-1",
-    "title": "UKSSSC Draftsman Recruitment 2026 Notification OUT for 186 Posts; Check Group C Eligibility & Vacancy Details Here",
-    "changedFields": [
-      "new_notification"
-    ],
-    "summary": "Discovered & indexed new exam: UKSSSC Draftsman Recruitment 2026 Notification OUT for 186 Posts; Check Group C Eligibility & Vacancy Details Here"
-  },
-  {
-    "at": "2026-12-10T05:25:51.748Z",
-    "action": "added",
-    "examId": "isro-sdsc-shar-apprentice-recruitment-2026-400-vacancies",
-    "title": "ISRO SDSC SHAR Apprentice Recruitment 2026: 400 Vacancies, Apply Till November 26",
-    "changedFields": [
-      "new_notification"
-    ],
-    "summary": "Discovered & indexed new exam: ISRO SDSC SHAR Apprentice Recruitment 2026: 400 Vacancies, Apply Till November 26"
-  },
-  {
-    "at": "2026-12-10T05:25:51.746Z",
-    "action": "updated",
-    "examId": "rrb-ntpc-graduate",
-    "title": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Traffic Asst)",
-    "changedFields": [
-      "timeline",
-      "links"
-    ],
-    "summary": "Updated timeline, links for RRB NTPC Grad"
-  },
-  {
-    "at": "2026-12-10T05:25:51.743Z",
-    "action": "updated",
-    "examId": "barc-oces-dgfs",
-    "title": "BARC OCES / DGFS Scientific Officer (Engineering & Science)",
-    "changedFields": [
-      "timeline",
-      "links"
-    ],
-    "summary": "Updated timeline, links for BARC Scientific Officer"
   }
 ]

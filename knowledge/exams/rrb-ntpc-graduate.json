@@ -35,7 +35,7 @@
     "note": "Any Bachelor degree; standard RRB NTPC Graduate age cap is 18–33 (36 with COVID/cycle relaxations in recent notices)."
   },
   "timeline": {
-    "notificationDate": "2027-01-01",
+    "notificationDate": "2027-01-02",
     "applyStart": "Seasonal Notice",
     "applyEnd": null,
     "examDate": "CBT-1 & CBT-2",
@@ -74,17 +74,25 @@
   },
   "links": {
     "officialSite": "https://www.rrbapply.gov.in/",
-    "notificationUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc2Npa2ZHWmpFT2JoQWdydjJXVGtrc2NvejhUT2hRaG54MDUtbTBTTDlkU1FOTGxCMWZfLXBfbF9SQzNOQ25nR0FwM2xTOXpYSl9FWHAzUGJqV1pVd1lQUndYX3ZOQ3JOMmZNaUtxZGhhVF84VjdHeVBoczlkX0ZjMDZQQVBGZzBOREg1S1JjZmRueDY5ckJpQ2JwS09rTEVTSHJRMG9CZzd0Z0lJRTBSbXQ5ZDFnVVNwOF9PcFE1eW9tS01sU1BFdUNBMlpLQdIB1AFBVV95cUxQcTUzYXpKN2xZQjk1SDRaYWxwR2xFdVQxaHIzbGhMckJxbEl1Y2pPaGJ6SVREY2pTVHF4SXptaldubHFVTVVMMDJSNUZlaVc1blNGN2Z5X2NmQmd6ckxtbFY2Y21ZWjhkeWVlWXM3eWxYM29jeU5xWXV5UHprMXNRZm1fMmdxbExrU2ozbXFXbnpCRmpKdDdNRWlXS1B3QTEyaVY5YlZUSkl1OFNhSjBvNlpnMlFTNVprOGFFNzBOYjZRcXo4NUw4YmFpd2lXem9BWWdUNQ?oc=5",
+    "notificationUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aR2ZWUkdpU1dmYm1PT1RRNXBKZDI5UzF4QTRvWlVVR25CWFIzSnd0akxYb1hrc2ZVVmpGT1JpUlY4aktCUTFOT091NzN1ZWtDWlRjS25ORG9jNUpodTM5c1ZOQ2h2bDd4WmR0RGVQUFlVVUFF?oc=5",
     "applyUrl": "https://www.rrbapply.gov.in/"
   },
   "source": {
     "type": "verified-seed",
     "feed": "Core Govt Exam Catalog"
   },
-  "contentHash": "ed73e5e44f7c77ef",
+  "contentHash": "f71f204c0bba62fa",
   "discoveredAt": "2026-12-10T05:25:51.331Z",
-  "updatedAt": "2027-01-01T07:47:54.969Z",
+  "updatedAt": "2027-01-02T07:24:44.737Z",
   "updateHistory": [
+    {
+      "at": "2027-01-02T07:24:44.737Z",
+      "changedFields": [
+        "timeline",
+        "links"
+      ],
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aR2ZWUkdpU1dmYm1PT1RRNXBKZDI5UzF4QTRvWlVVR25CWFIzSnd0akxYb1hrc2ZVVmpGT1JpUlY4aktCUTFOT091NzN1ZWtDWlRjS25ORG9jNUpodTM5c1ZOQ2h2bDd4WmR0RGVQUFlVVUFF?oc=5"
+    },
     {
       "at": "2027-01-01T07:47:54.969Z",
       "changedFields": [

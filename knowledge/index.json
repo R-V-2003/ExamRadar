@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T07:47:54.982Z",
-  "totalExams": 170,
+  "generatedAt": "2027-01-02T07:24:45.210Z",
+  "totalExams": 172,
   "exams": [
     {
       "id": "aai-atc-junior-executive",
@@ -633,8 +633,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 60000,
-      "updatedAt": "2026-12-25T07:16:15.566Z",
-      "contentHash": "35b433016af7a707"
+      "updatedAt": "2027-01-02T07:24:45.137Z",
+      "contentHash": "043658a12b125410"
     },
     {
       "id": "goa-ssc-group-c-recruitment-2026-676-vacancies-apply-onl",
@@ -873,6 +873,24 @@
       "basicPayInr": 0,
       "updatedAt": "2027-01-01T07:47:54.974Z",
       "contentHash": "32a90c573d762b29"
+    },
+    {
+      "id": "hssc-recruitment-2027-notification-out-for-11357-posts-c",
+      "title": "HSSC Recruitment 2027 Notification Out for 11357 Posts, Check HSSC New Vacancy and Apply Online - Career Power",
+      "shortName": "HSSC Recruitment 2027 Notifica",
+      "organization": "HSSC",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2027-01-02T07:24:44.776Z",
+      "contentHash": "d29c91458d63f399"
     },
     {
       "id": "ibps-clerk-mains-exam-analysis-2026-starts-1st-shift-27t",
@@ -2432,8 +2450,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 35400,
-      "updatedAt": "2027-01-01T07:47:54.969Z",
-      "contentHash": "ed73e5e44f7c77ef"
+      "updatedAt": "2027-01-02T07:24:44.737Z",
+      "contentHash": "f71f204c0bba62fa"
     },
     {
       "id": "rrb-technician-grade-1-result-2026-out-download-zone-wis",
@@ -2634,7 +2652,7 @@
     },
     {
       "id": "sebi-grade-a-recruitment-2026-notification-out-for-184-a",
-      "title": "SEBI Grade A Recruitment 2026: Notification out for 184 assistant manager posts, when can you apply and how?",
+      "title": "SEBI Grade A Recruitment 2026: Notification Out for 184 Assistant Manager Posts, Check Apply Online And All Details Here",
       "shortName": "SEBI Grade A Recruitment 2026:",
       "organization": "SEBI Grade A",
       "sector": "banking-finance",
@@ -2647,8 +2665,8 @@
       "status": "upcoming",
       "applyEnd": null,
       "basicPayInr": 0,
-      "updatedAt": "2026-12-29T07:50:14.032Z",
-      "contentHash": "5556358ffd0450d1"
+      "updatedAt": "2027-01-02T07:24:44.896Z",
+      "contentHash": "1dada8744e5b8ab6"
     },
     {
       "id": "sebi-grade-a-recruitment-2026-short-notification-out-for",
@@ -3235,6 +3253,24 @@
       "basicPayInr": 0,
       "updatedAt": "2026-12-19T05:51:38.704Z",
       "contentHash": "d5c6f4d6a4d0b636"
+    },
+    {
+      "id": "upsssc-assistant-deputy-controller-recruitment-2027-noti",
+      "title": "UPSSSC Assistant Deputy Controller Recruitment 2027 Notification Out For 105 Posts, Apply Online",
+      "shortName": "UPSSSC Assistant Deputy Contro",
+      "organization": "UPSSSC Assistant Deputy Controller",
+      "sector": "tech-psu",
+      "degrees": [
+        "any_graduate"
+      ],
+      "branches": [
+        "all"
+      ],
+      "status": "upcoming",
+      "applyEnd": null,
+      "basicPayInr": 0,
+      "updatedAt": "2027-01-02T07:24:45.016Z",
+      "contentHash": "3cf982a53eb92bfc"
     },
     {
       "id": "wbp-constable-recruitment-2027-notification-out-eligibil",
